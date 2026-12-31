@@ -1,0 +1,11 @@
+name: "問題の訂正・修正依頼"
+description: "クイズの問題文・選択肢・解説に関する誤りや改善提案を報告します。"
+labels: ["question-feedback"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: "対象の問題IDと修正案"
+      placeholder: "問題ID・気になった点・修正案をご記入ください"
+    validations:
+      required: true

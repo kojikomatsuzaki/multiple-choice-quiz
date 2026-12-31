@@ -1,0 +1,54 @@
+name: Daily Quiz Question PR Generator
+
+on:
+  schedule:
+    # 毎日 06:00 JST (21:00 UTC) に実行
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      questions_per_genre:
+        description: "1ジャンルあたりの追加問題数"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  generate-daily-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install -r requirements.txt
+
+      - name: Generate new quiz questions
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          QUESTIONS_PER_GENRE: ${{ github.event.inputs.questions_per_genre || '5' }}
+        run: python3 scripts/generate_daily_quiz.py
+
+      - name: Validate updated YAML SSOT
+        run: python3 scripts/check_quiz_yaml.py data/quiz-data.yaml
+
+      - name: Create Pull Request (human approval required, never auto-merged)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "feat(quiz): add daily generated questions"
+          branch: "auto/daily-quiz-${{ github.run_id }}"
+          title: "feat(quiz): 毎日の自動追加問題（各ジャンル5問）"
+          body: |
+            ## 概要
+            GitHub Actions により各ジャンル新規問題を追加し、`scripts/check_quiz_yaml.py` の検証を通過した差分です。
+
+            ## 確認事項（development-standards v2.0.0 §10）
+            - 自動マージは行っていません。内容をご確認のうえ承認・マージしてください。
+            - 問題文のネタバレ・選択肢トーン・事実関係に違和感があればこの PR 上で修正できます。
+          labels: |
+            automated-quiz

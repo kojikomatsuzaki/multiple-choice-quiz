@@ -1,0 +1,6571 @@
+# multiple-choice-quiz YAML SSOT (development-standards v2.0.0)
+schema_version: "1.4.0"
+updated_at: "2026-12-31T07:15:00+09:00"
+genres:
+  - id: "trivia"
+    name: "雑学"
+    icon: "💡"
+    color: "#ff7043"
+  - id: "science"
+    name: "科学"
+    icon: "🔬"
+    color: "#29b6f6"
+  - id: "cooking"
+    name: "料理"
+    icon: "🍳"
+    color: "#ffa726"
+  - id: "culture"
+    name: "文化"
+    icon: "🎎"
+    color: "#ec407a"
+  - id: "literature"
+    name: "文学"
+    icon: "📚"
+    color: "#ab47bc"
+  - id: "history"
+    name: "歴史"
+    icon: "🏯"
+    color: "#8d6e63"
+  - id: "geography"
+    name: "地理"
+    icon: "🗺️"
+    color: "#26a69a"
+  - id: "ibaraki"
+    name: "茨城"
+    icon: "🍈"
+    color: "#66bb6a"
+  - id: "tea"
+    name: "茶"
+    icon: "🍵"
+    color: "#2e7d32"
+  - id: "folklore"
+    name: "民話"
+    icon: "🦊"
+    color: "#5c6bc0"
+questions:
+  - id: "trivia-001"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の都道府県の中で、面積が最も小さいのはどこ？"
+    choices:
+      - "香川県"
+      - "大阪府"
+      - "東京都"
+      - "沖縄県"
+    answer: 0
+    explanation: "香川県は約1,877平方キロメートルで、次いで2番目に小さい大阪府をわずかに下回ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-002"
+    genre: "trivia"
+    difficulty: 1
+    question: "「3月14日」は何の記念日として世界的に知られ、アインシュタインの誕生日でもある？"
+    choices:
+      - "円周率の日"
+      - "素数の日"
+      - "引力の日"
+      - "相対論の日"
+    answer: 0
+    explanation: "円周率の近似値3.14にちなみ、日本では「数学の日」にも制定されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-003"
+    genre: "trivia"
+    difficulty: 1
+    question: "トランプの4つのマーク（スート）のうち、赤色の2つはハートと何？"
+    choices:
+      - "ダイヤ"
+      - "スペード"
+      - "クラブ"
+      - "ジョーカー"
+    answer: 0
+    explanation: "トランプは赤色のハートとダイヤ、黒色のスペードとクラブの4種類で構成されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-004"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の1万円札に現在（2024年刷新後）描かれている人物は誰？"
+    choices:
+      - "渋沢栄一"
+      - "福澤諭吉"
+      - "津田梅子"
+      - "北里柴三郎"
+    answer: 0
+    explanation: "2024年7月発行の新紙幣で、1万円札の肖像は「日本資本主義の父」渋沢栄一になりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-005"
+    genre: "trivia"
+    difficulty: 1
+    question: "オリンピックの五輪マークの色に含まれていない色はどれ？"
+    choices:
+      - "紫"
+      - "黒"
+      - "黄"
+      - "緑"
+    answer: 0
+    explanation: "五輪の色は青・黄・黒・緑・赤の5色で、白地と合わせて世界の国旗の色を表します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-006"
+    genre: "trivia"
+    difficulty: 1
+    question: "1年の中で最も昼の時間が長くなる日（二十四節気）を何という？"
+    choices:
+      - "夏至"
+      - "春分"
+      - "立夏"
+      - "冬至"
+    answer: 0
+    explanation: "北半球では夏至に太陽の南中高度が最も高くなり、昼の時間が最長になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-007"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の郵便番号は、現在何桁で構成されている？"
+    choices:
+      - "7桁"
+      - "5桁"
+      - "6桁"
+      - "8桁"
+    answer: 0
+    explanation: "日本の郵便番号は1998年2月に3桁・5桁から現在の7桁へと変更されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-008"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の国鳥として指定されている鳥はどれ？"
+    choices:
+      - "キジ"
+      - "ツル"
+      - "トキ"
+      - "ハト"
+    answer: 0
+    explanation: "日本鳥学会が1947年に日本固有種のキジを国鳥に選定しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-009"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の都道府県の中で、面積が北海道に次いで2番目に広いのはどこ？"
+    choices:
+      - "岩手県"
+      - "福島県"
+      - "長野県"
+      - "新潟県"
+    answer: 0
+    explanation: "岩手県は約15,275平方キロメートルで、本州で最も面積が広い県でもあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-010"
+    genre: "trivia"
+    difficulty: 1
+    question: "世界三大珍味のうち、キャビア・フォアグラと並ぶ残りの1つはどれ？"
+    choices:
+      - "トリュフ"
+      - "フカヒレ"
+      - "マツタケ"
+      - "からすみ"
+    answer: 0
+    explanation: "世界三大珍味はチョウザメの卵キャビア、ガチョウ等の肝臓フォアグラ、高級キノコのトリュフです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-011"
+    genre: "trivia"
+    difficulty: 1
+    question: "干支（十二支）の動物の中で、6番目にくるのはどれ？"
+    choices:
+      - "巳（ヘビ）"
+      - "辰（タツ）"
+      - "午（ウマ）"
+      - "卯（ウサギ）"
+    answer: 0
+    explanation: "十二支は子・丑・寅・卯・辰・巳の順で、巳（ヘビ）が6番目にあたります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-012"
+    genre: "trivia"
+    difficulty: 1
+    question: "信号機の「青・黄・赤」のうち、日本の道路交通法で最も右側（上側）にあるのはどの色？"
+    choices:
+      - "赤"
+      - "青"
+      - "黄"
+      - "緑"
+    answer: 0
+    explanation: "横型は左から青・黄・赤、縦型は上から赤・黄・青と決まっており、赤が見やすい位置にあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-013"
+    genre: "trivia"
+    difficulty: 1
+    question: "将棋の駒の中で、敵陣に入っても「成る」ことができない駒は王将（玉将）と何？"
+    choices:
+      - "金将"
+      - "銀将"
+      - "桂馬"
+      - "香車"
+    answer: 0
+    explanation: "将棋では玉将と金将の2種類だけが成ることができず、他の駒はすべて裏返せます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-014"
+    genre: "trivia"
+    difficulty: 1
+    question: "「1ダース」は何個を表す単位？"
+    choices:
+      - "12個"
+      - "10個"
+      - "16個"
+      - "24個"
+    answer: 0
+    explanation: "1ダースは12個で、12ダース（144個）は「1グロス」と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-015"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本で一番高い山は富士山ですが、2番目に高い山はどれ？"
+    choices:
+      - "北岳"
+      - "奥穂高岳"
+      - "間ノ岳"
+      - "槍ヶ岳"
+    answer: 0
+    explanation: "南アルプスにある北岳は標高3,193メートルで、富士山（3,776m）に次ぐ高さです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-016"
+    genre: "trivia"
+    difficulty: 1
+    question: "結婚25周年のお祝いを何という？"
+    choices:
+      - "銀婚式"
+      - "金婚式"
+      - "真珠婚式"
+      - "紙婚式"
+    answer: 0
+    explanation: "結婚25周年が銀婚式、50周年が金婚式、30周年が真珠婚式と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-017"
+    genre: "trivia"
+    difficulty: 1
+    question: "標準的なサイコロの向かい合う面の数字を足すと、いつもいくつになる？"
+    choices:
+      - "7"
+      - "6"
+      - "8"
+      - "9"
+    answer: 0
+    explanation: "1の裏は6、2の裏は5、3の裏は4になっており、どの対面も合計が7になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-018"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の現行500円硬貨（2021年発行）などに使われている「バイカラー・クラッド」とは何の技術？"
+    choices:
+      - "異なる金属を組み合わせる偽造防止技術"
+      - "硬貨を軽量化する鋳造技術"
+      - "光沢を長持ちさせるめっき技術"
+      - "点字を刻むプレス技術"
+    answer: 0
+    explanation: "2色の異なる金属を挟み合わせて構造を複雑にし、高い偽造防止効果を実現しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-019"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の「47都道府県」のうち、海（または瀬戸内海）に面していない内陸県はいくつある？"
+    choices:
+      - "8県"
+      - "6県"
+      - "7県"
+      - "9県"
+    answer: 0
+    explanation: "栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良の計8県が海に面していません。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-020"
+    genre: "trivia"
+    difficulty: 2
+    question: "トランプの4人のキングのうち、頭に剣を突き刺しているように見え「自殺するキング」と呼ばれるのは？"
+    choices:
+      - "ハートのキング"
+      - "スペードのキング"
+      - "ダイヤのキング"
+      - "クラブのキング"
+    answer: 0
+    explanation: "ハートのキングは口ひげがなく、剣を頭の後ろに回して持つ構図が刺さっているように見えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-021"
+    genre: "trivia"
+    difficulty: 2
+    question: "「いろは歌」には、重複なく何文字のかなが使われている？"
+    choices:
+      - "47文字"
+      - "46文字"
+      - "48文字"
+      - "50文字"
+    answer: 0
+    explanation: "現代かなにない「ゐ・ゑ」を含み、「ん」を除く47文字の仮名を1回ずつ使っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-022"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本一面積が広い市町村である「岐阜県高山市」は、どの都道府県よりも広い？"
+    choices:
+      - "香川県・大阪府"
+      - "東京都・神奈川県"
+      - "沖縄県・佐賀県"
+      - "鳥取県・奈良県"
+    answer: 0
+    explanation: "高山市の面積は約2,178平方キロメートルで、香川県や大阪府を上回る広さです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-023"
+    genre: "trivia"
+    difficulty: 2
+    question: "国際電話番号で日本の国番号は「81」ですが、「1」が割り当てられているのはどの国・地域？"
+    choices:
+      - "アメリカ・カナダなど北米"
+      - "イギリス"
+      - "フランス"
+      - "中国"
+    answer: 0
+    explanation: "国番号1はアメリカ合衆国やカナダなどの北米ナンバリング計画地域に共通で割り当てられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-024"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の公道で、自転車の標識がなくても原則として通行してよいのは車道のどちら側？"
+    choices:
+      - "左側"
+      - "右側"
+      - "中央"
+      - "どちらでもよい"
+    answer: 0
+    explanation: "自転車は道路交通法上の軽車両であり、車道の左側端を通行することが原則です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-025"
+    genre: "trivia"
+    difficulty: 2
+    question: "「鉛筆」の芯の濃さを表す記号「HB」の「H」は何の頭文字？"
+    choices:
+      - "Hard（硬い）"
+      - "Heavy（重い）"
+      - "High（高い）"
+      - "Hybrid（複合）"
+    answer: 0
+    explanation: "HはHard（硬い）、BはBlack（黒い）、FはFirm（しっかりした）の頭文字です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-026"
+    genre: "trivia"
+    difficulty: 2
+    question: "ボーリングで1ゲーム（10フレーム）すべてストライクを取った場合の最高得点はいくつ？"
+    choices:
+      - "300点"
+      - "290点"
+      - "310点"
+      - "330点"
+    answer: 0
+    explanation: "10フレーム目の投球を含め12回連続でストライクを出すと、パーフェクトの300点になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-027"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の祝日のうち、毎年「第2月曜日」に設定されているハッピーマンデーの祝日は成人の日と何？"
+    choices:
+      - "スポーツの日"
+      - "海の日"
+      - "敬老の日"
+      - "みどりの日"
+    answer: 0
+    explanation: "成人の日は1月第2月曜、スポーツの日は10月第2月曜で、海の日・敬老の日は第3月曜です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-028"
+    genre: "trivia"
+    difficulty: 2
+    question: "囲碁の碁盤の縦横の線（交点）の数は、標準的な19路盤で合計いくつある？"
+    choices:
+      - "361個"
+      - "324個"
+      - "380個"
+      - "400個"
+    answer: 0
+    explanation: "縦19本×横19本の交点に石を置くため、19×19＝361の交点があります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-029"
+    genre: "trivia"
+    difficulty: 2
+    question: "「1円玉」1枚の重さは何グラムと決められている？"
+    choices:
+      - "1グラム"
+      - "1.5グラム"
+      - "2グラム"
+      - "0.8グラム"
+    answer: 0
+    explanation: "1円アルミニウム貨は直径20mm・重さ1gちょうどで、計量の目安にも使えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-030"
+    genre: "trivia"
+    difficulty: 2
+    question: "世界各国の通貨のうち、ユーロ（EUR）を法定通貨として採用していないEU加盟国はどれ？"
+    choices:
+      - "スウェーデン"
+      - "フィンランド"
+      - "アイルランド"
+      - "オーストリア"
+    answer: 0
+    explanation: "スウェーデンはEU加盟国ですが、独自通貨スウェーデン・クローナを維持しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-031"
+    genre: "trivia"
+    difficulty: 2
+    question: "飛行機の国際線や国内線で、空港を識別する「羽田空港」の3レターコード（IATA）はどれ？"
+    choices:
+      - "HND"
+      - "NRT"
+      - "TYO"
+      - "KIX"
+    answer: 0
+    explanation: "羽田はHND、成田はNRT、関西国際空港はKIX、東京全体の都市コードがTYOです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-032"
+    genre: "trivia"
+    difficulty: 2
+    question: "「A4用紙」をちょうど半分に折ったとき、そのサイズ規格は何になる？"
+    choices:
+      - "A5"
+      - "A3"
+      - "B5"
+      - "A6"
+    answer: 0
+    explanation: "A判・B判は番号が1増えるごとに面積が半分になり、A4の半分がA5です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-033"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の旧暦（和風月名）で「神無月（かんなづき）」と呼ばれるのは何月？"
+    choices:
+      - "10月"
+      - "8月"
+      - "9月"
+      - "11月"
+    answer: 0
+    explanation: "全国の神様が出雲に集まるため、出雲地方では逆に「神在月」と呼びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-034"
+    genre: "trivia"
+    difficulty: 2
+    question: "「バーコード」の左端から右端へ並ぶ数字（JANコード標準タイプ）は何桁？"
+    choices:
+      - "13桁"
+      - "10桁"
+      - "12桁"
+      - "16桁"
+    answer: 0
+    explanation: "標準JANコードは13桁で、日本の商品を示す国コードは「45」または「49」から始まります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-035"
+    genre: "trivia"
+    difficulty: 3
+    question: "A判・B判のコピー用紙が「何回半分に折っても同じ縦横比」になる縦横の長さの比はどれ？"
+    choices:
+      - "1 : √2"
+      - "1 : √3"
+      - "1 : 1.618"
+      - "2 : 3"
+    answer: 0
+    explanation: "この1:√2の比率は「白銀比」とも呼ばれ、半分に折っても常に相似形を保ちます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-036"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の郵便番号で、現在「100-0001」が割り当てられている住所はどこ？"
+    choices:
+      - "東京都千代田区千代田"
+      - "東京都中央区銀座"
+      - "東京都新宿区西新宿"
+      - "東京都港区虎ノ門"
+    answer: 0
+    explanation: "千代田区千代田（皇居周辺）が100-0001に割り当てられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-037"
+    genre: "trivia"
+    difficulty: 3
+    question: "世界中で使われる「ISBN」（国際標準図書番号）のうち、日本の出版物を示すグループ記号はどれ？"
+    choices:
+      - "4"
+      - "0"
+      - "3"
+      - "7"
+    answer: 0
+    explanation: "ISBNでは「4」が日本、0と1が英語圏、2がフランス語圏、3がドイツ語圏を表します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-038"
+    genre: "trivia"
+    difficulty: 3
+    question: "1オクターブのピアノの白鍵と黒鍵をすべて合わせた鍵盤の数はいくつ？"
+    choices:
+      - "12鍵"
+      - "10鍵"
+      - "14鍵"
+      - "13鍵"
+    answer: 0
+    explanation: "1オクターブは白鍵7つと黒鍵5つの合計12の半音で構成されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-039"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の100円硬貨（現行）の直径は何ミリメートル？"
+    choices:
+      - "22.6mm"
+      - "20.0mm"
+      - "23.5mm"
+      - "26.5mm"
+    answer: 0
+    explanation: "1円は20.0mm、10円は23.5mm、100円は22.6mm、500円は26.5mmと定められています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-040"
+    genre: "trivia"
+    difficulty: 3
+    question: "時計の針が「1日（24時間）」の間に短針と長針がぴったり重なる回数は何回？"
+    choices:
+      - "22回"
+      - "24回"
+      - "23回"
+      - "20回"
+    answer: 0
+    explanation: "12時間で11回重なるため、1日（24時間）では合計22回重なります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-041"
+    genre: "trivia"
+    difficulty: 3
+    question: "ダーツボードで、真上（12時の位置）にある最も高得点のエリアの数字はいくつ？"
+    choices:
+      - "20"
+      - "19"
+      - "18"
+      - "25"
+    answer: 0
+    explanation: "真上の20のトリプル（3倍）は60点で、1投で得られる最高得点です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-042"
+    genre: "trivia"
+    difficulty: 3
+    question: "「うるう年」のグレゴリオ暦のルールで、西暦が次のうちどれにあてはまる年は平年（うるう年ではない）？"
+    choices:
+      - "100で割り切れて400で割り切れない年"
+      - "4で割り切れる年"
+      - "400で割り切れる年"
+      - "200で割り切れるすべての年"
+    answer: 0
+    explanation: "1900年や2100年は100で割り切れますが400で割り切れないため平年になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-043"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の旧紙幣の肖像に最も多くの種類で採用された歴史上の人物は誰？"
+    choices:
+      - "聖徳太子"
+      - "福澤諭吉"
+      - "伊藤博文"
+      - "岩倉具視"
+    answer: 0
+    explanation: "聖徳太子は100円・1,000円・5,000円・10,000円など延べ7種類の紙幣に登場しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-044"
+    genre: "trivia"
+    difficulty: 3
+    question: "「ゴルフ」のスコア用語で、基準打数（パー）より3打少ないことを何という？"
+    choices:
+      - "アルバトロス"
+      - "イーグル"
+      - "バーディー"
+      - "コンドル"
+    answer: 0
+    explanation: "パーより1打少ないとバーディー、2打がイーグル、3打がアルバトロスと呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-045"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の法律で「自動車の運転免許」を取得できる年齢として、原動機付自転車は何歳から？"
+    choices:
+      - "16歳"
+      - "15歳"
+      - "17歳"
+      - "18歳"
+    answer: 0
+    explanation: "原付免許や普通二輪免許は16歳から、普通自動車免許は18歳から取得できます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-046"
+    genre: "trivia"
+    difficulty: 3
+    question: "国際的な時差の基準となる経度0度の子午線（本初子午線）が通るイギリスの天文台は？"
+    choices:
+      - "グリニッジ天文台"
+      - "ケンブリッジ天文台"
+      - "オックスフォード天文台"
+      - "エディンバラ天文台"
+    answer: 0
+    explanation: "1884年の国際子午線会議で、ロンドンのグリニッジ天文台を通る経線が経度0度に決まりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-047"
+    genre: "trivia"
+    difficulty: 3
+    question: "「日本の標準時」を定める東経135度子午線が通る都市として有名な兵庫県内の市は？"
+    choices:
+      - "明石市"
+      - "神戸市"
+      - "姫路市"
+      - "西宮市"
+    answer: 0
+    explanation: "兵庫県明石市にある明石市立天文科学館の真上を東経135度子午線が通っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-048"
+    genre: "trivia"
+    difficulty: 3
+    question: "チェスの駒のうち、盤上の最初に置かれる数（片側）が最も多い駒はどれ？"
+    choices:
+      - "ポーン"
+      - "ナイト"
+      - "ルーク"
+      - "ビショップ"
+    answer: 0
+    explanation: "各プレイヤーはポーン8個、ルーク・ナイト・ビショップ各2個、クイーン・キング各1個を使います。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-049"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の駅名で「最も文字数が少ない駅」の1つとして有名な三重県にある1文字の駅名は？"
+    choices:
+      - "津駅"
+      - "大駅"
+      - "中駅"
+      - "東駅"
+    answer: 0
+    explanation: "三重県の津駅（つ）は漢字1文字・かな1文字で、世界一短い地名駅としても有名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-050"
+    genre: "trivia"
+    difficulty: 3
+    question: "「万国郵便連合（UPU）」の本部が置かれているスイスの都市はどこ？"
+    choices:
+      - "ベルン"
+      - "ジュネーブ"
+      - "チューリッヒ"
+      - "バーゼル"
+    answer: 0
+    explanation: "スイスの首都ベルンに本部があり、国際郵便のルールや料金調整を行っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-001"
+    genre: "science"
+    difficulty: 1
+    question: "水の化学式は次のうちどれ？"
+    choices:
+      - "H2O"
+      - "CO2"
+      - "O2"
+      - "NaCl"
+    answer: 0
+    explanation: "水は水素原子2個と酸素原子1個が結びついてできた分子で、化学式はH2Oです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-002"
+    genre: "science"
+    difficulty: 1
+    question: "太陽系の惑星の中で、最も太陽に近い惑星はどれ？"
+    choices:
+      - "水星"
+      - "金星"
+      - "地球"
+      - "火星"
+    answer: 0
+    explanation: "太陽から順に水星・金星・地球・火星・木星・土星・天王星・海王星の8つがあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-003"
+    genre: "science"
+    difficulty: 1
+    question: "地球の大気に最も多く含まれている気体はどれ？"
+    choices:
+      - "窒素"
+      - "酸素"
+      - "二酸化炭素"
+      - "アルゴン"
+    answer: 0
+    explanation: "乾燥した空気の約78%が窒素、約21%が酸素、約1%がアルゴンなどで占められます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-004"
+    genre: "science"
+    difficulty: 1
+    question: "1気圧のもとで、水が氷から液体へ溶ける融点は何℃？"
+    choices:
+      - "0℃"
+      - "4℃"
+      - "-10℃"
+      - "10℃"
+    answer: 0
+    explanation: "セルシウス温度は1気圧での水の融点を0℃、沸点を100℃として定義されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-005"
+    genre: "science"
+    difficulty: 1
+    question: "植物が光のエネルギーを使って水と二酸化炭素からデンプンと酸素を作る働きは？"
+    choices:
+      - "光合成"
+      - "呼吸"
+      - "蒸散"
+      - "発酵"
+    answer: 0
+    explanation: "光合成は植物の細胞内にある葉緑体で行われ、地球の酸素の主な供給源です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-006"
+    genre: "science"
+    difficulty: 1
+    question: "人間の血液の中で、肺から全身へ酸素を運ぶ役割を担う細胞はどれ？"
+    choices:
+      - "赤血球"
+      - "白血球"
+      - "血小板"
+      - "リンパ球"
+    answer: 0
+    explanation: "赤血球に含まれるヘモグロビンが酸素と結合して、全身の組織へ運びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-007"
+    genre: "science"
+    difficulty: 1
+    question: "元素記号「Fe」が表す金属はどれ？"
+    choices:
+      - "鉄"
+      - "銅"
+      - "銀"
+      - "鉛"
+    answer: 0
+    explanation: "Feはラテン語で鉄を意味する「ferrum（フェルム）」に由来します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-008"
+    genre: "science"
+    difficulty: 1
+    question: "太陽系の惑星の中で、体積・質量ともに最大の惑星はどれ？"
+    choices:
+      - "木星"
+      - "土星"
+      - "海王星"
+      - "地球"
+    answer: 0
+    explanation: "木星は地球の約11倍の直径を持つ巨大なガス惑星です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-009"
+    genre: "science"
+    difficulty: 1
+    question: "音が伝わることのできない環境はどれ？"
+    choices:
+      - "真空"
+      - "水中"
+      - "空気中"
+      - "金属の中"
+    answer: 0
+    explanation: "音は物質の振動が波として伝わる現象のため、媒質のない真空では伝わりません。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-010"
+    genre: "science"
+    difficulty: 1
+    question: "人間の体で、最も大きな臓器（内臓）はどれ？"
+    choices:
+      - "肝臓"
+      - "胃"
+      - "心臓"
+      - "腎臓"
+    answer: 0
+    explanation: "肝臓は成人で約1.2〜1.5kgほどあり、代謝や解毒など多くの働きを担う最大の臓器です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-011"
+    genre: "science"
+    difficulty: 1
+    question: "元素周期表で、原子番号1の最も軽い元素はどれ？"
+    choices:
+      - "水素"
+      - "ヘリウム"
+      - "リチウム"
+      - "炭素"
+    answer: 0
+    explanation: "水素（H）は陽子1個と電子1個からなり、宇宙で最も多く存在する元素です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-012"
+    genre: "science"
+    difficulty: 1
+    question: "pH（ピーエイチ）の値が7ちょうどである水溶液は何性？"
+    choices:
+      - "中性"
+      - "酸性"
+      - "アルカリ性"
+      - "弱酸性"
+    answer: 0
+    explanation: "pH7が中性で、7より小さいと酸性、7より大きいとアルカリ性（塩基性）を示します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-013"
+    genre: "science"
+    difficulty: 1
+    question: "電流の単位として国際的に使われるのはどれ？"
+    choices:
+      - "アンペア（A）"
+      - "ボルト（V）"
+      - "ワット（W）"
+      - "オーム（Ω）"
+    answer: 0
+    explanation: "電流はアンペア、電圧はボルト、電力はワット、電気抵抗はオームで表します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-014"
+    genre: "science"
+    difficulty: 1
+    question: "地球上で最も硬い天然の鉱物としてモース硬度10に分類されるのは？"
+    choices:
+      - "ダイヤモンド"
+      - "ルビー"
+      - "石英"
+      - "トパーズ"
+    answer: 0
+    explanation: "ダイヤモンドは炭素原子が正四面体構造で強固に結合しており、非常に硬い鉱物です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-015"
+    genre: "science"
+    difficulty: 1
+    question: "「力の単位」ニュートン（N）の名前の由来となった物理学者アイザック・ニュートンの出身国は？"
+    choices:
+      - "イギリス"
+      - "フランス"
+      - "ドイツ"
+      - "イタリア"
+    answer: 0
+    explanation: "ニュートンは万有引力の法則や運動の3法則を発見したイギリスの物理学者です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-016"
+    genre: "science"
+    difficulty: 1
+    question: "哺乳類でありながら、空を飛ぶための翼を持つ唯一のグループはどれ？"
+    choices:
+      - "コウモリ"
+      - "ムササビ"
+      - "モモンガ"
+      - "ペンギン"
+    answer: 0
+    explanation: "ムササビやモモンガは滑空するだけで、羽ばたいて飛行できる哺乳類はコウモリだけです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-017"
+    genre: "science"
+    difficulty: 1
+    question: "虹の7色を並べたとき、最も外側に現れるのはどの色？"
+    choices:
+      - "赤"
+      - "紫"
+      - "青"
+      - "緑"
+    answer: 0
+    explanation: "水滴での屈折角が小さい赤色が最も外側、屈折角が大きい紫色が最も内側に出ます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-018"
+    genre: "science"
+    difficulty: 2
+    question: "物質における温度の下限「絶対零度（0K）」は、摂氏温度（℃）でおよそ何℃？"
+    choices:
+      - "-273.15℃"
+      - "-100.00℃"
+      - "-200.15℃"
+      - "-373.15℃"
+    answer: 0
+    explanation: "絶対温度0ケルビンは-273.15℃で、原子や分子の熱運動エネルギーが最低になる下限です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-019"
+    genre: "science"
+    difficulty: 2
+    question: "水は1気圧のもとで、何度℃のときに最も密度が大きくなる（体積が最小になる）？"
+    choices:
+      - "約4℃"
+      - "0℃"
+      - "10℃"
+      - "20℃"
+    answer: 0
+    explanation: "水は約4℃で密度が最大になるため、冬でも湖の底は4℃近くに保たれ凍りにくくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-020"
+    genre: "science"
+    difficulty: 2
+    question: "モース硬度（10段階）で、最も柔らかい「硬度1」の基準となっている鉱物はどれ？"
+    choices:
+      - "滑石"
+      - "石膏"
+      - "方解石"
+      - "蛍石"
+    answer: 0
+    explanation: "滑石は爪でも傷がつくほど柔らかく、粉末はベビーパウダーなどにも使われます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-021"
+    genre: "science"
+    difficulty: 2
+    question: "常温・常圧（25℃・1気圧）で液体である唯一の金属元素はどれ？"
+    choices:
+      - "水銀"
+      - "ガリウム"
+      - "臭素"
+      - "ナトリウム"
+    answer: 0
+    explanation: "水銀（Hg）は融点が約-39℃と非常に低く、常温で液体となる唯一の金属です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-022"
+    genre: "science"
+    difficulty: 2
+    question: "「昼の空が青く見える」主な理由となっている光の現象を何という？"
+    choices:
+      - "レイリー散乱"
+      - "全反射"
+      - "回折"
+      - "偏光"
+    answer: 0
+    explanation: "波長の短い青い光は大気中の分子によって強く散乱されるため、空全体が青く見えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-023"
+    genre: "science"
+    difficulty: 2
+    question: "DNAの二重らせん構造を形作る4つの塩基は、アデニン・チミン・グアニンと何？"
+    choices:
+      - "シトシン"
+      - "ウラシル"
+      - "リボース"
+      - "グルコース"
+    answer: 0
+    explanation: "DNAはA・T・G・Cの4塩基でできており、RNAではチミンの代わりにウラシルが使われます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-024"
+    genre: "science"
+    difficulty: 2
+    question: "細胞の中で「エネルギー通貨」と呼ばれるATPを主に産生する細胞小器官はどれ？"
+    choices:
+      - "ミトコンドリア"
+      - "リボソーム"
+      - "ゴルジ体"
+      - "リソソーム"
+    answer: 0
+    explanation: "ミトコンドリアは酸素を使って栄養素を分解し、生命活動に必要なATPを作ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-025"
+    genre: "science"
+    difficulty: 2
+    question: "救急車のサイレンが近づくときは高く、遠ざかるときは低く聞こえる現象を何という？"
+    choices:
+      - "ドップラー効果"
+      - "フェーン現象"
+      - "チンダル現象"
+      - "パスカルの原理"
+    answer: 0
+    explanation: "音源と観測者の相対運動によって音の波長・振動数が変化して聞こえる現象です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-026"
+    genre: "science"
+    difficulty: 2
+    question: "「元素記号 W」が表す金属元素は何？"
+    choices:
+      - "タングステン"
+      - "白金"
+      - "チタン"
+      - "ビスマス"
+    answer: 0
+    explanation: "記号のWはドイツ語のWolfram（ヴォルフラム）に由来し、融点が非常に高い金属です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-027"
+    genre: "science"
+    difficulty: 2
+    question: "物質が液体を経由せずに固体から直接気体へ変化することを何という？"
+    choices:
+      - "昇華"
+      - "凝縮"
+      - "気化"
+      - "蒸発"
+    answer: 0
+    explanation: "ドライアイス（固体の二酸化炭素）が常温で直接気体になるのが代表的な昇華です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-028"
+    genre: "science"
+    difficulty: 2
+    question: "血液が酸素を運ぶのに関わるヘモグロビンの中心に含まれる金属元素はどれ？"
+    choices:
+      - "鉄"
+      - "銅"
+      - "マグネシウム"
+      - "亜鉛"
+    answer: 0
+    explanation: "ヘモグロビンの鉄が酸素と結びつくため、血液は赤く見えます（マグネシウムは葉緑素）。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-029"
+    genre: "science"
+    difficulty: 2
+    question: "地球から最も近い恒星（太陽を除く）はどの星座にある何という星？"
+    choices:
+      - "プロキシマ・ケンタウリ"
+      - "シリウス"
+      - "ベガ"
+      - "アルタイル"
+    answer: 0
+    explanation: "ケンタウルス座の赤色矮星で、太陽系から約4.24光年の距離にあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-030"
+    genre: "science"
+    difficulty: 2
+    question: "1気圧（標準大気圧）は、パスカルの単位で表すと正確に何ヘクトパスカル（hPa）？"
+    choices:
+      - "1013.25hPa"
+      - "1000.00hPa"
+      - "1024.00hPa"
+      - "980.00hPa"
+    answer: 0
+    explanation: "標準大気圧は101,325パスカル（1013.25hPa）と国際的に定義されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-031"
+    genre: "science"
+    difficulty: 2
+    question: "オゾン層を主に構成している「オゾン」は、酸素原子がいくつ結びついた分子？"
+    choices:
+      - "3個（O3）"
+      - "2個（O2）"
+      - "4個（O4）"
+      - "1個（O）"
+    answer: 0
+    explanation: "成層圏のオゾン（O3）は太陽からの有害な紫外線を吸収して地球上の生命を守っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-032"
+    genre: "science"
+    difficulty: 2
+    question: "人間の消化酵素のうち、唾液に含まれてデンプンを麦芽糖に分解するものは？"
+    choices:
+      - "アミラーゼ"
+      - "ペプシン"
+      - "リパーゼ"
+      - "トリプシン"
+    answer: 0
+    explanation: "アミラーゼは糖質、ペプシン・トリプシンはタンパク質、リパーゼは脂肪を分解します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-033"
+    genre: "science"
+    difficulty: 2
+    question: "太陽系の惑星の中で、自転の向きが地球とは逆（東から西）で、太陽が西から昇る惑星は？"
+    choices:
+      - "金星"
+      - "水星"
+      - "火星"
+      - "木星"
+    answer: 0
+    explanation: "金星は他の多くの惑星と逆向きに非常にゆっくり自転しており、1日が1年より長いです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-034"
+    genre: "science"
+    difficulty: 2
+    question: "台風と熱帯低気圧を気象庁が区別するとき、最大風速がおよそ毎秒何メートル以上を台風という？"
+    choices:
+      - "17.2m/s"
+      - "10.8m/s"
+      - "24.5m/s"
+      - "32.7m/s"
+    answer: 0
+    explanation: "北西太平洋や南シナ海で発生し、最大風速が17.2m/s（風力8）以上に達したものを台風と呼びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-035"
+    genre: "science"
+    difficulty: 3
+    question: "真空中を進む光の速さは、現在厳密に何m/s（メートル毎秒）と定義されている？"
+    choices:
+      - "299,792,458 m/s"
+      - "300,000,000 m/s"
+      - "299,792,500 m/s"
+      - "298,452,000 m/s"
+    answer: 0
+    explanation: "1983年以降、この光速度の値をもとに「1メートル」の長さそのものが定義されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-036"
+    genre: "science"
+    difficulty: 3
+    question: "国際単位系（SI）の基本単位は全部でいくつある？"
+    choices:
+      - "7つ"
+      - "6つ"
+      - "8つ"
+      - "9つ"
+    answer: 0
+    explanation: "m・kg・s・A・K・mol・cd（カンデラ）の7つがSI基本単位です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-037"
+    genre: "science"
+    difficulty: 3
+    question: "2019年のSI単位改定で厳密値に固定された「アボガドロ定数」のおおよその値は？"
+    choices:
+      - "6.02×10²³ /mol"
+      - "6.63×10⁻³⁴ /mol"
+      - "1.60×10⁻¹⁹ /mol"
+      - "1.38×10⁻²³ /mol"
+    answer: 0
+    explanation: "正確には6.02214076×10²³ /molで、物質1モルに含まれる構成粒子の数を示します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-038"
+    genre: "science"
+    difficulty: 3
+    question: "金属の結晶構造において、面心立方格子（fcc）の充填率（原子の詰まり具合）は約何%？"
+    choices:
+      - "約74%"
+      - "約68%"
+      - "約52%"
+      - "約82%"
+    answer: 0
+    explanation: "球を最も密に詰める最密構造である面心立方格子や六方最密構造の充填率は約74%です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-039"
+    genre: "science"
+    difficulty: 3
+    question: "「元素の中で最も高い融点（約3,422℃）」を持つ単体の金属元素はどれ？"
+    choices:
+      - "タングステン"
+      - "オスミウム"
+      - "レニウム"
+      - "タンタル"
+    answer: 0
+    explanation: "タングステンは白熱電球のフィラメントや超高温耐熱材料などに利用されてきました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-040"
+    genre: "science"
+    difficulty: 3
+    question: "原子核を形作る陽子や中性子の中で、さらに基本的な粒子である「クォーク」はいくつ集まっている？"
+    choices:
+      - "3個"
+      - "2個"
+      - "4個"
+      - "6個"
+    answer: 0
+    explanation: "陽子はアップ2個とダウン1個、中性子はアップ1個とダウン2個の3個のクォークで構成されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-041"
+    genre: "science"
+    difficulty: 3
+    question: "植物の葉緑素（クロロフィル）分子の中心に位置している金属元素はどれ？"
+    choices:
+      - "マグネシウム"
+      - "鉄"
+      - "カルシウム"
+      - "カリウム"
+    answer: 0
+    explanation: "クロロフィルのポルフィリン環の中心にマグネシウム原子が配位し、光を吸収します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-042"
+    genre: "science"
+    difficulty: 3
+    question: "太陽の内部（中心部）で起きている、水素原子核がヘリウム原子核へ変わる反応を何という？"
+    choices:
+      - "核融合反応"
+      - "核分裂反応"
+      - "酸化還元反応"
+      - "光化学反応"
+    answer: 0
+    explanation: "超高温・超高圧の太陽中心部で水素の核融合が起き、膨大な光と熱を生み出しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-043"
+    genre: "science"
+    difficulty: 3
+    question: "「密度が最も大きい単体の元素（常温常圧で最も重い金属）」として知られているのは？"
+    choices:
+      - "オスミウム"
+      - "金"
+      - "白金"
+      - "イリジウム"
+    answer: 0
+    explanation: "オスミウムの密度は約22.59g/cm³で、イリジウムとわずかな差で最大とされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-044"
+    genre: "science"
+    difficulty: 3
+    question: "地球の大気圏で、気温が高度の上昇とともに低下していく最下層（地表〜約11km）は？"
+    choices:
+      - "対流圏"
+      - "成層圏"
+      - "中間圏"
+      - "熱圏"
+    answer: 0
+    explanation: "雲や雨などの気象現象のほとんどが、地表に最も近い対流圏で起こります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-045"
+    genre: "science"
+    difficulty: 3
+    question: "「放射能の強さ（1秒間に原子核が崩壊する回数）」を表すSI単位はどれ？"
+    choices:
+      - "ベクレル（Bq）"
+      - "シーベルト（Sv）"
+      - "グレイ（Gy）"
+      - "テスラ（T）"
+    answer: 0
+    explanation: "放射能の強さはベクレル、吸収線量はグレイ、人体影響の線量当量はシーベルトです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-046"
+    genre: "science"
+    difficulty: 3
+    question: "常温常圧で「非金属元素」でありながら唯一液体の状態をとる元素はどれ？"
+    choices:
+      - "臭素"
+      - "ヨウ素"
+      - "フッ素"
+      - "リン"
+    answer: 0
+    explanation: "臭素（Br）は赤褐色の揮発性液体で、金属の水銀と並ぶ常温液体の2元素の1つです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-047"
+    genre: "science"
+    difficulty: 3
+    question: "化学反応において「反応速度を速めるが、自身は反応前後で変化しない物質」を何という？"
+    choices:
+      - "触媒"
+      - "溶媒"
+      - "試薬"
+      - "指示薬"
+    answer: 0
+    explanation: "触媒は反応の活性化エネルギーを下げる働きを持ち、体内の酵素も生体触媒の一種です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-048"
+    genre: "science"
+    difficulty: 3
+    question: "物理学者アインシュタインの有名な質量とエネルギーの等価性を示す式はどれ？"
+    choices:
+      - "E = mc²"
+      - "F = ma"
+      - "PV = nRT"
+      - "E = hν"
+    answer: 0
+    explanation: "mは質量、cは真空中の光速度を表し、わずかな質量が膨大なエネルギーに相当します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-049"
+    genre: "science"
+    difficulty: 3
+    question: "「エントロピー増大の法則」は熱力学の何法則にあたる？"
+    choices:
+      - "熱力学第2法則"
+      - "熱力学第1法則"
+      - "熱力学第3法則"
+      - "熱力学第0法則"
+    answer: 0
+    explanation: "孤立系では熱は高温から低温へ移動し、乱雑さ（エントロピー）は減少せず増大します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-050"
+    genre: "science"
+    difficulty: 3
+    question: "周期表の第18族に属し、非常に反応性が低いヘリウム・ネオン・アルゴンなどの総称は？"
+    choices:
+      - "貴ガス"
+      - "アルカリ金属"
+      - "ハロゲン"
+      - "遷移金属"
+    answer: 0
+    explanation: "最外殻電子が満たされた閉殻構造を持つため安定しており、他の原子と結びつきにくいです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-001"
+    genre: "cooking"
+    difficulty: 1
+    question: "料理の基本の「さしすせそ」で、「さ」が表す調味料は何？"
+    choices:
+      - "砂糖"
+      - "酒"
+      - "山椒"
+      - "ソース"
+    answer: 0
+    explanation: "分子の大きい砂糖を先に入れると味が染み込みやすく、塩・酢・醤油・味噌の順で加えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-002"
+    genre: "cooking"
+    difficulty: 1
+    question: "「だし」の三大うま味成分のうち、主に昆布に多く含まれる成分は？"
+    choices:
+      - "グルタミン酸"
+      - "イノシン酸"
+      - "グアニル酸"
+      - "クエン酸"
+    answer: 0
+    explanation: "昆布のグルタミン酸とかつお節のイノシン酸を合わせると、うま味の相乗効果が生まれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-003"
+    genre: "cooking"
+    difficulty: 1
+    question: "「計量カップ」1カップ（日本式）の容量は何mL？"
+    choices:
+      - "200mL"
+      - "180mL"
+      - "250mL"
+      - "150mL"
+    answer: 0
+    explanation: "日本の料理レシピの1カップは200mLで、お米の1合カップ（180mL）とは異なります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-004"
+    genre: "cooking"
+    difficulty: 1
+    question: "大さじ1杯の容量は何mL？"
+    choices:
+      - "15mL"
+      - "5mL"
+      - "10mL"
+      - "20mL"
+    answer: 0
+    explanation: "大さじ1は15mL、小さじ1は5mLなので、大さじ1はちょうど小さじ3杯分です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-005"
+    genre: "cooking"
+    difficulty: 1
+    question: "かつお節に多く含まれる代表的なうま味成分はどれ？"
+    choices:
+      - "イノシン酸"
+      - "グルタミン酸"
+      - "グアニル酸"
+      - "乳酸"
+    answer: 0
+    explanation: "イノシン酸は魚や肉など動物性食材に多く含まれる核酸系のうま味成分です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-006"
+    genre: "cooking"
+    difficulty: 1
+    question: "イタリア料理のパスタ「カルボナーラ」に本来使われる濃厚なソースの主な材料は卵黄と何？"
+    choices:
+      - "チーズ"
+      - "牛乳"
+      - "バター"
+      - "マヨネーズ"
+    answer: 0
+    explanation: "本場のカルボナーラは生クリームを使わず、卵黄・硬質チーズ・黒こしょう・豚肉で作ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-007"
+    genre: "cooking"
+    difficulty: 1
+    question: "「お米1合」の容積は約何mL？"
+    choices:
+      - "180mL"
+      - "200mL"
+      - "150mL"
+      - "250mL"
+    answer: 0
+    explanation: "お米1合は約180mL（重さ約150g）で、炊き上がると約330gになります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-008"
+    genre: "cooking"
+    difficulty: 1
+    question: "干ししいたけを水で戻したときに増える代表的なうま味成分はどれ？"
+    choices:
+      - "グアニル酸"
+      - "グルタミン酸"
+      - "イノシン酸"
+      - "コハク酸"
+    answer: 0
+    explanation: "生しいたけには少ないグアニル酸が、乾燥と水戻しの過程で大幅に増えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-009"
+    genre: "cooking"
+    difficulty: 1
+    question: "寿司の「シャリ」に合わせる酢は、一般的に何から作られる穀物酢・米酢に何を混ぜる？"
+    choices:
+      - "砂糖と塩"
+      - "醤油と酒"
+      - "みりんとだし"
+      - "味噌と砂糖"
+    answer: 0
+    explanation: "合わせ酢（すし酢）は基本的に酢・砂糖・塩を混ぜて作り、炊きたてのご飯に切ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-010"
+    genre: "cooking"
+    difficulty: 1
+    question: "包丁の切り方で、野菜を約1cm角やさいころ状に切る切り方を何という？"
+    choices:
+      - "さいの目切り"
+      - "いちょう切り"
+      - "せん切り"
+      - "乱切り"
+    answer: 0
+    explanation: "さいころのような立方体に切るのをさいの目切り、さらに細かくするとみじん切りです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-011"
+    genre: "cooking"
+    difficulty: 1
+    question: "「天ぷら」の衣を作るときに、グルテンが出ないように混ぜるコツはどれ？"
+    choices:
+      - "冷水でさっくり混ぜる"
+      - "お湯でよく練る"
+      - "長時間寝かせる"
+      - "最初に塩を多く入れる"
+    answer: 0
+    explanation: "小麦粉を冷水で混ぜすぎないことでグルテンの形成を抑え、サクッと揚がります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-012"
+    genre: "cooking"
+    difficulty: 1
+    question: "フレンチトーストのパンを浸す基本の卵液の主な材料は、卵・砂糖と何？"
+    choices:
+      - "牛乳"
+      - "生クリーム"
+      - "水"
+      - "ヨーグルト"
+    answer: 0
+    explanation: "卵・牛乳・砂糖を合わせた卵液にパンをしっかり染み込ませてバターで焼きます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-013"
+    genre: "cooking"
+    difficulty: 1
+    question: "和食の「茶碗蒸し」を滑らかに仕上げるために大切な火加減はどれ？"
+    choices:
+      - "弱い火力で蒸す"
+      - "強火で一気に沸かす"
+      - "フタを開けたまま蒸す"
+      - "氷水を張って冷ます"
+    answer: 0
+    explanation: "高温で急加熱すると卵液に「す（気泡の穴）」が入るため、弱火でじっくり蒸します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-014"
+    genre: "cooking"
+    difficulty: 1
+    question: "「マヨネーズ」を作るときに主に使われる、油と酢を結びつける乳化剤となる食材は？"
+    choices:
+      - "卵黄"
+      - "牛乳"
+      - "バター"
+      - "小麦粉"
+    answer: 0
+    explanation: "卵黄に含まれるレシチンが、本来混ざりにくい油と酢を均一に乳化させます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-015"
+    genre: "cooking"
+    difficulty: 1
+    question: "「パスタ」をゆでるとき、アルデンテとはどのようなゆで加減のこと？"
+    choices:
+      - "中心にわずかに芯が残る状態"
+      - "完全に柔らかく煮た状態"
+      - "外側が生で硬い状態"
+      - "水で冷やして締めた状態"
+    answer: 0
+    explanation: "イタリア語で「歯ごたえのある」を意味し、ソースと絡めるときにちょうど良くなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-016"
+    genre: "cooking"
+    difficulty: 1
+    question: "「みじん切り」にした玉ねぎを炒めると甘くなるのは、主にどんな効果によるもの？"
+    choices:
+      - "水分が飛んで糖が濃縮される"
+      - "塩分が増える"
+      - "デンプンが酢に変わる"
+      - "油が砂糖に変化する"
+    answer: 0
+    explanation: "加熱で水分が抜けて辛味成分が飛び、玉ねぎ本来の糖分が濃縮・カラメル化します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-017"
+    genre: "cooking"
+    difficulty: 1
+    question: "味噌汁を作るとき、味噌を煮立たせない方がよい最大の理由は？"
+    choices:
+      - "香りが飛ぶのを防ぐため"
+      - "具材が溶けるため"
+      - "塩辛さが消えるため"
+      - "色が透明になるため"
+    answer: 0
+    explanation: "沸騰させると味噌の揮発性の香り成分が失われるため、火を止める直前に溶き入れます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-018"
+    genre: "cooking"
+    difficulty: 2
+    question: "肉やパンを焼いたときに香ばしい焼き色と風味を生む、糖とアミノ酸の化学反応を何という？"
+    choices:
+      - "メイラード反応"
+      - "カラメル化"
+      - "でんぷん糊化"
+      - "酵素的褐変"
+    answer: 0
+    explanation: "120〜180℃前後で糖とアミノ酸が反応し、特有の褐色色素と香気成分が生まれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-019"
+    genre: "cooking"
+    difficulty: 2
+    question: "砂糖（ショ糖）だけを鍋で加熱したとき、香ばしい「カラメル化」が本格的に始まる温度は？"
+    choices:
+      - "約160℃以上"
+      - "約80℃以上"
+      - "約100℃ちょうど"
+      - "約240℃以上"
+    answer: 0
+    explanation: "水がある間は100℃前後に留まりますが、水が飛んで160℃を超えるとカラメル化が進みます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-020"
+    genre: "cooking"
+    difficulty: 2
+    question: "「あさり」や「しじみ」の砂抜きに最も適した水の条件はどれ？"
+    choices:
+      - "約3%の塩水"
+      - "真水"
+      - "約10%の濃い塩水"
+      - "約60℃のお湯"
+    answer: 0
+    explanation: "あさりは海水と同じ約3%（水500mLに塩15g）の暗く静かな環境でよく砂を吐きます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-021"
+    genre: "cooking"
+    difficulty: 2
+    question: "フランス料理で「野菜を薄い千切り・マッチ棒状に切る」技法を何という？"
+    choices:
+      - "ジュリエンヌ"
+      - "ブリュノワーズ"
+      - "マセドワーヌ"
+      - "ミレポワ"
+    answer: 0
+    explanation: "ジュリエンヌは細長い千切り、ブリュノワーズは細かいあられ切りを指します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-022"
+    genre: "cooking"
+    difficulty: 2
+    question: "「昆布だし」をとるとき、昆布を入れた水を沸騰させずに何℃程度で取り出すのが基本？"
+    choices:
+      - "60〜80℃程度"
+      - "30℃以下"
+      - "100℃で10分煮沸"
+      - "120℃の圧力鍋"
+    answer: 0
+    explanation: "沸騰させると昆布のぬめりや雑味が出やすいため、60℃前後でじっくり引き出します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-023"
+    genre: "cooking"
+    difficulty: 2
+    question: "「白米」を研ぐ前に水に浸ける（浸水させる）主な目的はどれ？"
+    choices:
+      - "芯まで均一にふっくら炊くため"
+      - "米の塩分を抜くため"
+      - "ビタミンCを増やすため"
+      - "米を硬く引き締めるため"
+    answer: 0
+    explanation: "夏は30分、冬は1時間ほど浸水させて吸水させることで、熱が芯まで通りやすくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-024"
+    genre: "cooking"
+    difficulty: 2
+    question: "「にんじん」や「ごぼう」などの根菜をゆでるとき、基本は水から？沸騰したお湯から？"
+    choices:
+      - "水からゆでる"
+      - "沸騰したお湯からゆでる"
+      - "氷水でゆでる"
+      - "どちらでも同じ"
+    answer: 0
+    explanation: "硬い根菜は水からじっくり温度を上げることで、表面だけ煮崩れず中まで火が通ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-025"
+    genre: "cooking"
+    difficulty: 2
+    question: "ステーキ肉を焼いた後、すぐに切らずに数分「休ませる」最大の理由は？"
+    choices:
+      - "肉汁を全体に落ち着かせて流出を防ぐため"
+      - "肉を冷たくして硬くするため"
+      - "塩分を表面に押し出すため"
+      - "脂を完全に蒸発させるため"
+    answer: 0
+    explanation: "焼きたては内部の肉汁が移動しやすいため、休ませることでジューシーさを保てます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-026"
+    genre: "cooking"
+    difficulty: 2
+    question: "「アク」が出やすい食材（ごぼう・れんこん・なす）を切ったあと色変わりを防ぐために浸けるものは？"
+    choices:
+      - "水または酢水"
+      - "牛乳"
+      - "砂糖水"
+      - "サラダ油"
+    answer: 0
+    explanation: "空気に触れてポリフェノールが酸化する褐変を防ぐため、水や酢水にさらします。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-027"
+    genre: "cooking"
+    difficulty: 2
+    question: "「ホワイトソース（ベシャメルソース）」を作る際のルーの主な材料は、小麦粉と何？"
+    choices:
+      - "バター"
+      - "オリーブオイル"
+      - "生クリーム"
+      - "コーンスターチ"
+    answer: 0
+    explanation: "バターで小麦粉を焦がさないように炒めたルーを、牛乳でのばして作ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-028"
+    genre: "cooking"
+    difficulty: 2
+    question: "「和食」で魚の生臭みを消すために、加熱前に塩を振ってしばらく置く下処理を何という？"
+    choices:
+      - "振り塩"
+      - "霜降り"
+      - "湯引き"
+      - "洗い"
+    answer: 0
+    explanation: "浸透圧で魚の表面から余分な水分とともに臭み成分が引き出されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-029"
+    genre: "cooking"
+    difficulty: 2
+    question: "「卵白」を泡立ててメレンゲを作るとき、泡立て途中で加えると泡が安定する調味料は？"
+    choices:
+      - "砂糖"
+      - "塩"
+      - "醤油"
+      - "サラダ油"
+    answer: 0
+    explanation: "砂糖には保水力があり、気泡の壁を強くしてきめ細かく崩れにくいメレンゲにします。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-030"
+    genre: "cooking"
+    difficulty: 2
+    question: "「パスタソース」のペペロンチーノで、ゆで汁とオリーブオイルを混ぜてとろみを出す技法を何という？"
+    choices:
+      - "乳化"
+      - "燻製"
+      - "マリネ"
+      - "コンフィ"
+    answer: 0
+    explanation: "ゆで汁のデンプンを助けにして油と水分を細かく分散させ、麺に絡みやすくします。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-031"
+    genre: "cooking"
+    difficulty: 2
+    question: "フランス料理で「野菜とブイヨンなどを煮た後、裏ごしして作るスープ」を何という？"
+    choices:
+      - "ポタージュ"
+      - "コンソメ"
+      - "ブイヤベース"
+      - "ガスパチョ"
+    answer: 0
+    explanation: "ポタージュはとろみのあるスープの総称で、コンソメは澄んだスープを指します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-032"
+    genre: "cooking"
+    difficulty: 2
+    question: "中華料理の「八宝菜」などで使われる、加熱前に肉や魚に卵白・片栗粉をまぶす下処理を何という？"
+    choices:
+      - "上漿"
+      - "油通し"
+      - "湯引き"
+      - "面取り"
+    answer: 0
+    explanation: "表面に薄い膜を作ることで、加熱時のうま味や水分の流出を防ぎ柔らかく仕上げます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-033"
+    genre: "cooking"
+    difficulty: 2
+    question: "「しょうゆ」の原料で、大豆・小麦・塩とともに発酵を助けるのは？"
+    choices:
+      - "麹"
+      - "イースト"
+      - "ベーキングパウダー"
+      - "酢酸菌"
+    answer: 0
+    explanation: "蒸した大豆と炒った小麦に麹菌を繁殖させた麹を食塩水と混ぜ、長期発酵させます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-034"
+    genre: "cooking"
+    difficulty: 2
+    question: "大根などを煮るときに煮崩れを防ぐため、切り口の角を薄く削り取る技法を何という？"
+    choices:
+      - "面取り"
+      - "隠し包丁"
+      - "桂むき"
+      - "飾り切り"
+    answer: 0
+    explanation: "角を丸く削ることで鍋の中でぶつかっても崩れにくくなり、見た目も美しく仕上がります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-035"
+    genre: "cooking"
+    difficulty: 3
+    question: "エスコフィエが体系化したフランス料理の「5大マザーソース」に含まれないものはどれ？"
+    choices:
+      - "マヨネーズ"
+      - "ベシャメル"
+      - "ヴルーテ"
+      - "オランデーズ"
+    answer: 0
+    explanation: "5大母ソースはベシャメル・ヴルーテ・エスパニョール・トマト・オランデーズです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-036"
+    genre: "cooking"
+    difficulty: 3
+    question: "肉や魚を低温の油脂の中に浸し、じっくり煮るように加熱するフランス料理の技法は？"
+    choices:
+      - "コンフィ"
+      - "ソテー"
+      - "ポワレ"
+      - "フランベ"
+    answer: 0
+    explanation: "鴨や鶏などを60〜90℃程度の低温の脂で長時間加熱し、柔らかく仕上げ保存性も高めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-037"
+    genre: "cooking"
+    difficulty: 3
+    question: "「ゼラチン」と「寒天」を比べたとき、一度固まった後に常温（約25℃）で口どけよく溶け始めるのはどちら？"
+    choices:
+      - "ゼラチン（約20〜25℃で溶解）"
+      - "寒天（約20〜25℃で溶解）"
+      - "どちらも約80℃で溶解"
+      - "どちらも常温では溶けない"
+    answer: 0
+    explanation: "ゼラチンは体温付近で溶けてなめらかな口どけになりますが、寒天は約85℃前後まで溶けません。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-038"
+    genre: "cooking"
+    difficulty: 3
+    question: "フランス料理の「デミグラスソース」は、どのマザーソースをさらに煮詰めて作る？"
+    choices:
+      - "エスパニョールソース"
+      - "ヴルーテソース"
+      - "オランデーズソース"
+      - "ベシャメルソース"
+    answer: 0
+    explanation: "ブラウンルーとフォンで作るエスパニョールソースを、フォンで半分ほどに煮詰めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-039"
+    genre: "cooking"
+    difficulty: 3
+    question: "「ベアルネーズソース」は、どのマザーソースにエシャロットやエストラゴンなどを加えて作る？"
+    choices:
+      - "オランデーズソース"
+      - "トマトソース"
+      - "ベシャメルソース"
+      - "ヴルーテソース"
+    answer: 0
+    explanation: "オランデーズの派生ソースで、ハーブの香りと酸味がステーキなどの肉料理に合います。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-040"
+    genre: "cooking"
+    difficulty: 3
+    question: "フランス料理で「野菜（主に玉ねぎ・にんじん・セロリ）」を香味野菜としてまとめた名称は？"
+    choices:
+      - "ミルポワ"
+      - "ブイヨン"
+      - "シャンピニオン"
+      - "デュクセル"
+    answer: 0
+    explanation: "ミルポワ（またはミレポワ）はフォンや煮込み料理の土台となる香味野菜の組み合わせです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-041"
+    genre: "cooking"
+    difficulty: 3
+    question: "「ブーケガルニ」とは、煮込み料理の香りづけに束ねて使う何のこと？"
+    choices:
+      - "香草の束"
+      - "乾燥きのこの詰め合わせ"
+      - "柑橘類の皮のすりおろし"
+      - "魚介の骨のだしパック"
+    answer: 0
+    explanation: "タイム・ローリエ・パセリの茎などを糸で縛り、煮込みが終わったら取り出します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-042"
+    genre: "cooking"
+    difficulty: 3
+    question: "生クリームを泡立てるとき、泡立てすぎると分離してできてしまう乳製品は？"
+    choices:
+      - "バター"
+      - "クリームチーズ"
+      - "サワークリーム"
+      - "マスカルポーネ"
+    answer: 0
+    explanation: "脂肪球の膜が壊れて脂肪分同士が結合し、固形のバターと液体のバターミルクに分かれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-043"
+    genre: "cooking"
+    difficulty: 3
+    question: "チョコレートを溶かして再結晶させ、ツヤとパリッとした食感を引き出す温度調整作業を何という？"
+    choices:
+      - "テンパリング"
+      - "キャラメリゼ"
+      - "ナパージュ"
+      - "グラッセ"
+    answer: 0
+    explanation: "カカオバターの結晶型を最も安定したV型に整えることで、口どけと光沢がよくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-044"
+    genre: "cooking"
+    difficulty: 3
+    question: "パン作りの際、小麦粉のタンパク質（グリアジンとグルテニン）に水を加えてこねると何ができる？"
+    choices:
+      - "グルテン"
+      - "ペクチン"
+      - "ゼラチン"
+      - "デキストリン"
+    answer: 0
+    explanation: "網目状のグルテンが発酵で生まれる炭酸ガスを包み込み、パンがふっくら膨らみます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-045"
+    genre: "cooking"
+    difficulty: 3
+    question: "生のパイナップルやキウイをゼラチンゼリーに入れると固まらない主な原因は？"
+    choices:
+      - "タンパク質分解酵素が含まれるため"
+      - "酸が強すぎて水が凍るため"
+      - "糖分が多すぎて溶けるため"
+      - "水分が多すぎるため"
+    answer: 0
+    explanation: "ブロメラインなどの酵素がゼラチン（タンパク質）を分解してしまうため、加熱するか寒天を使います。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-046"
+    genre: "cooking"
+    difficulty: 3
+    question: "和菓子や料理で使われる「寒天」の主な原料となる海藻はどれ？"
+    choices:
+      - "テングサ"
+      - "昆布"
+      - "わかめ"
+      - "もずく"
+    answer: 0
+    explanation: "テングサなどの紅藻類を煮出して凍結・乾燥させた植物性の凝固剤で、室温でも固まります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-047"
+    genre: "cooking"
+    difficulty: 3
+    question: "「にんじん」の煮物を柔らかくするために使う、重曹を少量加えたときに起きる主な作用は？"
+    choices:
+      - "アルカリ性になりペクチンが分解されやすくなる"
+      - "酸性になり細胞が引き締まる"
+      - "水分が凍結して繊維が壊れる"
+      - "糖分が増えて水分が抜ける"
+    answer: 0
+    explanation: "重曹でアルカリ性に傾くと植物細胞のペクチンが軟化しますが、入れすぎると苦くなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-048"
+    genre: "cooking"
+    difficulty: 3
+    question: "「ソテー」と「ポワレ」の違いで、一般的に「ポワレ」はフランス料理でどのような調理法？"
+    choices:
+      - "フタをして蒸し焼きにする"
+      - "直火の網で炙る"
+      - "大量の油で素揚げする"
+      - "沸騰した湯で茹でる"
+    answer: 0
+    explanation: "伝統的には蓋をして蒸し焼き、現代では皮目を香ばしく焼き脂をかけるアロゼもポワレと呼びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-049"
+    genre: "cooking"
+    difficulty: 3
+    question: "「和食」で魚や肉をいったん熱湯にくぐらせてすぐ冷水に落とし、臭みやぬめりを取る下処理は？"
+    choices:
+      - "霜降り"
+      - "けんちん"
+      - "含め煮"
+      - "田楽"
+    answer: 0
+    explanation: "表面のタンパク質だけが白く霜が降りたように固まることから「霜降り」と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-050"
+    genre: "cooking"
+    difficulty: 3
+    question: "「バルサミコ酢」の伝統的な製法で、主な原料として使われる果実はどれ？"
+    choices:
+      - "ブドウ"
+      - "リンゴ"
+      - "レモン"
+      - "イチジク"
+    answer: 0
+    explanation: "ブドウの果汁（モスト）を煮詰めて木樽で長期間熟成させたイタリア・モデナ地方の酢です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-001"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の伝統芸能で、面をつけ、シテとワキが中心となって演じる舞踊劇は何ですか？"
+    choices:
+      - "能"
+      - "歌舞伎"
+      - "文楽"
+      - "落語"
+    answer: 0
+    explanation: "能は室町時代に観阿弥・世阿弥によって大成され、能面を用いるのが大きな特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-002"
+    genre: "culture"
+    difficulty: 1
+    question: "毎年7月17日に前祭の山鉾巡行が行われる、京都の代表的な祭りは何ですか？"
+    choices:
+      - "祇園祭"
+      - "葵祭"
+      - "時代祭"
+      - "天神祭"
+    answer: 0
+    explanation: "祇園祭は八坂神社の祭礼で、日本三大祭りの一つとして千年以上の歴史を持ちます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-003"
+    genre: "culture"
+    difficulty: 1
+    question: "茶道において、千利休が確立したとされる、簡素で静かな美意識を何といいますか？"
+    choices:
+      - "わび茶"
+      - "闘茶"
+      - "書院茶"
+      - "大名茶"
+    answer: 0
+    explanation: "わび茶は質素な草庵の茶室で客と心を通わせる茶の湯の様式で、千利休が大成しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-004"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の正月飾りのうち、玄関の両側に立てて年神様の目印とするものは何ですか？"
+    choices:
+      - "門松"
+      - "鏡餅"
+      - "破魔矢"
+      - "羽子板"
+    answer: 0
+    explanation: "門松は常緑の松や竹を用い、正月に家を訪れる年神様が迷わず降り立つための依り代です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-005"
+    genre: "culture"
+    difficulty: 1
+    question: "「富嶽三十六景」で世界的に知られる江戸時代後期の浮世絵師は誰ですか？"
+    choices:
+      - "葛飾北斎"
+      - "歌川広重"
+      - "喜多川歌麿"
+      - "東洲斎写楽"
+    answer: 0
+    explanation: "葛飾北斎は「神奈川沖浪裏」を含む「富嶽三十六景」で西洋の画家にも大きな影響を与えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-006"
+    genre: "culture"
+    difficulty: 1
+    question: "三味線の伴奏で語る「浄瑠璃」に合わせて人形を操る伝統芸能を何といいますか？"
+    choices:
+      - "文楽"
+      - "狂言"
+      - "歌舞伎"
+      - "雅楽"
+    answer: 0
+    explanation: "文楽は太夫・三味線・人形遣いの三業が一体となって上演する人形浄瑠璃です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-007"
+    genre: "culture"
+    difficulty: 1
+    question: "日本食の基本とされる、ご飯・汁物・3つのおかずで構成される献立形式を何といいますか？"
+    choices:
+      - "一汁三菜"
+      - "懐石料理"
+      - "精進料理"
+      - "本膳料理"
+    answer: 0
+    explanation: "一汁三菜は栄養バランスに優れた和食の基本形で、ユネスコ無形文化遺産でも評価されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-008"
+    genre: "culture"
+    difficulty: 1
+    question: "折り紙でよく作られる、平和の象徴としても親しまれる鳥は何ですか？"
+    choices:
+      - "鶴"
+      - "鳩"
+      - "鷲"
+      - "燕"
+    answer: 0
+    explanation: "折り鶴は長寿や吉祥の象徴であり、千羽鶴は病気平癒や平和への祈りを込めて折られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-009"
+    genre: "culture"
+    difficulty: 1
+    question: "「五・七・五」の17音で構成され、季語を入れるのを基本とする短詩は何ですか？"
+    choices:
+      - "俳句"
+      - "短歌"
+      - "川柳"
+      - "都々逸"
+    answer: 0
+    explanation: "俳句は五・七・五の定型と季語を特徴とし、江戸時代に松尾芭蕉が芸術性を高めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-010"
+    genre: "culture"
+    difficulty: 1
+    question: "毎年12月31日の大晦日に、煩悩を払うために寺院で108回鳴らすものを何といいますか？"
+    choices:
+      - "除夜の鐘"
+      - "初鐘"
+      - "梵鐘祭"
+      - "時の鐘"
+    answer: 0
+    explanation: "除夜の鐘は人間の108の煩悩を一つずつ消し去り、清らかな心で新年を迎える仏教行事です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-011"
+    genre: "culture"
+    difficulty: 1
+    question: "奈良県にある、世界最古級の木造建築物として知られる寺院は何ですか？"
+    choices:
+      - "法隆寺"
+      - "東大寺"
+      - "薬師寺"
+      - "唐招提寺"
+    answer: 0
+    explanation: "法隆寺は聖徳太子ゆかりの寺院で、1993年に日本初の世界文化遺産の一つに登録されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-012"
+    genre: "culture"
+    difficulty: 1
+    question: "着物を着るとき、通常の慶事では左右どちらの襟を上（前）にして合わせますか？"
+    choices:
+      - "右前（自分の左襟を上に重ねる）"
+      - "左前（自分の右襟を上に重ねる）"
+      - "男女で逆にする"
+      - "年齢で決める"
+    answer: 0
+    explanation: "着物は相手から見て「y」の字になる「右前（自分の左襟を上に重ねる）」が正しい着方です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-013"
+    genre: "culture"
+    difficulty: 1
+    question: "沖縄の伝統的な弦楽器で、胴の部分にヘビの皮（または人工皮）を張るものは何ですか？"
+    choices:
+      - "三線"
+      - "三味線"
+      - "琵琶"
+      - "箏"
+    answer: 0
+    explanation: "三線は琉球王国時代に伝来した楽器で、本土の三味線のルーツとされています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-014"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の伝統的な武道で、竹刀を用いて防具をつけた相手を打突する競技は何ですか？"
+    choices:
+      - "剣道"
+      - "居合道"
+      - "弓道"
+      - "柔道"
+    answer: 0
+    explanation: "剣道は剣術から発展した武道で、面・小手・胴・突きの四つの有効打突部位があります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-015"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の伝統的な風呂敷は、どんな形の1枚の布から作られていますか？"
+    choices:
+      - "ほぼ正方形"
+      - "正三角形"
+      - "細長い長方形"
+      - "円形"
+    answer: 0
+    explanation: "風呂敷は1枚の四角い布で、結び方を変えることで大小さまざまな形の荷物を包めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-016"
+    genre: "culture"
+    difficulty: 1
+    question: "7月7日の七夕に、願い事を書いて笹の葉に吊るす細長い紙を何といいますか？"
+    choices:
+      - "短冊"
+      - "絵馬"
+      - "お札"
+      - "色紙"
+    answer: 0
+    explanation: "七夕の短冊は織姫の機織りの技術にならい、手芸や学問の上達を願った習わしに由来します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-017"
+    genre: "culture"
+    difficulty: 1
+    question: "日本三大庭園に数えられる、金沢市の「兼六園」、岡山市の「後楽園」ともう一つはどこですか？"
+    choices:
+      - "偕楽園"
+      - "栗林公園"
+      - "六義園"
+      - "縮景園"
+    answer: 0
+    explanation: "偕楽園は茨城県水戸市にあり、徳川斉昭が1842年に開園した梅の名所として知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-018"
+    genre: "culture"
+    difficulty: 2
+    question: "「和食；日本人の伝統的な食文化」がユネスコ無形文化遺産に登録されたのは何年ですか？"
+    choices:
+      - "2013年"
+      - "2008年"
+      - "2010年"
+      - "2016年"
+    answer: 0
+    explanation: "和食は自然を尊重する精神と季節感などが評価され、2013年12月にユネスコ無形文化遺産に登録されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-019"
+    genre: "culture"
+    difficulty: 2
+    question: "2024年7月に世界文化遺産に登録された、新潟県にある遺産は何ですか？"
+    choices:
+      - "佐渡島の金山"
+      - "富岡製糸場"
+      - "百舌鳥・古市古墳群"
+      - "石見銀山"
+    answer: 0
+    explanation: "「佐渡島の金山」は手工業による伝統的採掘・精錬技術の価値が認められ、2024年に登録されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-020"
+    genre: "culture"
+    difficulty: 2
+    question: "2024年12月にユネスコ無形文化遺産に登録された、こうじ菌を用いる日本の技は何ですか？"
+    choices:
+      - "伝統的酒造り"
+      - "和紙"
+      - "風流踊"
+      - "書道"
+    answer: 0
+    explanation: "「伝統的酒造り」は杜氏・蔵人らがこうじ菌を用いて日本酒や焼酎、泡盛等を醸す技術です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-021"
+    genre: "culture"
+    difficulty: 2
+    question: "江戸時代の浮世絵「東海道五十三次（保永堂版）」を描いた絵師は誰ですか？"
+    choices:
+      - "歌川広重"
+      - "葛飾北斎"
+      - "歌川国芳"
+      - "鈴木春信"
+    answer: 0
+    explanation: "歌川広重は抒情的な風景画で人気を博し、雨や雪の表現は印象派の画家にも影響を与えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-022"
+    genre: "culture"
+    difficulty: 2
+    question: "歌舞伎の舞台で、役者が感情の高まりを示すために顔を赤や藍で誇張して描く化粧を何といいますか？"
+    choices:
+      - "隈取"
+      - "お歯黒"
+      - "紅差し"
+      - "白塗り"
+    answer: 0
+    explanation: "隈取は血管や筋肉を誇張した化粧で、赤は正義や勇気、藍は悪役や怨霊などを表します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-023"
+    genre: "culture"
+    difficulty: 2
+    question: "京都の伝統工芸品で、鮮やかな色彩と糸目糊による防染技法を特徴とする染め物は何ですか？"
+    choices:
+      - "京友禅"
+      - "大島紬"
+      - "結城紬"
+      - "江戸小紋"
+    answer: 0
+    explanation: "京友禅は江戸時代に宮崎友禅斎によって確立されたとされ、絵画的な美しい模様が特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-024"
+    genre: "culture"
+    difficulty: 2
+    question: "茶室に入る際、身分の違いなく頭を下げてくぐるように設けられた小さな入り口を何といいますか？"
+    choices:
+      - "躙口"
+      - "床の間"
+      - "縁側"
+      - "欄間"
+    answer: 0
+    explanation: "躙口（にじりぐち）は千利休の工夫とされ、武士も刀を外して入る平等な空間を演出します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-025"
+    genre: "culture"
+    difficulty: 2
+    question: "生け花（華道）の最も基本的な三つの役枝は、「真」「副」ともう一つは何ですか？"
+    choices:
+      - "控"
+      - "留"
+      - "留め"
+      - "心"
+    answer: 0
+    explanation: "生け花の基本構成は天・地・人に例えられる「真（しん）・副（そえ）・控（ひかえ）」の三本です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-026"
+    genre: "culture"
+    difficulty: 2
+    question: "岐阜県の白川郷とともに「白川郷・五箇山の合掌造り集落」として世界遺産に登録された県はどこですか？"
+    choices:
+      - "富山県"
+      - "石川県"
+      - "福井県"
+      - "長野県"
+    answer: 0
+    explanation: "五箇山は富山県南砺市にあり、豪雪に耐える急勾配の茅葺き屋根を持つ合掌造りが残ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-027"
+    genre: "culture"
+    difficulty: 2
+    question: "2022年にユネスコ無形文化遺産に登録された、各地の盆踊りや念仏踊りなど41件の総称は何ですか？"
+    choices:
+      - "風流踊"
+      - "来訪神"
+      - "山・鉾・屋台行事"
+      - "神楽"
+    answer: 0
+    explanation: "風流踊（ふりゅうおどり）は2009年登録の「チャッキラコ」を拡張する形で登録されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-028"
+    genre: "culture"
+    difficulty: 2
+    question: "石川県能登半島で発展した、幾重にも漆を塗り重ねた堅牢で華麗な漆器を何といいますか？"
+    choices:
+      - "輪島塗"
+      - "津軽塗"
+      - "会津塗"
+      - "越前漆器"
+    answer: 0
+    explanation: "輪島塗は地元の珪藻土（輪島地の粉）を漆に混ぜた下地と、沈金や蒔絵の加飾が特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-029"
+    genre: "culture"
+    difficulty: 2
+    question: "能楽をユネスコの「人類の口承及び無形遺産に関する傑作」に宣言した年はいつですか？"
+    choices:
+      - "2001年"
+      - "1998年"
+      - "2005年"
+      - "2008年"
+    answer: 0
+    explanation: "能楽は2001年に傑作宣言を受け、その後2008年に無形文化遺産の代表一覧表へ記載されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-030"
+    genre: "culture"
+    difficulty: 2
+    question: "雅楽で使われる管楽器で、17本の竹管を束ねて和音（合竹）を奏でるものは何ですか？"
+    choices:
+      - "笙"
+      - "篳篥"
+      - "龍笛"
+      - "尺八"
+    answer: 0
+    explanation: "笙（しょう）は「天から差し込む光」を表す音色とされ、雅楽の三管の一つです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-031"
+    genre: "culture"
+    difficulty: 2
+    question: "落語の演目で、最後に物語を締めくくる「落ち」の別名は何ですか？"
+    choices:
+      - "サゲ"
+      - "マクラ"
+      - "オビ"
+      - "ツカミ"
+    answer: 0
+    explanation: "落語は導入の「マクラ」、本編、そして結びの「サゲ（落ち）」という構成で語られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-032"
+    genre: "culture"
+    difficulty: 2
+    question: "日本三大和牛に数えられることが多い「神戸牛」「松阪牛」と、滋賀県のブランド牛は何ですか？"
+    choices:
+      - "近江牛"
+      - "米沢牛"
+      - "飛騨牛"
+      - "宮崎牛"
+    answer: 0
+    explanation: "近江牛は日本最古のブランド和牛とも言われ、江戸時代には将軍家への献上品ともなりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-033"
+    genre: "culture"
+    difficulty: 2
+    question: "青森ねぶた祭で、山車の周りを「ラッセラー」の掛け声とともに跳ねながら踊る参加者を何といいますか？"
+    choices:
+      - "跳人"
+      - "囃子方"
+      - "引き手"
+      - "踊り子"
+    answer: 0
+    explanation: "跳人（ハネト）は花笠や浴衣などの正装を身につければ、観光客でも自由に参加できます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-034"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統的な建築様式で、角柱を立て、床の間や違い棚などを設ける室町時代発祥の様式は何ですか？"
+    choices:
+      - "書院造"
+      - "寝殿造"
+      - "数寄屋造"
+      - "高床式"
+    answer: 0
+    explanation: "書院造は室町時代に武家屋敷から発展し、畳を敷き詰める現代の和室の原型となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-035"
+    genre: "culture"
+    difficulty: 3
+    question: "2026年12月にユネスコ無形文化遺産への登録が決定した、日本の伝統文化（国内24件目）は何ですか？"
+    choices:
+      - "書道"
+      - "温泉文化"
+      - "盆栽"
+      - "折り紙"
+    answer: 0
+    explanation: "「書道」は筆・墨・硯・紙を用いた文字表現として、2026年12月1日に登録が決定しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-036"
+    genre: "culture"
+    difficulty: 3
+    question: "「人間国宝」という通称は、文化財保護法における何の保持者を指しますか？"
+    choices:
+      - "重要無形文化財"
+      - "重要有形民俗文化財"
+      - "重要伝統的建造物群"
+      - "選定保存技術"
+    answer: 0
+    explanation: "重要無形文化財の各個認定保持者が一般に「人間国宝」と呼ばれ、1954年の法改正で制度が整備されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-037"
+    genre: "culture"
+    difficulty: 3
+    question: "日本の国宝「風神雷神図屏風」を描いた江戸時代初期の絵師（建仁寺蔵）は誰ですか？"
+    choices:
+      - "俵屋宗達"
+      - "尾形光琳"
+      - "狩野永徳"
+      - "長谷川等伯"
+    answer: 0
+    explanation: "俵屋宗達は琳派の祖の一人で、後に尾形光琳や酒井抱一がその構図を受け継いで模写しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-038"
+    genre: "culture"
+    difficulty: 3
+    question: "能楽の理論書『風姿花伝』を著した室町時代の能役者・劇作家は誰ですか？"
+    choices:
+      - "世阿弥"
+      - "観阿弥"
+      - "金春禅竹"
+      - "近松門左衛門"
+    answer: 0
+    explanation: "世阿弥は父・観阿弥の教えをもとに『風姿花伝』で「秘すれば花」など能の美学を体系化しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-039"
+    genre: "culture"
+    difficulty: 3
+    question: "安土桃山時代に「松林図屏風」（国宝）を描いた絵師は誰ですか？"
+    choices:
+      - "長谷川等伯"
+      - "狩野永徳"
+      - "海北友松"
+      - "雪舟"
+    answer: 0
+    explanation: "長谷川等伯の水墨画「松林図屏風」は、余白を活かした静謐な空間表現で高く評価されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-040"
+    genre: "culture"
+    difficulty: 3
+    question: "茶の湯の道具で、抹茶を入れるための漆塗りの容器（薄茶器）を一般に何といいますか？"
+    choices:
+      - "棗"
+      - "茶入"
+      - "水指"
+      - "建水"
+    answer: 0
+    explanation: "棗（なつめ）は主に薄茶を入れる木製漆塗りの容器で、濃茶を入れる陶製の茶入と区別されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-041"
+    genre: "culture"
+    difficulty: 3
+    question: "日本の伝統的な「一関の餅」や「南部鉄器」がある県と同じ、岩手で受け継がれる手漉き和紙ではなく、島根県（石見）の手漉き和紙は何ですか？"
+    choices:
+      - "石州半紙"
+      - "細川紙"
+      - "本美濃紙"
+      - "越前和紙"
+    answer: 0
+    explanation: "石州半紙は島根県の伝統和紙で、2009年にユネスコ無形文化遺産に単独登録された歴史を持ちます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-042"
+    genre: "culture"
+    difficulty: 3
+    question: "平安時代末期の国宝「鳥獣人物戯画」を所蔵している京都の寺院はどこですか？"
+    choices:
+      - "高山寺"
+      - "東寺"
+      - "仁和寺"
+      - "妙心寺"
+    answer: 0
+    explanation: "高山寺は明恵上人が中興した寺院で、甲乙丙丁の全4巻からなる鳥獣人物戯画を所蔵しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-043"
+    genre: "culture"
+    difficulty: 3
+    question: "日本の伝統的な色のうち、京都の宮中で最高位の色として天皇の服色とされた「禁色」の一つは何ですか？"
+    choices:
+      - "黄櫨染"
+      - "藍色"
+      - "茜色"
+      - "萌黄色"
+    answer: 0
+    explanation: "黄櫨染（こうろぜん）は太陽の色を象徴するとされ、平安時代以降、天皇以外の使用が禁じられました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-044"
+    genre: "culture"
+    difficulty: 3
+    question: "歌舞伎で、1人の役者が複数の役を素早く演じ分ける演出技法を何といいますか？"
+    choices:
+      - "早替り"
+      - "宙乗り"
+      - "見得"
+      - "六方"
+    answer: 0
+    explanation: "早替りは衣装の引き抜きや吹き替えを駆使して観客を驚かせる、歌舞伎ならではのケレン（演出）です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-045"
+    genre: "culture"
+    difficulty: 3
+    question: "1964年の東京五輪で「国立代々木競技場」を設計した日本の建築家は誰ですか？"
+    choices:
+      - "丹下健三"
+      - "黒川紀章"
+      - "安藤忠雄"
+      - "槇文彦"
+    answer: 0
+    explanation: "丹下健三が設計した吊り屋根構造の代々木競技場は、世界的にも高く評価される戦後建築の名作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-046"
+    genre: "culture"
+    difficulty: 3
+    question: "香道において、香木の香りの違いを聞き分けて当てる代表的な遊び（組香）の一つは何ですか？"
+    choices:
+      - "源氏香"
+      - "貝合わせ"
+      - "投扇興"
+      - "蹴鞠"
+    answer: 0
+    explanation: "源氏香は5種の香を焚き、同じ香りの組み合わせを5本の縦線（源氏香之図）で記す風雅な芸道です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-047"
+    genre: "culture"
+    difficulty: 3
+    question: "陶磁器で、割れた器を漆で接着し、継ぎ目を金粉などで装飾して再生させる伝統技法を何といいますか？"
+    choices:
+      - "金継ぎ"
+      - "釉薬"
+      - "象嵌"
+      - "赤絵"
+    answer: 0
+    explanation: "金継ぎは傷跡を景色として愛でる日本の美意識を象徴する修復技法で、海外でも人気です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-048"
+    genre: "culture"
+    difficulty: 3
+    question: "雅楽において、左舞（唐楽）の舞人が主に身につける衣装の基調色は何色ですか？"
+    choices:
+      - "赤系"
+      - "緑系"
+      - "白系"
+      - "黒系"
+    answer: 0
+    explanation: "雅楽では中国・西域由来の左舞（唐楽）は赤系統、朝鮮半島由来の右舞（高麗楽）は緑系統が基本です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-049"
+    genre: "culture"
+    difficulty: 3
+    question: "備前焼が生産されている岡山県備前市で、釉薬を使わず松割木で焼き締める際に稲わらを巻いてできる緋色の模様を何といいますか？"
+    choices:
+      - "緋襷"
+      - "胡麻"
+      - "桟切"
+      - "志野"
+    answer: 0
+    explanation: "緋襷（ひだすき）は、炎の直接当たらない部分に巻いた稲わらの成分が反応して現れる赤い模様です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-050"
+    genre: "culture"
+    difficulty: 3
+    question: "文楽の人形を一体動かすのに必要な人形遣いの人数は何人ですか？"
+    choices:
+      - "3人"
+      - "2人"
+      - "1人"
+      - "4人"
+    answer: 0
+    explanation: "文楽は主遣い（頭と右手）、左遣い（左手）、足遣い（両足）の3人遣いで繊細な動きを表現します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-001"
+    genre: "literature"
+    difficulty: 1
+    question: "長編小説『吾輩は猫である』や『坊っちゃん』を書いた明治時代の文豪は誰ですか？"
+    choices:
+      - "夏目漱石"
+      - "森鴎外"
+      - "芥川龍之介"
+      - "太宰治"
+    answer: 0
+    explanation: "夏目漱石は『吾輩は猫である』で作家として成功し、のち『こころ』など数々の名作を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-002"
+    genre: "literature"
+    difficulty: 1
+    question: "平安時代に『源氏物語』を書いたとされる女流作家は誰ですか？"
+    choices:
+      - "紫式部"
+      - "清少納言"
+      - "和泉式部"
+      - "赤染衛門"
+    answer: 0
+    explanation: "紫式部は藤原道長の娘・中宮彰子に仕えながら、光源氏を描く長編『源氏物語』を執筆しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-003"
+    genre: "literature"
+    difficulty: 1
+    question: "「春はあけぼの」の書き出しで有名な、清少納言が著した随筆は何ですか？"
+    choices:
+      - "枕草子"
+      - "徒然草"
+      - "方丈記"
+      - "更級日記"
+    answer: 0
+    explanation: "『枕草子』は『方丈記』『徒然草』と並んで日本三大随筆に数えられます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-004"
+    genre: "literature"
+    difficulty: 1
+    question: "童話『銀河鉄道の夜』や詩「雨ニモマケズ」で知られる岩手県出身の作家は誰ですか？"
+    choices:
+      - "宮沢賢治"
+      - "石川啄木"
+      - "新美南吉"
+      - "小川未明"
+    answer: 0
+    explanation: "宮沢賢治は農学校教師などを務めながら、独自の自然観に基づく童話や詩を数多く残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-005"
+    genre: "literature"
+    difficulty: 1
+    question: "「国境の長いトンネルを抜けると雪国であった。」で始まる『雪国』の作者は誰ですか？"
+    choices:
+      - "川端康成"
+      - "谷崎潤一郎"
+      - "三島由紀夫"
+      - "志賀直哉"
+    answer: 0
+    explanation: "川端康成は新潟県湯沢町を舞台に『雪国』を描き、1968年に日本人初のノーベル文学賞を受賞しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-006"
+    genre: "literature"
+    difficulty: 1
+    question: "小説『走れメロス』や『人間失格』を書いた昭和時代の作家は誰ですか？"
+    choices:
+      - "太宰治"
+      - "坂口安吾"
+      - "織田作之助"
+      - "中原中也"
+    answer: 0
+    explanation: "太宰治は青森県出身の無頼派作家で、人間の弱さや葛藤をみずみずしい文体で描きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-007"
+    genre: "literature"
+    difficulty: 1
+    question: "紀行文『おくのほそ道』を著した江戸時代の俳人は誰ですか？"
+    choices:
+      - "松尾芭蕉"
+      - "与謝蕪村"
+      - "小林一茶"
+      - "正岡子規"
+    answer: 0
+    explanation: "松尾芭蕉は弟子の曾良とともに東北・北陸を旅し、『おくのほそ道』に名句を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-008"
+    genre: "literature"
+    difficulty: 1
+    question: "短編小説『羅生門』や『蜘蛛の糸』を書いた大正時代の作家は誰ですか？"
+    choices:
+      - "芥川龍之介"
+      - "菊池寛"
+      - "谷崎潤一郎"
+      - "有島武郎"
+    answer: 0
+    explanation: "芥川龍之介は古典に題材を得た知的な短編小説を得意とし、彼の名を冠した芥川賞が設けられました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-009"
+    genre: "literature"
+    difficulty: 1
+    question: "「つれづれなるまゝに」の書き出しで知られる『徒然草』の作者は誰ですか？"
+    choices:
+      - "吉田兼好"
+      - "鴨長明"
+      - "西行"
+      - "松尾芭蕉"
+    answer: 0
+    explanation: "『徒然草』は鎌倉時代末期に吉田兼好（兼好法師）が書いたとされる随筆文学の代表作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-010"
+    genre: "literature"
+    difficulty: 1
+    question: "「ゆく河の流れは絶えずして」で始まる『方丈記』を著した鎌倉時代の随筆家は誰ですか？"
+    choices:
+      - "鴨長明"
+      - "吉田兼好"
+      - "清少納言"
+      - "藤原俊成"
+    answer: 0
+    explanation: "鴨長明は京都の災害や飢饉を経験した末に隠棲し、無常観を『方丈記』に記しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-011"
+    genre: "literature"
+    difficulty: 1
+    question: "小説『舞姫』や『高瀬舟』を書いた明治時代の文豪は誰ですか？"
+    choices:
+      - "森鴎外"
+      - "夏目漱石"
+      - "坪内逍遥"
+      - "島崎藤村"
+    answer: 0
+    explanation: "森鴎外は軍医としても最高位に就きながら、翻訳や小説・史伝で近代文学を牽引しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-012"
+    genre: "literature"
+    difficulty: 1
+    question: "児童文学『ごんぎつね』や『手袋を買いに』を書いた愛知県出身の作家は誰ですか？"
+    choices:
+      - "新美南吉"
+      - "宮沢賢治"
+      - "椋鳩十"
+      - "浜田広介"
+    answer: 0
+    explanation: "新美南吉は29歳で早逝しましたが、『ごんぎつね』など心に残る児童文学を多数遺しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-013"
+    genre: "literature"
+    difficulty: 1
+    question: "「祇園精舎の鐘の声、諸行無常の響きあり」で始まる軍記物語は何ですか？"
+    choices:
+      - "平家物語"
+      - "太平記"
+      - "保元物語"
+      - "源平盛衰記"
+    answer: 0
+    explanation: "『平家物語』は平家の栄華と没落を描いた鎌倉時代の軍記物語で、琵琶法師により語り継がれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-014"
+    genre: "literature"
+    difficulty: 1
+    question: "1994年に日本人2人目のノーベル文学賞を受賞した作家は誰ですか？"
+    choices:
+      - "大江健三郎"
+      - "川端康成"
+      - "安部公房"
+      - "遠藤周作"
+    answer: 0
+    explanation: "大江健三郎は『個人的な体験』『万延元年のフットボール』などで国際的に高く評価されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-015"
+    genre: "literature"
+    difficulty: 1
+    question: "『ノルウェイの森』や『海辺のカフカ』で世界的に人気の現代日本の小説家は誰ですか？"
+    choices:
+      - "村上春樹"
+      - "村上龍"
+      - "東野圭吾"
+      - "伊坂幸太郎"
+    answer: 0
+    explanation: "村上春樹の作品は50以上の言語に翻訳され、世界各国で幅広い読者に愛読されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-016"
+    genre: "literature"
+    difficulty: 1
+    question: "「日本現存最古の歌集」と呼ばれ、約4,500首を収める奈良時代の和歌集は何ですか？"
+    choices:
+      - "万葉集"
+      - "古今和歌集"
+      - "新古今和歌集"
+      - "百人一首"
+    answer: 0
+    explanation: "『万葉集』には天皇から防人まで幅広い身分の歌が収められ、大伴家持の編纂が有力視されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-017"
+    genre: "literature"
+    difficulty: 1
+    question: "「物語の出で来はじめの祖（おや）」と『源氏物語』に記された、日本最古級の物語は何ですか？"
+    choices:
+      - "竹取物語"
+      - "伊勢物語"
+      - "宇津保物語"
+      - "落窪物語"
+    answer: 0
+    explanation: "『竹取物語』はかぐや姫の誕生と昇天を描く平安時代初期の作品で、日本最古の物語文学です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-018"
+    genre: "literature"
+    difficulty: 2
+    question: "1968年に日本人初のノーベル文学賞を受賞した川端康成の受賞記念講演の演題は何ですか？"
+    choices:
+      - "美しい日本の私―その序説"
+      - "あいまいな日本の私"
+      - "日本文学の美と心"
+      - "雪国の美学"
+    answer: 0
+    explanation: "川端の講演「美しい日本の私」に対し、1994年の大江健三郎の講演は「あいまいな日本の私」でした。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-019"
+    genre: "literature"
+    difficulty: 2
+    question: "『源氏物語』全54帖のうち、最後の帖のタイトルは何ですか？"
+    choices:
+      - "夢浮橋"
+      - "桐壺"
+      - "浮舟"
+      - "橋姫"
+    answer: 0
+    explanation: "『源氏物語』は第1帖「桐壺」から始まり、宇治十帖の最終章である第54帖「夢浮橋」で幕を閉じます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-020"
+    genre: "literature"
+    difficulty: 2
+    question: "『金閣寺』や『仮面の告白』を著した昭和の小説家は誰ですか？"
+    choices:
+      - "三島由紀夫"
+      - "安部公房"
+      - "太宰治"
+      - "大江健三郎"
+    answer: 0
+    explanation: "三島由紀夫は1950年の金閣放火事件に材を取った『金閣寺』などで世界的な名声を得ました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-021"
+    genre: "literature"
+    difficulty: 2
+    question: "1205年に後鳥羽上皇の命で一応の完成を見た、藤原定家らが撰者の勅撰和歌集は何ですか？"
+    choices:
+      - "新古今和歌集"
+      - "古今和歌集"
+      - "千載和歌集"
+      - "新勅撰和歌集"
+    answer: 0
+    explanation: "『新古今和歌集』は8番目の勅撰和歌集で、幽玄や余情を重んじる技巧的な和歌が約2,000首収められています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-022"
+    genre: "literature"
+    difficulty: 2
+    question: "日本初の近代長編小説とされる『浮雲』を言文一致体で書いた作家は誰ですか？"
+    choices:
+      - "二葉亭四迷"
+      - "尾崎紅葉"
+      - "幸田露伴"
+      - "坪内逍遥"
+    answer: 0
+    explanation: "二葉亭四迷は『浮雲』で話し言葉に近い言文一致体を試み、日本近代文学の先駆者となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-023"
+    genre: "literature"
+    difficulty: 2
+    question: "芥川賞の史上最年少受賞記録（19歳）を持つ、綿矢りさの受賞作は何ですか？"
+    choices:
+      - "蹴りたい背中"
+      - "蛇にピアス"
+      - "インストール"
+      - "かわいそうだね？"
+    answer: 0
+    explanation: "2004年発表の第130回芥川賞で、19歳の綿矢りさ『蹴りたい背中』と20歳の金原ひとみ『蛇にピアス』が同時受賞しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-024"
+    genre: "literature"
+    difficulty: 2
+    question: "明治時代に歌集『みだれ髪』を発表し、浪漫主義を代表した歌人は誰ですか？"
+    choices:
+      - "与謝野晶子"
+      - "樋口一葉"
+      - "正岡子規"
+      - "若山牧水"
+    answer: 0
+    explanation: "与謝野晶子は情熱的な恋愛歌を収めた『みだれ髪』で一世を風靡し、『源氏物語』の現代語訳も手がけました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-025"
+    genre: "literature"
+    difficulty: 2
+    question: "『たけくらべ』や『にごりえ』を執筆し、24歳で亡くなった明治の女流作家は誰ですか？"
+    choices:
+      - "樋口一葉"
+      - "与謝野晶子"
+      - "平塚らいてう"
+      - "田村俊子"
+    answer: 0
+    explanation: "樋口一葉はわずかな活動期間に『たけくらべ』などの傑作を残し、2004年から旧五千円札の肖像になりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-026"
+    genre: "literature"
+    difficulty: 2
+    question: "江戸時代後期に『南総里見八犬伝』という長編読本を完成させた作家は誰ですか？"
+    choices:
+      - "曲亭馬琴"
+      - "十返舎一九"
+      - "井原西鶴"
+      - "上田秋成"
+    answer: 0
+    explanation: "曲亭馬琴（滝沢馬琴）は28年の歳月をかけて全98巻106冊に及ぶ壮大な勧善懲悪小説を完結させました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-027"
+    genre: "literature"
+    difficulty: 2
+    question: "『山月記』や『李陵』を書いた、漢文調の格調高い文体で知られる作家は誰ですか？"
+    choices:
+      - "中島敦"
+      - "山本周五郎"
+      - "司馬遼太郎"
+      - "井上靖"
+    answer: 0
+    explanation: "中島敦は33歳で夭折しましたが、高校国語の定番である『山月記』などで強い印象を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-028"
+    genre: "literature"
+    difficulty: 2
+    question: "小説『沈黙』や『海と毒薬』などで知られるカトリック作家は誰ですか？"
+    choices:
+      - "遠藤周作"
+      - "安部公房"
+      - "大岡昇平"
+      - "開高健"
+    answer: 0
+    explanation: "遠藤周作は禁教下の日本における信仰の苦悩を『沈黙』で描き、世界的にも高い評価を得ました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-029"
+    genre: "literature"
+    difficulty: 2
+    question: "松江滞在時の見聞をもとに『知られぬ日本の面影』を書いた帰化作家・小泉八雲の旧名は何ですか？"
+    choices:
+      - "ラフカディオ・ハーン"
+      - "アーネスト・サトウ"
+      - "エドワード・モース"
+      - "ウィリアム・クラーク"
+    answer: 0
+    explanation: "ギリシャ生まれのラフカディオ・ハーンは1890年に来日し、日本に帰化して『怪談』などを海外へ紹介しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-030"
+    genre: "literature"
+    difficulty: 2
+    question: "『細雪』や『痴人の愛』を書いた耽美派の文豪は誰ですか？"
+    choices:
+      - "谷崎潤一郎"
+      - "川端康成"
+      - "永井荷風"
+      - "泉鏡花"
+    answer: 0
+    explanation: "谷崎潤一郎は関西移住後に上方文化への傾倒を深め、代表作『細雪』や『源氏物語』の現代語訳を発表しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-031"
+    genre: "literature"
+    difficulty: 2
+    question: "戦後の名作『砂の女』で世界的に評価された前衛的な作家は誰ですか？"
+    choices:
+      - "安部公房"
+      - "遠藤周作"
+      - "三島由紀夫"
+      - "吉行淳之介"
+    answer: 0
+    explanation: "安部公房は不条理文学の旗手として『砂の女』や『箱男』を発表し、国際的にも高く評価されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-032"
+    genre: "literature"
+    difficulty: 2
+    question: "『暗夜行路』や『城の崎にて』を書いた白樺派の代表的な作家は誰ですか？"
+    choices:
+      - "志賀直哉"
+      - "武者小路実篤"
+      - "有島武郎"
+      - "里見弴"
+    answer: 0
+    explanation: "志賀直哉は簡潔で的確な描写から「小説の神様」と呼ばれ、多くの後進作家に影響を与えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-033"
+    genre: "literature"
+    difficulty: 2
+    question: "江戸時代の浮世草子『好色一代男』や『日本永代蔵』を著した作家は誰ですか？"
+    choices:
+      - "井原西鶴"
+      - "近松門左衛門"
+      - "松尾芭蕉"
+      - "十返舎一九"
+    answer: 0
+    explanation: "井原西鶴は大坂の町人社会における恋や金銭欲を生き生きと描き、元禄文化を代表しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-034"
+    genre: "literature"
+    difficulty: 2
+    question: "明治時代に『小説神髄』を著して「写実主義」を提唱した文学者は誰ですか？"
+    choices:
+      - "坪内逍遥"
+      - "二葉亭四迷"
+      - "森鴎外"
+      - "正岡子規"
+    answer: 0
+    explanation: "坪内逍遥は『小説神髄』で勧善懲悪を退け、近代的な人間描写を説いて文学革新を促しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-035"
+    genre: "literature"
+    difficulty: 3
+    question: "1935年に開催された第1回直木三十五賞を受賞した、川口松太郎の小説は何ですか？"
+    choices:
+      - "鶴八鶴次郎"
+      - "蒼氓"
+      - "恩讐の彼方に"
+      - "暗夜行路"
+    answer: 0
+    explanation: "第1回直木賞は川口松太郎『鶴八鶴次郎』などが、同年の第1回芥川賞は石川達三『蒼氓』が受賞しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-036"
+    genre: "literature"
+    difficulty: 3
+    question: "「われら、何をか恐るべき」の詩ではなく、「汚れつちまつた悲しみに」で知られる詩人・中原中也の第1詩集は何ですか？"
+    choices:
+      - "山羊の歌"
+      - "在りし日の歌"
+      - "月に吠える"
+      - "智恵子抄"
+    answer: 0
+    explanation: "中原中也が生前に刊行した詩集は『山羊の歌』のみで、『在りし日の歌』は死後に刊行されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-037"
+    genre: "literature"
+    difficulty: 3
+    question: "大伴家持・柿本人麻呂らと並ぶ『万葉集』の歌人で、農民の苦しみを詠んだ「貧窮問答歌」の作者は誰ですか？"
+    choices:
+      - "山上憶良"
+      - "山部赤人"
+      - "額田王"
+      - "大伴旅人"
+    answer: 0
+    explanation: "山上憶良は人生の老病死や貧困など、社会的な現実を見つめた独自の歌風で知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-038"
+    genre: "literature"
+    difficulty: 3
+    question: "江戸時代後期の怪奇小説集『雨月物語』を著した国学者・作家は誰ですか？"
+    choices:
+      - "上田秋成"
+      - "曲亭馬琴"
+      - "山東京伝"
+      - "式亭三馬"
+    answer: 0
+    explanation: "上田秋成の『雨月物語』は中国の怪異小説などを翻案した9編の短編からなり、幻想文学の傑作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-039"
+    genre: "literature"
+    difficulty: 3
+    question: "昭和期に『檸檬（れもん）』を残し、31歳の若さで世を去った作家は誰ですか？"
+    choices:
+      - "梶井基次郎"
+      - "中島敦"
+      - "堀辰雄"
+      - "中原中也"
+    answer: 0
+    explanation: "梶井基次郎は結核に苦しみながら、繊細な感覚で日常を切り取った『檸檬』など約20編の短編を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-040"
+    genre: "literature"
+    difficulty: 3
+    question: "『古今和歌集』の仮名序を執筆し、「やまとうたは、人の心を種として」と記した撰者は誰ですか？"
+    choices:
+      - "紀貫之"
+      - "紀友則"
+      - "凡河内躬恒"
+      - "壬生忠岑"
+    answer: 0
+    explanation: "紀貫之は『古今和歌集』の代表撰者であり、日本で初めて仮名を用いた『土佐日記』の作者でもあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-041"
+    genre: "literature"
+    difficulty: 3
+    question: "1958年、短編小説「飼育」により当時最年少の23歳で芥川賞を受賞した作家は誰ですか？"
+    choices:
+      - "大江健三郎"
+      - "石原慎太郎"
+      - "開高健"
+      - "村上龍"
+    answer: 0
+    explanation: "大江健三郎は東京大学在学中に「飼育」で芥川賞を受賞し、後にノーベル文学賞受賞者となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-042"
+    genre: "literature"
+    difficulty: 3
+    question: "日本の近代詩で、口語自由詩集『月に吠える』を1917年に刊行した詩人は誰ですか？"
+    choices:
+      - "萩原朔太郎"
+      - "高村光太郎"
+      - "室生犀星"
+      - "北原白秋"
+    answer: 0
+    explanation: "萩原朔太郎は『月に吠える』で口語自由詩の表現を確立し、「日本近代詩の父」と称されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-043"
+    genre: "literature"
+    difficulty: 3
+    question: "『日本書紀』に次ぐ平安時代初期の説話集で、僧・景戒が編んだ仏教説話集は何ですか？"
+    choices:
+      - "日本霊異記"
+      - "今昔物語集"
+      - "宇治拾遺物語"
+      - "古今著聞集"
+    answer: 0
+    explanation: "『日本霊異記』は平安時代初期に漢文で書かれた日本最古の仏教説話集です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-044"
+    genre: "literature"
+    difficulty: 3
+    question: "江戸時代の滑稽本『東海道中膝栗毛』の作者は誰ですか？"
+    choices:
+      - "十返舎一九"
+      - "式亭三馬"
+      - "山東京伝"
+      - "恋川春町"
+    answer: 0
+    explanation: "十返舎一九は弥次郎兵衛と喜多八の道中の失敗を描き、化政文化期に空前のベストセラーを生みました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-045"
+    genre: "literature"
+    difficulty: 3
+    question: "長編小説『破戒』で部落問題と向き合った、自然主義文学を代表する作家は誰ですか？"
+    choices:
+      - "島崎藤村"
+      - "田山花袋"
+      - "国木田独歩"
+      - "正宗白鳥"
+    answer: 0
+    explanation: "島崎藤村は詩人として『若菜集』を出した後、『破戒』や『夜明け前』など重厚な小説を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-046"
+    genre: "literature"
+    difficulty: 3
+    question: "1956年、「太陽の季節」で芥川賞を受賞し、当時の文学界に大きな論争を巻き起こした作家は誰ですか？"
+    choices:
+      - "石原慎太郎"
+      - "開高健"
+      - "江藤淳"
+      - "三島由紀夫"
+    answer: 0
+    explanation: "石原慎太郎は当時最年少（23歳）で受賞し、作品に由来する「太陽族」という言葉が流行しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-047"
+    genre: "literature"
+    difficulty: 3
+    question: "『金色夜叉』を新聞に連載した明治時代の作家・尾崎紅葉が中心となって結成した文学結社は何ですか？"
+    choices:
+      - "硯友社"
+      - "新思潮"
+      - "白樺派"
+      - "アララギ"
+    answer: 0
+    explanation: "硯友社（けんゆうしゃ）は尾崎紅葉や山田美妙らが結成し、機関誌『我楽多文庫』で明治文壇を牽引しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-048"
+    genre: "literature"
+    difficulty: 3
+    question: "室町時代の随筆・歌論ではないが、御伽草子と並んで広く読まれた説話集『宇治拾遺物語』の時代区分はどれですか？"
+    choices:
+      - "鎌倉時代前期"
+      - "奈良時代"
+      - "江戸時代前期"
+      - "明治時代"
+    answer: 0
+    explanation: "『宇治拾遺物語』は13世紀前半の鎌倉時代に成立したとされ、庶民的で軽妙な説話が多く収められます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-049"
+    genre: "literature"
+    difficulty: 3
+    question: "『斜陽』や『人間失格』と同じく太宰治が書いた短編で、聖書の一節ではなくシラーの詩をもとにした作品はどれですか？"
+    choices:
+      - "走れメロス"
+      - "富嶽百景"
+      - "桜桃"
+      - "女生徒"
+    answer: 0
+    explanation: "『走れメロス』はシラーの詩「人質」と古代ギリシャの伝説をもとに、太宰治が友情をテーマに執筆しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-050"
+    genre: "literature"
+    difficulty: 3
+    question: "日本近代小説で、横光利一や川端康成らが雑誌『文藝時代』を創刊して起こした文学運動は何ですか？"
+    choices:
+      - "新感覚派"
+      - "プロレタリア文学"
+      - "自然主義"
+      - "新現実主義"
+    answer: 0
+    explanation: "新感覚派は従来の写実的な表現を打ち破り、主観的・感覚的な文体で関東大震災後の新時代を描きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-001"
+    genre: "history"
+    difficulty: 1
+    question: "1600年に徳川家康の東軍と石田三成らの西軍が激突した戦いは何ですか？"
+    choices:
+      - "関ヶ原の戦い"
+      - "桶狭間の戦い"
+      - "長篠の戦い"
+      - "本能寺の変"
+    answer: 0
+    explanation: "関ヶ原の戦いに勝利した徳川家康は、3年後の1603年に江戸幕府を開きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-002"
+    genre: "history"
+    difficulty: 1
+    question: "1192年（1185年実質成立）に鎌倉幕府の初代征夷大将軍となった人物は誰ですか？"
+    choices:
+      - "源頼朝"
+      - "源義経"
+      - "平清盛"
+      - "北条時宗"
+    answer: 0
+    explanation: "源頼朝は平氏を滅ぼした後に守護・地頭を設置し、日本初の武家政権である鎌倉幕府を開きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-003"
+    genre: "history"
+    difficulty: 1
+    question: "645年に中大兄皇子と中臣鎌足が蘇我入鹿を討ち、律令国家づくりを進めた出来事は何ですか？"
+    choices:
+      - "大化の改新"
+      - "壬申の乱"
+      - "保元の乱"
+      - "承久の乱"
+    answer: 0
+    explanation: "乙巳の変から始まる大化の改新では、日本初の元号「大化」が定められました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-004"
+    genre: "history"
+    difficulty: 1
+    question: "1867年に徳川慶喜が政権を朝廷へ返上した出来事を何といいますか？"
+    choices:
+      - "大政奉還"
+      - "王政復古の大号令"
+      - "廃藩置県"
+      - "版籍奉還"
+    answer: 0
+    explanation: "15代将軍・徳川慶喜は京都の二条城で大政奉還を決め、約260年続いた江戸幕府が終わりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-005"
+    genre: "history"
+    difficulty: 1
+    question: "710年に都が藤原京から奈良の都へ移されたことを何といいますか？"
+    choices:
+      - "平城京遷都"
+      - "平安京遷都"
+      - "長岡京遷都"
+      - "難波宮遷都"
+    answer: 0
+    explanation: "平城京への遷都によって奈良時代が始まり、唐の長安をモデルとした都市が築かれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-006"
+    genre: "history"
+    difficulty: 1
+    question: "1582年、明智光秀の謀反により織田信長が京都で討たれた事件は何ですか？"
+    choices:
+      - "本能寺の変"
+      - "山崎の戦い"
+      - "賤ヶ岳の戦い"
+      - "小牧・長久手の戦い"
+    answer: 0
+    explanation: "本能寺の変の直後、備中高松から引き返した羽柴秀吉が山崎の戦いで明智光秀を破りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-007"
+    genre: "history"
+    difficulty: 1
+    question: "1853年に黒船を率いて浦賀に来航したアメリカの軍人は誰ですか？"
+    choices:
+      - "ペリー"
+      - "ハリス"
+      - "マッカーサー"
+      - "パークス"
+    answer: 0
+    explanation: "ペリーは開国を求めて来航し、翌1854年に日米和親条約が結ばれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-008"
+    genre: "history"
+    difficulty: 1
+    question: "1885年に内閣制度が創設された際、日本の初代内閣総理大臣になった人物は誰ですか？"
+    choices:
+      - "伊藤博文"
+      - "黒田清隆"
+      - "山縣有朋"
+      - "大隈重信"
+    answer: 0
+    explanation: "伊藤博文は初代首相を務めるとともに、大日本帝国憲法の起草にも中心的な役割を果たしました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-009"
+    genre: "history"
+    difficulty: 1
+    question: "奈良時代に聖武天皇が仏教の力で国を鎮めるため、奈良に造立を命じたものは何ですか？"
+    choices:
+      - "東大寺の大仏"
+      - "平等院鳳凰堂"
+      - "金閣寺"
+      - "厳島神社"
+    answer: 0
+    explanation: "東大寺の盧舎那仏（大仏）は鎮護国家の思想のもとで造られ、752年に開眼供養が行われました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-010"
+    genre: "history"
+    difficulty: 1
+    question: "室町幕府を開いた初代征夷大将軍は誰ですか？"
+    choices:
+      - "足利尊氏"
+      - "足利義満"
+      - "足利義政"
+      - "足利義昭"
+    answer: 0
+    explanation: "足利尊氏は後醍醐天皇の建武の新政に反旗を翻し、1338年に征夷大将軍に任じられました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-011"
+    genre: "history"
+    difficulty: 1
+    question: "江戸幕府3代将軍・徳川家光が整備した、大名を江戸と領地で1年おきに往復させる制度を何といいますか？"
+    choices:
+      - "参勤交代"
+      - "武家諸法度"
+      - "鎖国令"
+      - "刀狩令"
+    answer: 0
+    explanation: "参勤交代は大名の財政力を削いで幕府への反乱を防ぐとともに、街道や宿場町の発展を促しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-012"
+    genre: "history"
+    difficulty: 1
+    question: "794年に桓武天皇が都を移した「平安京」は現在のどの都市にありますか？"
+    choices:
+      - "京都市"
+      - "奈良市"
+      - "大阪市"
+      - "大津市"
+    answer: 0
+    explanation: "平安京遷都から明治維新までの約1,070年以上、京都は日本の政治・文化の中心でした。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-013"
+    genre: "history"
+    difficulty: 1
+    question: "1945年8月15日、昭和天皇の玉音放送により国民に受諾が伝えられた国際宣言は何ですか？"
+    choices:
+      - "ポツダム宣言"
+      - "カイロ宣言"
+      - "ヤルタ協定"
+      - "サンフランシスコ平和条約"
+    answer: 0
+    explanation: "日本がポツダム宣言を受諾したことで第二次世界大戦が終結し、連合国による占領統治が始まりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-014"
+    genre: "history"
+    difficulty: 1
+    question: "江戸時代の8代将軍・徳川吉宗が行った財政立て直しの改革を何といいますか？"
+    choices:
+      - "享保の改革"
+      - "寛政の改革"
+      - "天保の改革"
+      - "元禄の改革"
+    answer: 0
+    explanation: "享保の改革では「上米の制」や「公事方御定書」の制定などが行われ、吉宗は「米将軍」とも呼ばれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-015"
+    genre: "history"
+    difficulty: 1
+    question: "飛鳥時代に十七条の憲法や冠位十二階を定めた皇族は誰ですか？"
+    choices:
+      - "聖徳太子"
+      - "天智天皇"
+      - "天武天皇"
+      - "蘇我馬子"
+    answer: 0
+    explanation: "聖徳太子（厩戸皇子）は推古天皇の摂政として、天皇中心の中央集権国家づくりを進めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-016"
+    genre: "history"
+    difficulty: 1
+    question: "1889年2月11日に発布された、日本初の近代憲法は何ですか？"
+    choices:
+      - "大日本帝国憲法"
+      - "日本国憲法"
+      - "十七条の憲法"
+      - "五箇条の御誓文"
+    answer: 0
+    explanation: "大日本帝国憲法は翌1890年に施行され、同年には第1回帝国議会が開設されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-017"
+    genre: "history"
+    difficulty: 1
+    question: "1951年に日本と連合国48か国が調印し、日本の主権回復が決まった条約は何ですか？"
+    choices:
+      - "サンフランシスコ平和条約"
+      - "日米安全保障条約"
+      - "日ソ共同宣言"
+      - "日中平和友好条約"
+    answer: 0
+    explanation: "吉田茂全権が調印したサンフランシスコ平和条約は、翌1952年4月28日に発効しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-018"
+    genre: "history"
+    difficulty: 2
+    question: "701年に刑部親王や藤原不比等らが完成させた、日本初の本格的な律と令がそろった法典は何ですか？"
+    choices:
+      - "大宝律令"
+      - "養老律令"
+      - "飛鳥浄御原令"
+      - "御成敗式目"
+    answer: 0
+    explanation: "大宝律令は唐の律令を手本に制定され、中央の二官八省や租庸調などの律令体制を確立しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-019"
+    genre: "history"
+    difficulty: 2
+    question: "1871年（明治4年）に明治政府が藩を廃止して県を置いた改革を何といいますか？"
+    choices:
+      - "廃藩置県"
+      - "版籍奉還"
+      - "地租改正"
+      - "学制発布"
+    answer: 0
+    explanation: "1869年の版籍奉還に続く廃藩置県によって、全国は中央政府の直接統治下に置かれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-020"
+    genre: "history"
+    difficulty: 2
+    question: "寛政の改革を主導した老中・松平定信が、1789年に旗本・御家人の借金を帳消し・利下げさせた法令は何ですか？"
+    choices:
+      - "棄捐令"
+      - "上米の制"
+      - "徳政令"
+      - "人返しの法"
+    answer: 0
+    explanation: "棄捐令は札差からの借金に苦しむ旗本・御家人を救済するための法令で、同じ頃に囲米も命じました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-021"
+    genre: "history"
+    difficulty: 2
+    question: "1895年に日清戦争の講和条約として結ばれた条約は何ですか？"
+    choices:
+      - "下関条約"
+      - "ポーツマス条約"
+      - "天津条約"
+      - "日清修好条規"
+    answer: 0
+    explanation: "下関条約により清は朝鮮の独立を認め、遼東半島や台湾・澎湖諸島の割譲と賠償金支払いに合意しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-022"
+    genre: "history"
+    difficulty: 2
+    question: "1905年に日露戦争の講和条約としてアメリカで結ばれた条約は何ですか？"
+    choices:
+      - "ポーツマス条約"
+      - "下関条約"
+      - "日英同盟"
+      - "桂・タフト協定"
+    answer: 0
+    explanation: "アメリカ大統領セオドア・ルーズベルトの仲介で結ばれましたが、賠償金がなく国内で暴動も起きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-023"
+    genre: "history"
+    difficulty: 2
+    question: "1232年に鎌倉幕府の執権・北条泰時が制定した、日本初の武家法典は何ですか？"
+    choices:
+      - "御成敗式目"
+      - "建武式目"
+      - "武家諸法度"
+      - "公事方御定書"
+    answer: 0
+    explanation: "御成敗式目（貞永式目）は51か条からなり、御家人同士の裁判の基準として長く重んじられました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-024"
+    genre: "history"
+    difficulty: 2
+    question: "672年に大海人皇子（後の天武天皇）と大友皇子が皇位継承をめぐって争った内乱は何ですか？"
+    choices:
+      - "壬申の乱"
+      - "乙巳の変"
+      - "白村江の戦い"
+      - "長屋王の変"
+    answer: 0
+    explanation: "壬申の乱に勝利した大海人皇子は飛鳥浄御原宮で即位し、天皇の権力を大きく強化しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-025"
+    genre: "history"
+    difficulty: 2
+    question: "1872年（明治5年）に新橋〜横浜間で開通した日本の新しい交通機関は何ですか？"
+    choices:
+      - "鉄道"
+      - "路面電車"
+      - "地下鉄"
+      - "蒸気船定期航路"
+    answer: 0
+    explanation: "1872年10月14日に日本初の鉄道が開通し、この日は現在「鉄道の日」に定められています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-026"
+    genre: "history"
+    difficulty: 2
+    question: "1467年に細川勝元と山名宗全の対立などから京都で始まり、約11年続いた戦乱は何ですか？"
+    choices:
+      - "応仁の乱"
+      - "承久の乱"
+      - "観応の擾乱"
+      - "島原の乱"
+    answer: 0
+    explanation: "応仁の乱は京都を荒廃させ、幕府の権威を失墜させて戦国時代へと至る転換点となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-027"
+    genre: "history"
+    difficulty: 2
+    question: "1877年に西郷隆盛を擁した鹿児島士族が明治政府に対して起こした国内最大の内戦は何ですか？"
+    choices:
+      - "西南戦争"
+      - "佐賀の乱"
+      - "神風連の乱"
+      - "秋月の乱"
+    answer: 0
+    explanation: "西南戦争は近代兵器を持つ徴兵軍の勝利で終わり、士族の武力反乱の時代に終止符が打たれました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-028"
+    genre: "history"
+    difficulty: 2
+    question: "1925年に25歳以上のすべての男子に選挙権が与えられた法律は何ですか？"
+    choices:
+      - "普通選挙法"
+      - "治安維持法"
+      - "衆議院議員選挙法"
+      - "国家総動員法"
+    answer: 0
+    explanation: "加藤高明内閣のもとで普通選挙法が成立し、同時に治安維持法も制定されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-029"
+    genre: "history"
+    difficulty: 2
+    question: "1543年にポルトガル人が乗った中国船が漂着し、日本に鉄砲が伝えられた島はどこですか？"
+    choices:
+      - "種子島"
+      - "屋久島"
+      - "五島列島"
+      - "平戸島"
+    answer: 0
+    explanation: "種子島に伝わった火縄銃は各地で急速に量産され、戦国時代の戦術を大きく変えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-030"
+    genre: "history"
+    difficulty: 2
+    question: "1918年、米価の急騰をきっかけに富山県の漁村の主婦らの行動から全国へ広がった騒動は何ですか？"
+    choices:
+      - "米騒動"
+      - "打ちこわし"
+      - "ええじゃないか"
+      - "日比谷焼打事件"
+    answer: 0
+    explanation: "米騒動は寺内正毅内閣を総辞職に追い込み、初の本格的な政党内閣である原敬内閣の誕生につながりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-031"
+    genre: "history"
+    difficulty: 2
+    question: "1858年に大老・井伊直弼が朝廷の勅許を得ずにアメリカと調印した不平等条約は何ですか？"
+    choices:
+      - "日米修好通商条約"
+      - "日米和親条約"
+      - "安政の五カ国条約"
+      - "下田条約"
+    answer: 0
+    explanation: "領事裁判権の承認や関税自主権の欠如が含まれており、後の明治外交で改正が最大の課題となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-032"
+    genre: "history"
+    difficulty: 2
+    question: "1972年にアメリカから日本への返還が実現した地域はどこですか？"
+    choices:
+      - "沖縄"
+      - "小笠原諸島"
+      - "奄美群島"
+      - "歯舞・色丹"
+    answer: 0
+    explanation: "佐藤栄作首相とニクソン大統領の合意を経て、1972年5月15日に沖縄の本土復帰が実現しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-033"
+    genre: "history"
+    difficulty: 2
+    question: "1221年に後鳥羽上皇が鎌倉幕府の打倒を目指して挙兵し、敗れた戦乱は何ですか？"
+    choices:
+      - "承久の乱"
+      - "保元の乱"
+      - "平治の乱"
+      - "元弘の乱"
+    answer: 0
+    explanation: "承久の乱に勝った幕府は京都に六波羅探題を置き、朝廷の監視と西国支配を強めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-034"
+    genre: "history"
+    difficulty: 2
+    question: "明治政府が太陰太陽暦を廃止し、太陽暦（グレゴリオ暦）への改暦を実施したのは何年1月1日からですか？"
+    choices:
+      - "1873年"
+      - "1868年"
+      - "1871年"
+      - "1876年"
+    answer: 0
+    explanation: "1872年11月に改暦が布告され、明治5年12月3日がそのまま明治6年（1873年）1月1日となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-035"
+    genre: "history"
+    difficulty: 3
+    question: "757年に施行され、平安時代まで長く基本法として用いられた律令法典は何ですか？"
+    choices:
+      - "養老律令"
+      - "大宝律令"
+      - "近江令"
+      - "飛鳥浄御原令"
+    answer: 0
+    explanation: "養老律令は718年に藤原不比等らが編纂を始め、藤原仲麻呂政権下の757年にようやく施行されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-036"
+    genre: "history"
+    difficulty: 3
+    question: "1790年に松平定信が昌平坂学問所で朱子学以外の講義を禁じた政策を何といいますか？"
+    choices:
+      - "寛政異学の禁"
+      - "享保の改革"
+      - "蛮社の獄"
+      - "安政の大獄"
+    answer: 0
+    explanation: "寛政異学の禁は幕府の官学を朱子学に統一するもので、学問吟味の実施とも連動しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-037"
+    genre: "history"
+    difficulty: 3
+    question: "663年に日本（倭）と百済の連合軍が、唐・新羅の連合軍に大敗した戦いは何ですか？"
+    choices:
+      - "白村江の戦い"
+      - "壬申の乱"
+      - "磐井の乱"
+      - "阿倍比羅夫の遠征"
+    answer: 0
+    explanation: "白村江での大敗後、天智天皇は九州北部に水城や大野城を築き、防人を配備して防衛を固めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-038"
+    genre: "history"
+    difficulty: 3
+    question: "1839年に江戸幕府が渡辺崋山や高野長英ら蘭学者を弾圧した事件を何といいますか？"
+    choices:
+      - "蛮社の獄"
+      - "安政の大獄"
+      - "シーボルト事件"
+      - "尊号一件"
+    answer: 0
+    explanation: "モリソン号事件に対する幕府の鎖国方針を批判したことが、弾圧のきっかけとなりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-039"
+    genre: "history"
+    difficulty: 3
+    question: "平安時代後期に平清盛が日宋貿易の拠点として修築・整備した港はどこですか？"
+    choices:
+      - "大輪田泊"
+      - "博多"
+      - "堺"
+      - "兵庫の津（室町期）"
+    answer: 0
+    explanation: "大輪田泊（現在の神戸港）に経が島を築くなどして、瀬戸内海航路と宋との貿易を振興しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-040"
+    genre: "history"
+    difficulty: 3
+    question: "1615年に江戸幕府が発布した、大坂の陣の直後に定められた大名統制の基本法は何ですか？"
+    choices:
+      - "武家諸法度"
+      - "禁中並公家諸法度"
+      - "一国一城令"
+      - "慶安御触書"
+    answer: 0
+    explanation: "武家諸法度（元和令）は城の無断修築や勝手な婚姻を禁じ、後に家光の寛永令で参勤交代が明文化されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-041"
+    genre: "history"
+    difficulty: 3
+    question: "1894年に日清戦争開戦の直前、ロンドンで調印され領事裁判権の撤廃に成功した条約は何ですか？"
+    choices:
+      - "日英通商航海条約"
+      - "日英同盟"
+      - "日米通商航海条約"
+      - "下関条約"
+    answer: 0
+    explanation: "陸奥宗光外相のもとで駐英公使・青木周蔵が交渉し、1899年の発効で治外法権撤廃が実現しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-042"
+    genre: "history"
+    difficulty: 3
+    question: "1911年に関税自主権の完全回復に成功した、当時の日本の外務大臣は誰ですか？"
+    choices:
+      - "小村寿太郎"
+      - "陸奥宗光"
+      - "大隈重信"
+      - "井上馨"
+    answer: 0
+    explanation: "小村寿太郎は日米通商航海条約の改正などを進め、幕末以来の不平等条約を完全解消しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-043"
+    genre: "history"
+    difficulty: 3
+    question: "鎌倉時代末期の1297年、御家人の困窮を救うために執権・北条貞時が出した法令は何ですか？"
+    choices:
+      - "永仁の徳政令"
+      - "棄捐令"
+      - "天保の徳政令"
+      - "観応の徳政令"
+    answer: 0
+    explanation: "永仁の徳政令は御家人の売却地を無償で取り戻させるものでしたが、かえって金融の混乱を招きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-044"
+    genre: "history"
+    difficulty: 3
+    question: "1714年〜1716年頃から享保の改革に先立ち、6代・7代将軍に仕えて正徳の治を主導した儒学者は誰ですか？"
+    choices:
+      - "新井白石"
+      - "荻生徂徠"
+      - "林羅山"
+      - "室鳩巣"
+    answer: 0
+    explanation: "新井白石は正徳の金銀改鋳や海舶互市新例など、文治政治と財政引き締めを行いました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-045"
+    genre: "history"
+    difficulty: 3
+    question: "1874年に板垣退助・後藤象二郎らが左院に提出し、自由民権運動の端緒となった文書は何ですか？"
+    choices:
+      - "民撰議院設立建白書"
+      - "国会開設の勅諭"
+      - "五箇条の御誓文"
+      - "政体書"
+    answer: 0
+    explanation: "明治六年政変で下野した板垣らは、有司専制を批判して公選議会の早期開設を求めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-046"
+    genre: "history"
+    difficulty: 3
+    question: "1590年に豊臣秀吉が滅ぼし、天下統一を完成させた関東の戦国大名は何氏ですか？"
+    choices:
+      - "後北条氏"
+      - "今川氏"
+      - "武田氏"
+      - "上杉氏"
+    answer: 0
+    explanation: "小田原合戦で後北条氏が降伏し、秀吉による全国統一が達成されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-047"
+    genre: "history"
+    difficulty: 3
+    question: "1921年〜1922年のワシントン会議で廃止（失効）が確認された二国間同盟は何ですか？"
+    choices:
+      - "日英同盟"
+      - "日露協約"
+      - "三国同盟"
+      - "日仏協約"
+    answer: 0
+    explanation: "四か国条約の締結により、1902年から続いた日英同盟は発展的に解消・失効しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-048"
+    genre: "history"
+    difficulty: 3
+    question: "1338年に室町幕府の初代将軍・足利尊氏が、政治の基本方針を記した17か条の法文は何ですか？"
+    choices:
+      - "建武式目"
+      - "御成敗式目"
+      - "分国法"
+      - "禁中並公家諸法度"
+    answer: 0
+    explanation: "建武式目は幕府を京都に置くことなどを定めたもので、実質的な室町幕府の開幕宣言とされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-049"
+    genre: "history"
+    difficulty: 3
+    question: "743年に聖武天皇が出し、開墾した土地の永久私有を認めて荘園発達を促した法令は何ですか？"
+    choices:
+      - "墾田永年私財法"
+      - "三世一身法"
+      - "班田収授法"
+      - "延喜の荘園整理令"
+    answer: 0
+    explanation: "723年の三世一身法では開墾意欲が十分に高まらなかったため、永久私有を認める法令が発布されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-050"
+    genre: "history"
+    difficulty: 3
+    question: "1932年に海軍青年将校らが犬養毅首相を暗殺し、戦前の政党内閣が終焉した事件は何ですか？"
+    choices:
+      - "五・一五事件"
+      - "二・二六事件"
+      - "三月事件"
+      - "血盟団事件"
+    answer: 0
+    explanation: "五・一五事件で「話せばわかる」と訴えた犬養首相が凶弾に倒れ、以後は軍部主導の挙国一致内閣が続きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-001"
+    genre: "geography"
+    difficulty: 1
+    question: "世界一標高が高い山はどれか？"
+    choices:
+      - "エベレスト"
+      - "K2"
+      - "カンチェンジュンガ"
+      - "マッターホルン"
+    answer: 0
+    explanation: "ヒマラヤ山脈にあるエベレストは標高8,848.86mで世界最高峰です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-002"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も面積が広い都道府県はどこか？"
+    choices:
+      - "北海道"
+      - "岩手県"
+      - "福島県"
+      - "長野県"
+    answer: 0
+    explanation: "北海道の面積は約83,424km²で、日本の国土全体の約22%を占めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-003"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も長い川はどれか？"
+    choices:
+      - "信濃川"
+      - "利根川"
+      - "石狩川"
+      - "最上川"
+    answer: 0
+    explanation: "長野県で千曲川、新潟県で信濃川と呼ばれ、全長は367kmで日本最長です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-004"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も面積が広い湖はどれか？"
+    choices:
+      - "琵琶湖"
+      - "霞ヶ浦"
+      - "サロマ湖"
+      - "猪苗代湖"
+    answer: 0
+    explanation: "滋賀県にある琵琶湖は約670km²で日本最大の湖であり、古来より重要な水源です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-005"
+    genre: "geography"
+    difficulty: 1
+    question: "オーストラリアの首都はどこか？"
+    choices:
+      - "キャンベラ"
+      - "シドニー"
+      - "メルボルン"
+      - "ブリスベン"
+    answer: 0
+    explanation: "シドニーとメルボルンの誘致合戦の末、両都市の中間にキャンベラが建設されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-006"
+    genre: "geography"
+    difficulty: 1
+    question: "世界一広い砂漠はどれか？"
+    choices:
+      - "サハラ砂漠"
+      - "ゴビ砂漠"
+      - "アラビア砂漠"
+      - "カラハリ砂漠"
+    answer: 0
+    explanation: "アフリカ北部に広がるサハラ砂漠は熱帯・温帯砂漠として世界最大級です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-007"
+    genre: "geography"
+    difficulty: 1
+    question: "エジプトを縦断して地中海に注ぐ大河はどれか？"
+    choices:
+      - "ナイル川"
+      - "ユーフラテス川"
+      - "チグリス川"
+      - "コンゴ川"
+    answer: 0
+    explanation: "ナイル川は古来より肥沃な土壌をもたらし、エジプト文明の発展を支えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-008"
+    genre: "geography"
+    difficulty: 1
+    question: "世界一面積が広い国はどこか？"
+    choices:
+      - "ロシア"
+      - "カナダ"
+      - "アメリカ合衆国"
+      - "中国"
+    answer: 0
+    explanation: "ロシアは約1,710万km²と、地球の陸地のおよそ8分の1を占める最大の国です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-009"
+    genre: "geography"
+    difficulty: 1
+    question: "日本の本州と九州の間にある海峡はどれか？"
+    choices:
+      - "関門海峡"
+      - "津軽海峡"
+      - "明石海峡"
+      - "宗谷海峡"
+    answer: 0
+    explanation: "山口県下関市と福岡県北九州市を隔てる海峡で、関門トンネルや橋が架かっています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-010"
+    genre: "geography"
+    difficulty: 1
+    question: "世界一深い海溝はどれか？"
+    choices:
+      - "マリアナ海溝"
+      - "日本海溝"
+      - "トンガ海溝"
+      - "プエルトリコ海溝"
+    answer: 0
+    explanation: "西太平洋にあるマリアナ海溝のチャレンジャー海淵は水深約1万1,000mに達します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-011"
+    genre: "geography"
+    difficulty: 1
+    question: "南アメリカ大陸の西側を南北に走る大山脈はどれか？"
+    choices:
+      - "アンデス山脈"
+      - "ロッキー山脈"
+      - "アルプス山脈"
+      - "ウラル山脈"
+    answer: 0
+    explanation: "アンデス山脈は全長約7,500kmに及ぶ、世界で最も長い陸上山脈です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-012"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も南にある県（沖縄県）の県庁所在地はどこか？"
+    choices:
+      - "那覇市"
+      - "石垣市"
+      - "浦添市"
+      - "名護市"
+    answer: 0
+    explanation: "沖縄本島南部に位置する那覇市は、県内の政治・経済・観光の中心地です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-013"
+    genre: "geography"
+    difficulty: 1
+    question: "ブラジルの公用語は何か？"
+    choices:
+      - "ポルトガル語"
+      - "スペイン語"
+      - "英語"
+      - "フランス語"
+    answer: 0
+    explanation: "中南米の多くがスペイン語圏ですが、ブラジルはポルトガル領だったためポルトガル語です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-014"
+    genre: "geography"
+    difficulty: 1
+    question: "日本の標準時子午線（東経135度）が通る代表的な都市はどこか？"
+    choices:
+      - "明石市"
+      - "姫路市"
+      - "神戸市"
+      - "西宮市"
+    answer: 0
+    explanation: "兵庫県明石市には天文科学館が建ち、日本の標準時の基準点として知られています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-015"
+    genre: "geography"
+    difficulty: 1
+    question: "地中海と大西洋を結ぶ海峡はどれか？"
+    choices:
+      - "ジブラルタル海峡"
+      - "ドーバー海峡"
+      - "ボスポラス海峡"
+      - "ホルムズ海峡"
+    answer: 0
+    explanation: "スペインとモロッコの間に位置し、ヨーロッパとアフリカを隔てる要衝です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-016"
+    genre: "geography"
+    difficulty: 1
+    question: "世界で最も面積が広い大洋はどれか？"
+    choices:
+      - "太平洋"
+      - "大西洋"
+      - "インド洋"
+      - "北極海"
+    answer: 0
+    explanation: "太平洋は地球表面積の約3分の1を占める最大の海洋です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-017"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で2番目に標高が高い山はどれか？"
+    choices:
+      - "北岳"
+      - "奥穂高岳"
+      - "槍ヶ岳"
+      - "御嶽山"
+    answer: 0
+    explanation: "南アルプスにある北岳は標高3,193mで、富士山に次ぐ日本第2位の高峰です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-018"
+    genre: "geography"
+    difficulty: 2
+    question: "日本で最も流域面積が広い川はどれか？"
+    choices:
+      - "利根川"
+      - "信濃川"
+      - "石狩川"
+      - "木曽川"
+    answer: 0
+    explanation: "坂東太郎の異名を持つ利根川は流域面積約16,840km²で日本最大です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-019"
+    genre: "geography"
+    difficulty: 2
+    question: "世界で最も深い湖はどれか？"
+    choices:
+      - "バイカル湖"
+      - "タンガニーカ湖"
+      - "カスピ海"
+      - "スペリオル湖"
+    answer: 0
+    explanation: "ロシアのシベリアにあるバイカル湖は最大水深約1,642mで世界最深の湖です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-020"
+    genre: "geography"
+    difficulty: 2
+    question: "赤道が通っていない国はどれか？"
+    choices:
+      - "ペルー"
+      - "エクアドル"
+      - "コロンビア"
+      - "ケニア"
+    answer: 0
+    explanation: "ペルーは赤道のすぐ南に位置し、北隣のエクアドルやコロンビアを赤道が通ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-021"
+    genre: "geography"
+    difficulty: 2
+    question: "日本の最東端にある島（民間人の立ち入り不可）はどれか？"
+    choices:
+      - "南鳥島"
+      - "与那国島"
+      - "択捉島"
+      - "沖ノ鳥島"
+    answer: 0
+    explanation: "東京都小笠原村に属する南鳥島は東経153度59分に位置する日本最東端の島です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-022"
+    genre: "geography"
+    difficulty: 2
+    question: "トルコの首都はどこか？"
+    choices:
+      - "アンカラ"
+      - "イスタンブール"
+      - "イズミル"
+      - "ブルサ"
+    answer: 0
+    explanation: "最大の都市はイスタンブールですが、1923年から首都は内陸のアンカラです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-023"
+    genre: "geography"
+    difficulty: 2
+    question: "世界で最も海面より低い陸地がある死海は、主にどの2国の国境にあるか？"
+    choices:
+      - "イスラエルとヨルダン"
+      - "エジプトとサウジアラビア"
+      - "シリアとレバノン"
+      - "トルコとイラン"
+    answer: 0
+    explanation: "死海は塩分濃度が非常に高い塩湖で、イスラエルとヨルダンに挟まれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-024"
+    genre: "geography"
+    difficulty: 2
+    question: "日本で最も多くの都道府県と隣接している県はどこか？"
+    choices:
+      - "長野県"
+      - "群馬県"
+      - "岐阜県"
+      - "埼玉県"
+    answer: 0
+    explanation: "長野県は新潟・群馬・埼玉・山梨・静岡・愛知・岐阜・富山の8県と接しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-025"
+    genre: "geography"
+    difficulty: 2
+    question: "ヨーロッパとアジアの境界とされる、ロシア国内を南北に走る山脈はどれか？"
+    choices:
+      - "ウラル山脈"
+      - "カフカス山脈"
+      - "カルパチア山脈"
+      - "ピレネー山脈"
+    answer: 0
+    explanation: "ウラル山脈は慣例的にヨーロッパとアジアを分ける地理的境界とされています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-026"
+    genre: "geography"
+    difficulty: 2
+    question: "スエズ運河が開通したことで、どことどこの海が直接結ばれたか？"
+    choices:
+      - "地中海と紅海"
+      - "大西洋と太平洋"
+      - "黒海と地中海"
+      - "北海とバルト海"
+    answer: 0
+    explanation: "1869年に開通したスエズ運河により、欧州とアジアの航路が大幅に短縮されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-027"
+    genre: "geography"
+    difficulty: 2
+    question: "日本の三大砂丘に数えられないものはどれか？"
+    choices:
+      - "九十九里浜"
+      - "鳥取砂丘"
+      - "中田島砂丘"
+      - "吹上浜砂丘"
+    answer: 0
+    explanation: "一般に鳥取・中田島（静岡）・吹上浜（鹿児島）または猿ヶ森などが挙げられます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-028"
+    genre: "geography"
+    difficulty: 2
+    question: "カナダの首都はどこか？"
+    choices:
+      - "オタワ"
+      - "トロント"
+      - "バンクーバー"
+      - "モントリオール"
+    answer: 0
+    explanation: "英語圏とフランス語圏の境界付近に位置するオタワがカナダの首都です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-029"
+    genre: "geography"
+    difficulty: 2
+    question: "世界で2番目に標高が高い山、K2がある山脈はどれか？"
+    choices:
+      - "カラコルム山脈"
+      - "ヒマラヤ山脈"
+      - "ヒンドゥークシュ山脈"
+      - "天山山脈"
+    answer: 0
+    explanation: "K2は標高8,611mで、パキスタンと中国の国境にまたがるカラコルム山脈にあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-030"
+    genre: "geography"
+    difficulty: 2
+    question: "日本で最も面積が小さい都道府県はどこか？"
+    choices:
+      - "香川県"
+      - "大阪府"
+      - "東京都"
+      - "沖縄県"
+    answer: 0
+    explanation: "瀬戸内海に面する香川県は約1,877km²で、全都道府県の中で最小の面積です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-031"
+    genre: "geography"
+    difficulty: 2
+    question: "ノルウェーの海岸線に発達した、氷河によって削られた細長い入り江を何というか？"
+    choices:
+      - "フィヨルド"
+      - "リアス海岸"
+      - "エスチュアリー"
+      - "カルスト"
+    answer: 0
+    explanation: "氷河の浸食でできたU字谷に海水が入り込んで形成された急峻な地形です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-032"
+    genre: "geography"
+    difficulty: 2
+    question: "世界一長い国境線を共有する2国はどれか？"
+    choices:
+      - "アメリカとカナダ"
+      - "ロシアとカザフスタン"
+      - "アルゼンチンとチリ"
+      - "中国とモンゴル"
+    answer: 0
+    explanation: "アラスカを含めたアメリカとカナダの国境線は全長約8,891kmで世界最長です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-033"
+    genre: "geography"
+    difficulty: 2
+    question: "「フォッサマグナ」の西縁を画する大規模な断層帯はどれか？"
+    choices:
+      - "糸魚川静岡構造線"
+      - "中央構造線"
+      - "柏崎千葉構造線"
+      - "棚倉破砕帯"
+    answer: 0
+    explanation: "新潟県糸魚川から静岡県静岡市を結ぶ大断層線で、地質上の大きな境界です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-034"
+    genre: "geography"
+    difficulty: 2
+    question: "日本の海流のうち、日本海側を北上する暖流はどれか？"
+    choices:
+      - "対馬海流"
+      - "黒潮"
+      - "親潮"
+      - "リマン海流"
+    answer: 0
+    explanation: "黒潮から分かれて日本海へ流入する対馬海流は、日本海側に多雪気候をもたらします。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-035"
+    genre: "geography"
+    difficulty: 3
+    question: "二重内陸国（国境を接する国がすべて内陸国）は世界に2つあるが、それはリヒテンシュタインとどこ？"
+    choices:
+      - "ウズベキスタン"
+      - "ボリビア"
+      - "スイス"
+      - "モンゴル"
+    answer: 0
+    explanation: "海に出るまでに最低2回の国境越えが必要なのはリヒテンシュタインとウズベキスタンです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-036"
+    genre: "geography"
+    difficulty: 3
+    question: "世界で最も標高が高い首都として知られる（事実上の行政首都）都市はどこか？"
+    choices:
+      - "ラパス"
+      - "キト"
+      - "ボゴタ"
+      - "メキシコシティ"
+    answer: 0
+    explanation: "ボリビアのラパスは標高約3,640mに位置し、憲法上の首都はスクレです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-037"
+    genre: "geography"
+    difficulty: 3
+    question: "日本で唯一、海に面した面積が0km²（内陸）の「県庁所在地」で、最も人口が多いのはどこ？"
+    choices:
+      - "京都市"
+      - "さいたま市"
+      - "札幌市"
+      - "奈良市"
+    answer: 0
+    explanation: "京都市は京都府内で海に面しておらず、内陸の政令指定都市の中で最大人口です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-038"
+    genre: "geography"
+    difficulty: 3
+    question: "アフリカ大陸の最高峰キリマンジャロがある国はどこか？"
+    choices:
+      - "タンザニア"
+      - "ケニア"
+      - "エチオピア"
+      - "ウガンダ"
+    answer: 0
+    explanation: "ケニア国境に近いタンザニア北東部に位置し、標高は5,895mあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-039"
+    genre: "geography"
+    difficulty: 3
+    question: "バルト三国に含まれない国はどれか？"
+    choices:
+      - "ベラルーシ"
+      - "エストニア"
+      - "ラトビア"
+      - "リトアニア"
+    answer: 0
+    explanation: "バルト海東岸のエストニア・ラトビア・リトアニアの3国がバルト三国です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-040"
+    genre: "geography"
+    difficulty: 3
+    question: "日本で最も深い湖はどれか？"
+    choices:
+      - "田沢湖"
+      - "支笏湖"
+      - "十和田湖"
+      - "池田湖"
+    answer: 0
+    explanation: "秋田県仙北市にある田沢湖は最大水深423.4mで、日本一深い湖です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-041"
+    genre: "geography"
+    difficulty: 3
+    question: "ペルーの首都リマやチリ北部のアタカマ砂漠に乾燥気候をもたらす寒流はどれか？"
+    choices:
+      - "フンボルト海流"
+      - "ベンゲラ海流"
+      - "カリフォルニア海流"
+      - "カナリア海流"
+    answer: 0
+    explanation: "南米西岸を北上するフンボルト海流（ペルー海流）が大気を冷やし雨雲の発達を抑えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-042"
+    genre: "geography"
+    difficulty: 3
+    question: "国際日付変更線が日付変更の都合で大きく東へ迂回している太平洋の島国はどれか？"
+    choices:
+      - "キリバス"
+      - "フィジー"
+      - "トンガ"
+      - "サモア"
+    answer: 0
+    explanation: "1995年に国内の日付を統一するため、キリバスは日付変更線を東へ大きくずらしました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-043"
+    genre: "geography"
+    difficulty: 3
+    question: "アジアと北アメリカを隔てるベーリング海峡で、最も狭い部分の幅は約何kmか？"
+    choices:
+      - "約85km"
+      - "約25km"
+      - "約180km"
+      - "約320km"
+    answer: 0
+    explanation: "ロシアのデジネフ岬とアラスカのプリンス・オブ・ウェールズ岬間は約85kmです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-044"
+    genre: "geography"
+    difficulty: 3
+    question: "ドイツの南東部を流れ黒海に注ぐ国際河川ドナウ川は、全部で何カ国の首都を通るか？"
+    choices:
+      - "4カ国"
+      - "2カ国"
+      - "3カ国"
+      - "5カ国"
+    answer: 0
+    explanation: "ウィーン・ブラチスラバ・ブダペスト・ベオグラードの4つの首都を通ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-045"
+    genre: "geography"
+    difficulty: 3
+    question: "日本の島で面積が2番目（本州・北海道・九州・四国を除く）に大きい島はどれか？"
+    choices:
+      - "佐渡島"
+      - "択捉島"
+      - "国後島"
+      - "沖縄本島"
+    answer: 0
+    explanation: "北方領土を除く場合、佐渡島は約855km²で沖縄本島（約1,208km²）に次ぎます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-046"
+    genre: "geography"
+    difficulty: 3
+    question: "マレー半島とスマトラ島の間にある、海上交通のチョークポイントとなる海峡はどれか？"
+    choices:
+      - "マラッカ海峡"
+      - "スンダ海峡"
+      - "ロンボク海峡"
+      - "マカッサル海峡"
+    answer: 0
+    explanation: "東アジアと中東・欧州を結ぶ最重要航路で、日本向けの原油輸送も多く通過します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-047"
+    genre: "geography"
+    difficulty: 3
+    question: "南極大陸で最も標高が高い山はどれか？"
+    choices:
+      - "ヴィンソン・マシフ"
+      - "エレバス山"
+      - "デナリ"
+      - "アコンカグア"
+    answer: 0
+    explanation: "南極のエルズワース山脈にあるヴィンソン・マシフは標高4,892mです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-048"
+    genre: "geography"
+    difficulty: 3
+    question: "ケッペンの気候区分で、日本の大部分（本州・四国・九州）が属する記号はどれか？"
+    choices:
+      - "Cfa"
+      - "Cs"
+      - "Dfa"
+      - "Aw"
+    answer: 0
+    explanation: "温暖湿潤気候（Cfa）に属し、四季が明瞭で夏に高温多湿となるのが特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-049"
+    genre: "geography"
+    difficulty: 3
+    question: "本初子午線（経度0度）が通るロンドンの天文台はどこか？"
+    choices:
+      - "グリニッジ天文台"
+      - "ケンブリッジ天文台"
+      - "オックスフォード天文台"
+      - "エディンバラ天文台"
+    answer: 0
+    explanation: "1884年の国際子午線会議で、グリニッジ天文台を通る子午線が基準に定められました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-050"
+    genre: "geography"
+    difficulty: 3
+    question: "日本の三大カルストに含まれない台地はどれか？"
+    choices:
+      - "霧ヶ峰"
+      - "秋吉台"
+      - "四国カルスト"
+      - "平尾台"
+    answer: 0
+    explanation: "三大カルストは山口の秋吉台・福岡の平尾台・愛媛と高知にまたがる四国カルストです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-001"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県庁所在地はどこか？"
+    choices:
+      - "水戸市"
+      - "つくば市"
+      - "日立市"
+      - "土浦市"
+    answer: 0
+    explanation: "水戸市は茨城県の中央部に位置し、偕楽園や納豆の産地としても有名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-002"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "水戸市にあり、日本三名園の一つに数えられる庭園はどれか？"
+    choices:
+      - "偕楽園"
+      - "兼六園"
+      - "後楽園"
+      - "六義園"
+    answer: 0
+    explanation: "水戸藩第9代藩主・徳川斉昭が1842年に開園し、梅の名所として知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-003"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県にあり、日本で2番目に面積が広い湖はどれか？"
+    choices:
+      - "霞ヶ浦"
+      - "北浦"
+      - "涸沼"
+      - "牛久沼"
+    answer: 0
+    explanation: "霞ヶ浦（西浦・北浦・外浪逆浦の総称）は面積約220km²で琵琶湖に次ぐ大きさです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-004"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "「西の富士、東の筑波」と称される茨城県の名山・筑波山の標高は？"
+    choices:
+      - "877m"
+      - "512m"
+      - "1,024m"
+      - "1,234m"
+    answer: 0
+    explanation: "男体山と女体山の双耳峰を持ち、最高峰の女体山が標高877mです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-005"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県にある、青銅製立像として世界最大のギネス記録を持つ像は？"
+    choices:
+      - "牛久大仏"
+      - "大洗大仏"
+      - "筑波大仏"
+      - "笠間大仏"
+    answer: 0
+    explanation: "台座を含む全高は120m（像高100m）で、奈良の大仏が手のひらに乗る大きさです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-006"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "ひたちなか市にあり、春のネモフィラや秋のコキアで有名な公園は？"
+    choices:
+      - "国営ひたち海浜公園"
+      - "偕楽園公園"
+      - "洞峰公園"
+      - "笠間芸術の森公園"
+    answer: 0
+    explanation: "みはらしの丘を青く染める約530万本のネモフィラは全国から観光客を集めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-007"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県が全国の生産量で1位を誇る、水戸の名物といえば？"
+    choices:
+      - "納豆"
+      - "うどん"
+      - "味噌"
+      - "豆腐"
+    answer: 0
+    explanation: "小粒大豆を使ったわら納豆が有名で、水戸土産として定番の特産品です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-008"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "大子町にあり、日本三名瀑の一つに数えられる滝は？"
+    choices:
+      - "袋田の滝"
+      - "月待の滝"
+      - "花貫渓谷の滝"
+      - "生瀬滝"
+    answer: 0
+    explanation: "高さ120m・幅73mの岩壁を四段に落ちることから「四度の滝」とも呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-009"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県が全国の収穫量の約半分を占め1位となっている野菜はどれか？"
+    choices:
+      - "れんこん"
+      - "キャベツ"
+      - "たまねぎ"
+      - "にんじん"
+    answer: 0
+    explanation: "霞ヶ浦周辺の土浦市やかすみがうら市などを中心に全国シェア約50%を誇ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-010"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県のマスコットキャラクター「ハッスル黄門」のモデルとなった人物は？"
+    choices:
+      - "徳川光圀"
+      - "徳川斉昭"
+      - "徳川慶喜"
+      - "藤田東湖"
+    answer: 0
+    explanation: "水戸藩第2代藩主で、『大日本史』編纂や「水戸黄門」の物語で広く知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-011"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "つくば市に本部がある、日本の宇宙開発を担う国立研究開発法人は？"
+    choices:
+      - "JAXA"
+      - "NASA"
+      - "ESA"
+      - "CERN"
+    answer: 0
+    explanation: "筑波宇宙センターにはロケット模型や管制室があり、見学施設も充実しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-012"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県にある、サメの飼育種類数が日本一級の水族館は？"
+    choices:
+      - "アクアワールド茨城県大洗水族館"
+      - "鴨川シーワールド"
+      - "八景島シーパラダイス"
+      - "霞ヶ浦水族館"
+    answer: 0
+    explanation: "60種近いサメを展示しており、大洗海岸の観光拠点として人気です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-013"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "秋葉原とつくばを結ぶ高速鉄道線の名称は？"
+    choices:
+      - "つくばエクスプレス"
+      - "常磐新線"
+      - "筑波鉄道"
+      - "鹿島臨海鉄道"
+    answer: 0
+    explanation: "2005年開業のつくばエクスプレス（TX）により、秋葉原〜つくば間が最短45分で結ばれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-014"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県花は何の花か？"
+    choices:
+      - "バラ"
+      - "ウメ"
+      - "ヒマワリ"
+      - "ツバキ"
+    answer: 0
+    explanation: "茨城県の県花はバラ、県木はウメ、県鳥はヒバリ、県魚はヒラメです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-015"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県が全国の生産量の約9割を占める、さつまいもの加工特産品は？"
+    choices:
+      - "ほしいも"
+      - "スイートポテト"
+      - "焼き芋チップス"
+      - "芋焼酎"
+    answer: 0
+    explanation: "ひたちなか市・東海村・那珂市を中心に、冬の乾燥した海風を活かして生産されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-016"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "鹿嶋市にあり、武甕槌大神（タケミカヅチノオオカミ）を祀る東国三社の一つは？"
+    choices:
+      - "鹿島神宮"
+      - "香取神宮"
+      - "息栖神社"
+      - "大洗磯前神社"
+    answer: 0
+    explanation: "武道の神として信仰が厚く、常陸国一宮として古来より崇敬されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-017"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県を代表する国の伝統的工芸品の焼き物で、江戸時代中期に信楽の陶工の指導で始まったとされるのは？"
+    choices:
+      - "笠間焼"
+      - "益子焼"
+      - "常滑焼"
+      - "萬古焼"
+    answer: 0
+    explanation: "笠間市を中心に生産される笠間焼は、自由な作風と丈夫な日常雑器から芸術作品までの幅広さで知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-018"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県内にある現在の市町村の合計数はいくつか？"
+    choices:
+      - "44"
+      - "38"
+      - "42"
+      - "48"
+    answer: 0
+    explanation: "内訳は32市・10町・2村の計44市町村です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-019"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "「茨城三大銘茶」に含まれる3つのお茶の組み合わせはどれか？"
+    choices:
+      - "猿島茶・奥久慈茶・古内茶"
+      - "猿島茶・奥久慈茶・笠間茶"
+      - "古内茶・水戸茶・筑波茶"
+      - "猿島茶・常陸茶・大子茶"
+    answer: 0
+    explanation: "県西の猿島茶、県北の奥久慈茶、城里町の古内茶が茨城三大銘茶と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-020"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "結城紬がユネスコ無形文化遺産に登録されたのは西暦何年か？"
+    choices:
+      - "2010年"
+      - "2006年"
+      - "2013年"
+      - "2016年"
+    answer: 0
+    explanation: "茨城・栃木両県にまたがる鬼怒川流域の伝統絹織物で、2010年に記載決定されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-021"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "常陸太田市にある、日本最大級の長さを誇る歩行者専用吊橋はどれか？"
+    choices:
+      - "竜神大吊橋"
+      - "袋田大吊橋"
+      - "花貫吊橋"
+      - "花園吊橋"
+    answer: 0
+    explanation: "竜神峡に架かる長さ375mの吊橋で、高さ100mからのバンジージャンプも人気です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-022"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が開発したオリジナル高級メロンの品種名は？"
+    choices:
+      - "イバラキング"
+      - "クイーンイバラキ"
+      - "クラウンメロン"
+      - "アンデスキング"
+    answer: 0
+    explanation: "10年以上の歳月をかけて育成され、2010年に登場したなめらかな肉質と甘さが魅力の品種です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-023"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "水戸藩の藩校として1841年に開設された日本最大級の藩校は？"
+    choices:
+      - "弘道館"
+      - "明倫館"
+      - "日新館"
+      - "閑谷学校"
+    answer: 0
+    explanation: "徳川斉昭が創設し、文武両道を重んじる水戸学の拠点となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-024"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県にある「2つの村」の組み合わせはどれか？"
+    choices:
+      - "東海村・美浦村"
+      - "東海村・阿見村"
+      - "美浦村・五霞村"
+      - "大子村・美浦村"
+    answer: 0
+    explanation: "原子力研究の拠点・東海村と、JRAトレーニングセンターのある美浦村の2村のみです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-025"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県の岩礁上に立ち、朝日との絶景で知られる「神磯の鳥居」を持つ神社は？"
+    choices:
+      - "大洗磯前神社"
+      - "酒列磯前神社"
+      - "鹿島神宮"
+      - "常磐神社"
+    answer: 0
+    explanation: "大己貴命と少彦名命が降臨したと伝わる神聖な岩礁に鳥居が立っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-026"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県の最高峰・八溝山の標高は何メートルか？"
+    choices:
+      - "1,022m"
+      - "877m"
+      - "982m"
+      - "1,150m"
+    answer: 0
+    explanation: "大子町と福島県の県境に位置する八溝山が、茨城県で唯一の標高1,000m超の山です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-027"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県の地理的表示（GI）保護制度に登録されている、県北の銘柄鶏は？"
+    choices:
+      - "奥久慈しゃも"
+      - "常陸地鶏"
+      - "水戸軍鶏"
+      - "筑波鶏"
+    answer: 0
+    explanation: "低脂肪で引き締まった肉質と深い旨みが特徴の大子町など県北のブランド鶏です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-028"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "小美玉市にある「茨城空港」が共用している航空自衛隊の基地名は？"
+    choices:
+      - "百里基地"
+      - "入間基地"
+      - "松島基地"
+      - "霞目基地"
+    answer: 0
+    explanation: "2010年に開港した茨城空港は、航空自衛隊百里基地の滑走路を共用しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-029"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "鹿島臨海鉄道が運行する路線の名称（水戸〜鹿島サッカースタジアム）は？"
+    choices:
+      - "大洗鹿島線"
+      - "鹿島臨海線"
+      - "常磐大洗線"
+      - "鹿行線"
+    answer: 0
+    explanation: "1985年開業の非電化路線で、大洗や鹿島灘沿いを走る地域の足となっています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-030"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県の食肉ブランド「常陸牛」の格付け条件に含まれる等級は？"
+    choices:
+      - "A・Bの4等級と5等級"
+      - "A5等級のみ"
+      - "A・Bの3等級以上"
+      - "B4等級以上のみ"
+    answer: 0
+    explanation: "指定生産者が育てた黒毛和牛のうち、歩留A・Bかつ肉質4・5等級のものだけが認定されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-031"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "笠間市周辺で生産され、2017年にクリとして全国初のGI登録を受けたブランド栗は？"
+    choices:
+      - "飯沼栗"
+      - "岩間栗"
+      - "笠間黄金栗"
+      - "常陸大栗"
+    answer: 0
+    explanation: "一粒が大きく甘みが濃い飯沼栗は、茨城県の栗日本一を象徴する産地ブランドです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-032"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県で毎年開催される、日本三大花火大会の一つは？"
+    choices:
+      - "土浦全国花火競技大会"
+      - "利根川大花火大会"
+      - "水戸偕楽園花火大会"
+      - "鹿嶋市花火大会"
+    answer: 0
+    explanation: "土浦市で開催され、全国の花火師がスターマイン・10号玉・創造花火の3部門で技を競う名門大会です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-033"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "北茨城市の五浦海岸にある、岡倉天心が思索の場とした朱塗りの建物は？"
+    choices:
+      - "六角堂"
+      - "八角堂"
+      - "五重塔"
+      - "望海亭"
+    answer: 0
+    explanation: "東日本大震災の津波で流失しましたが、2012年に再建され天心の業績を伝えています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-034"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "ひたちなか市を走る、勝田〜阿字ヶ浦間を結ぶ第三セクター鉄道は？"
+    choices:
+      - "ひたちなか海浜鉄道湊線"
+      - "鹿島臨海鉄道"
+      - "関東鉄道常総線"
+      - "真岡鐵道"
+    answer: 0
+    explanation: "茨城交通湊線を引き継いで2008年に発足し、個性的な駅名標でも親しまれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-035"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "安政6年（1859年）、開国後の日本で初めて海外へ輸出された茨城県産の茶はどれか？"
+    choices:
+      - "猿島茶"
+      - "奥久慈茶"
+      - "古内茶"
+      - "笠間茶"
+    answer: 0
+    explanation: "境町などの名主が下田のアメリカ領事館へ働きかけ、初輸出を実現したと伝えられます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-036"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "城里町の「古内茶」の起源とされ、徳川光圀が名付けた「初音」の茶樹が残る寺院は？"
+    choices:
+      - "清音寺"
+      - "西福寺"
+      - "薬王院"
+      - "逢善寺"
+    answer: 0
+    explanation: "古内茶は清音寺境内の栽培が始まりとされ、光圀が感動して詩を詠んだ伝承が残ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-037"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "かつて大子町の「奥久慈茶」は何と呼ばれていたか？"
+    choices:
+      - "保内茶"
+      - "八溝茶"
+      - "久慈川茶"
+      - "太子茶"
+    answer: 0
+    explanation: "約400年前に宇治から持ち帰った茶樹を西福寺境内に植えたのが起源とされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-038"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県を流れる久慈川の河口がある市はどこか？"
+    choices:
+      - "日立市"
+      - "東海村"
+      - "ひたちなか市"
+      - "那珂市"
+    answer: 0
+    explanation: "久慈川は福島・栃木・茨城を流れ、日立市南部と東海村の境付近で太平洋に注ぎます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-039"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県が開発したオリジナルの高級豚肉ブランドの名前は？"
+    choices:
+      - "常陸の輝き"
+      - "ローズポーク"
+      - "茨城ゴールド"
+      - "美明豚"
+    answer: 0
+    explanation: "父豚に県開発の「ローズD-1」を用い、専用飼料で育てた柔らかな霜降り豚肉です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-040"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "牛久市に日本初の本格的なワイン醸造場「シャトーカミヤ」を創設した実業家は？"
+    choices:
+      - "神谷傳兵衛"
+      - "高島嘉右衛門"
+      - "岩崎弥太郎"
+      - "鳥井信治郎"
+    answer: 0
+    explanation: "浅草の電気ブランでも有名な神谷傳兵衛が1903年に開設し、国の重要文化財です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-041"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "関東鉄道常総線が直流電化されず、全線非電化で気動車が走る主な理由は？"
+    choices:
+      - "地磁気観測への影響を避けるため"
+      - "海風による塩害を避けるため"
+      - "架線による景観悪化を避けるため"
+      - "周辺農地への電波障害を避けるため"
+    answer: 0
+    explanation: "石岡市の気象庁地磁気観測所での高精度観測を守るため、周辺の直流電化が規制されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-042"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "常陸国に置かれた古代の「常陸国府」があった現在の市はどこか？"
+    choices:
+      - "石岡市"
+      - "水戸市"
+      - "常陸太田市"
+      - "土浦市"
+    answer: 0
+    explanation: "石岡市には国府跡や常陸国分寺跡・国分尼寺跡が残り、古代常陸の中心地でした。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-043"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県の5つの地域区分のうち、神栖市・鹿嶋市・潮来市・行方市・鉾田市が属するのは？"
+    choices:
+      - "鹿行地域"
+      - "県南地域"
+      - "県東地域"
+      - "水郷地域"
+    answer: 0
+    explanation: "鹿島郡と行方郡の頭文字を取って「鹿行（ろっこう）」地域と呼ばれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-044"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "水戸藩の学者たちが中心となって編纂を進め、明治時代に完成した大著は？"
+    choices:
+      - "大日本史"
+      - "日本書紀"
+      - "古事記伝"
+      - "本朝通鑑"
+    answer: 0
+    explanation: "徳川光圀の命で1657年に着手され、249年後の1906年に全397巻が完成しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-045"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県の海産物で、令和5年の漁獲量が全国1位となっている魚種は？"
+    choices:
+      - "まいわし"
+      - "まぐろ"
+      - "かつお"
+      - "さんま"
+    answer: 0
+    explanation: "黒潮と親潮が交わる鹿島灘を控え、まいわしの漁獲量で全国トップを誇ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-046"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県の県庁がある水戸市の「水戸の柔甘ねぎ」のように、GI登録された稲敷市周辺のかぼちゃは？"
+    choices:
+      - "江戸崎かぼちゃ"
+      - "稲敷黄金かぼちゃ"
+      - "霞ヶ浦かぼちゃ"
+      - "常陸甘かぼちゃ"
+    answer: 0
+    explanation: "畑で完熟させてから収穫するため、ホクホクした食感と濃厚な甘みが特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-047"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県のオリジナル品種である大玉で日持ちの良い日本梨の名前は？"
+    choices:
+      - "恵水"
+      - "幸水"
+      - "茨城梨"
+      - "つくばの雫"
+    answer: 0
+    explanation: "県農業総合センターが育成し、酸味が少なく糖度が高い大玉のブランド梨です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-048"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "室町時代に関東を治めた足利成氏ゆかりの居城跡を含み、桃林で有名な茨城県の公園は？"
+    choices:
+      - "古河公方公園"
+      - "逆井城跡公園"
+      - "水戸城跡公園"
+      - "小田城跡歴史ひろば"
+    answer: 0
+    explanation: "春に開催される桃まつりで有名な公園で、広大な敷地に花桃が咲き誇ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-049"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "桜川市にある西国三十三所の番外に並ぶ名刹で、安産祈願の寺として知られるのは？"
+    choices:
+      - "雨引観音"
+      - "薬王院"
+      - "笠間稲荷神社"
+      - "椎尾山薬王院"
+    answer: 0
+    explanation: "坂東三十三観音の第24番札所で、梅雨時のあじさいと境内に放されたクジャクが名物です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-050"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県北部にかつてあり、久原房之助による近代化や大煙突で知られた銅山・鉱山は？"
+    choices:
+      - "日立鉱山"
+      - "足尾銅山"
+      - "別子銅山"
+      - "常磐炭鉱"
+    answer: 0
+    explanation: "久原房之助が買収・開発した日立鉱山の修理工場から日立製作所が誕生しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-051"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "日本三大花火大会の一つが開催される茨城県の市はどこか？"
+    choices:
+      - "土浦市"
+      - "水戸市"
+      - "古河市"
+      - "つくば市"
+    answer: 0
+    explanation: "土浦市で毎年秋に開かれる「土浦全国花火競技大会」は、大曲・長岡と並ぶ日本三大花火大会です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-052"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県土浦市で毎年開催される日本三大花火大会の正式名称は？"
+    choices:
+      - "土浦全国花火競技大会"
+      - "土浦全国大花火大会"
+      - "土浦国際花火競技大会"
+      - "土浦霞ヶ浦花火大会"
+    answer: 0
+    explanation: "1925年開始の競技大会で、正式名称は「土浦全国花火競技大会」です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-001"
+    genre: "tea"
+    difficulty: 1
+    question: "緑茶・ウーロン茶・紅茶は、本来どの同じ植物の葉から作られるか？"
+    choices:
+      - "チャノキ"
+      - "マテの木"
+      - "ルイボス"
+      - "ハイビスカス"
+    answer: 0
+    explanation: "いずれもツバキ科のチャノキの葉を使い、発酵度や製法の違いで茶類が変わります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-002"
+    genre: "tea"
+    difficulty: 1
+    question: "日本茶の生産量（荒茶）で、現在全国1位・2位を占める2県は？"
+    choices:
+      - "鹿児島県と静岡県"
+      - "静岡県と京都府"
+      - "宮崎県と静岡県"
+      - "鹿児島県と三重県"
+    answer: 0
+    explanation: "令和6年産で鹿児島県が静岡県を抜き全国1位となり、2県で日本の大半を占めます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-003"
+    genre: "tea"
+    difficulty: 1
+    question: "日光を遮る「被覆栽培」をして育て、覆い香と強い旨みを持つ高級日本茶は？"
+    choices:
+      - "玉露"
+      - "煎茶"
+      - "番茶"
+      - "ほうじ茶"
+    answer: 0
+    explanation: "収穫前に20日前後よしずや寒冷紗で遮光することで、テアニンが豊富に残ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-004"
+    genre: "tea"
+    difficulty: 1
+    question: "煎茶や番茶などを強火で焙煎し、香ばしい香りと少ないカフェインが特徴の茶は？"
+    choices:
+      - "ほうじ茶"
+      - "玄米茶"
+      - "茎茶"
+      - "芽茶"
+    answer: 0
+    explanation: "焙煎の過程でカフェインが昇華するため、夜や子ども向けにも飲みやすいお茶です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-005"
+    genre: "tea"
+    difficulty: 1
+    question: "煎茶に炒った米を混ぜて作る、香ばしい日本茶は？"
+    choices:
+      - "玄米茶"
+      - "ほうじ茶"
+      - "雁ヶ音"
+      - "粉茶"
+    answer: 0
+    explanation: "玄米や白米を炒ってブレンドしたお茶で、ポップコーンのような香りも楽しめます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-006"
+    genre: "tea"
+    difficulty: 1
+    question: "抹茶の原料となる、揉まずに乾燥させた茶葉を何というか？"
+    choices:
+      - "碾茶"
+      - "煎茶"
+      - "玉露"
+      - "白折"
+    answer: 0
+    explanation: "被覆栽培した茶葉を蒸し、揉まずに乾燥させて石臼で挽くと抹茶になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-007"
+    genre: "tea"
+    difficulty: 1
+    question: "紅茶にベルガモットの柑橘の香りをつけた代表的なフレーバードティーは？"
+    choices:
+      - "アールグレイ"
+      - "ダージリン"
+      - "アッサム"
+      - "ウバ"
+    answer: 0
+    explanation: "19世紀のイギリス首相グレイ伯爵の名に由来し、アイスティーでも人気です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-008"
+    genre: "tea"
+    difficulty: 1
+    question: "インド北東部のヒマラヤ山麓で生産される、「紅茶のシャンパン」と呼ばれる茶は？"
+    choices:
+      - "ダージリン"
+      - "アッサム"
+      - "ニルギリ"
+      - "ディンブラ"
+    answer: 0
+    explanation: "ファースト・セカンド・オータムナルと収穫期で香味が変わり、マスカテルフレーバーが有名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-009"
+    genre: "tea"
+    difficulty: 1
+    question: "中国茶の分類で、烏龍茶はどの茶類に属するか？"
+    choices:
+      - "青茶（半発酵茶）"
+      - "緑茶（不発酵茶）"
+      - "黒茶（後発酵茶）"
+      - "白茶（弱発酵茶）"
+    answer: 0
+    explanation: "発酵を途中で止める半発酵茶で、発酵度により緑茶寄りから紅茶寄りまで幅広いです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-010"
+    genre: "tea"
+    difficulty: 1
+    question: "お茶の旨み成分として知られるアミノ酸はどれか？"
+    choices:
+      - "テアニン"
+      - "カテキン"
+      - "カフェイン"
+      - "サポニン"
+    answer: 0
+    explanation: "テアニンは茶の甘み・旨みの主成分で、低温で淹れると抽出しやすくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-011"
+    genre: "tea"
+    difficulty: 1
+    question: "お茶の渋みの主成分であるポリフェノールの一種はどれか？"
+    choices:
+      - "カテキン"
+      - "テアニン"
+      - "ペクチン"
+      - "クロロフィル"
+    answer: 0
+    explanation: "カテキンは高温のお湯で溶け出しやすく、渋みや抗酸化作用をもたらします。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-012"
+    genre: "tea"
+    difficulty: 1
+    question: "抹茶を点てる際に用いる、竹を細かく割って作った道具は何か？"
+    choices:
+      - "茶筅（ちゃせん）"
+      - "茶杓（ちゃしゃく）"
+      - "茶入（ちゃいれ）"
+      - "棗（なつめ）"
+    answer: 0
+    explanation: "奈良県の高山が全国シェアの大半を誇る伝統工芸品で、穂数によって用途が異なります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-013"
+    genre: "tea"
+    difficulty: 1
+    question: "日本の茶の湯を大成させ、「わび茶」を確立した安土桃山時代の茶人は？"
+    choices:
+      - "千利休"
+      - "栄西"
+      - "村田珠光"
+      - "武野紹鴎"
+    answer: 0
+    explanation: "織田信長や豊臣秀吉に仕え、草庵の茶室や簡素な美意識を追求しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-014"
+    genre: "tea"
+    difficulty: 1
+    question: "世界三大銘茶に数えられるスリランカ（セイロン）の紅茶はどれか？"
+    choices:
+      - "ウバ"
+      - "キャンディ"
+      - "ヌワラエリヤ"
+      - "ルフナ"
+    answer: 0
+    explanation: "世界三大銘茶は一般にダージリン（印）・ウバ（スリランカ）・キーマン（中）です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-015"
+    genre: "tea"
+    difficulty: 1
+    question: "日本の茶園で最も広く栽培されている、代表的な緑茶品種はどれか？"
+    choices:
+      - "やぶきた"
+      - "さえみどり"
+      - "おくみどり"
+      - "ゆたかみどり"
+    answer: 0
+    explanation: "静岡県の杉山彦三郎が選抜した品種で、香り・味・収量のバランスに優れます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-016"
+    genre: "tea"
+    difficulty: 1
+    question: "中国雲南省が代表的な産地で、微生物の働きで熟成させる黒茶（後発酵茶）は？"
+    choices:
+      - "プーアル茶"
+      - "ジャスミン茶"
+      - "鉄観音茶"
+      - "龍井茶"
+    answer: 0
+    explanation: "プーアル茶は製法により「生茶」と「熟茶」に分かれ、長期熟成させるものもあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-017"
+    genre: "tea"
+    difficulty: 1
+    question: "鎌倉時代に宋から茶の種子を持ち帰り、『喫茶養生記』を著した禅僧は？"
+    choices:
+      - "栄西"
+      - "道元"
+      - "空海"
+      - "最澄"
+    answer: 0
+    explanation: "臨済宗の開祖である栄西は、茶を健康飲料として日本に広めました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-018"
+    genre: "tea"
+    difficulty: 2
+    question: "台湾茶の「東方美人（とうほうびじん）」に独特の蜂蜜香を生む小さな虫は？"
+    choices:
+      - "ウンカ"
+      - "アブラムシ"
+      - "カイガラムシ"
+      - "カメムシ"
+    answer: 0
+    explanation: "ウンカに噛まれた茶葉が防御反応として香気成分を生み出し、重発酵させて仕上げます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-019"
+    genre: "tea"
+    difficulty: 2
+    question: "中国茶の「六大茶類」に含まれない茶類はどれか？"
+    choices:
+      - "花茶"
+      - "白茶"
+      - "黄茶"
+      - "黒茶"
+    answer: 0
+    explanation: "六大茶類は緑茶・白茶・黄茶・青茶・紅茶・黒茶で、花茶は再加工茶に分類されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-020"
+    genre: "tea"
+    difficulty: 2
+    question: "日本の一般的な煎茶の製造工程で、摘んだ生葉の酸化酵素を止める方法は？"
+    choices:
+      - "蒸す"
+      - "釜で炒る"
+      - "天日で干す"
+      - "炭火で焙る"
+    answer: 0
+    explanation: "日本茶の多くは蒸気で蒸して酸化を止めるため、鮮やかな緑色と爽やかな香りが残ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-021"
+    genre: "tea"
+    difficulty: 2
+    question: "台湾の「文山包種茶（ぶんさんほうしゅちゃ）」は烏龍茶の中でもどんな発酵度か？"
+    choices:
+      - "軽発酵（緑茶に近い）"
+      - "重発酵（紅茶に近い）"
+      - "後発酵（黒茶に近い）"
+      - "無発酵"
+    answer: 0
+    explanation: "発酵度10〜20%程度の軽発酵茶で、花のように華やかで清々しい香りが特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-022"
+    genre: "tea"
+    difficulty: 2
+    question: "紅茶の製造で、葉を切・潰・丸める工程でミルクティー向け茶葉を作る手法は？"
+    choices:
+      - "CTC製法"
+      - "オーソドックス製法"
+      - "委凋製法"
+      - "悶黄製法"
+    answer: 0
+    explanation: "Crush・Tear・Curlの略で、短時間で濃厚な水色とコクが出るためアッサム等で多用されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-023"
+    genre: "tea"
+    difficulty: 2
+    question: "中国・安徽省で生産される、世界三大銘茶の一つに数えられる紅茶は？"
+    choices:
+      - "キーマン"
+      - "ラプサンスーチョン"
+      - "雲南滇紅"
+      - "金駿眉"
+    answer: 0
+    explanation: "蘭やバラに例えられるスモーキーかつ甘美な香りを持ち、英国でも高く評価されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-024"
+    genre: "tea"
+    difficulty: 2
+    question: "芯芽だけを使い、萎凋と乾燥だけで仕上げる中国・福建省産の代表的な銘茶は？"
+    choices:
+      - "はくごうぎんしん"
+      - "はくぼたん"
+      - "じゅび"
+      - "くんざんぎんしん"
+    answer: 0
+    explanation: "白毫銀針（はくごうぎんしん）は白い産毛に覆われた芯芽のみで作る最高級の白茶です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-025"
+    genre: "tea"
+    difficulty: 2
+    question: "玉露を淹れる際、旨みを最大限に引き出す適温の目安は？"
+    choices:
+      - "50〜60℃"
+      - "70〜80℃"
+      - "90〜95℃"
+      - "100℃の熱湯"
+    answer: 0
+    explanation: "高温だとカテキンの渋みが出すぎるため、湯冷ましして低温でじっくり抽出します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-026"
+    genre: "tea"
+    difficulty: 2
+    question: "日本茶のうち、一般的な煎茶より長く（2〜3倍程度）蒸して作るものは？"
+    choices:
+      - "深蒸し煎茶"
+      - "かぶせ茶"
+      - "玉緑茶"
+      - "釜炒り茶"
+    answer: 0
+    explanation: "茶葉が細かくなり、濃い緑の水色と渋みが抑えられたまろやかな味わいになります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-027"
+    genre: "tea"
+    difficulty: 2
+    question: "台湾・南投県の鹿谷郷周辺で作られる、球状に丸めた代表的な烏龍茶は？"
+    choices:
+      - "凍頂烏龍茶"
+      - "木柵鉄観音"
+      - "日月潭紅茶"
+      - "杉林渓茶"
+    answer: 0
+    explanation: "香ばしい焙煎香とまろやかな甘みが特徴で、台湾茶を代表する銘茶の一つです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-028"
+    genre: "tea"
+    difficulty: 2
+    question: "中国茶で、受け皿・本体・ふたの3点で構成され、茶葉を蒸らしてそのまま茶液を注げる茶器は？"
+    choices:
+      - "がいわん"
+      - "ちゃかい"
+      - "もんこうはい"
+      - "しさこ"
+    answer: 0
+    explanation: "蓋碗（がいわん）はふたをずらして茶液を注ぐ万能な茶器で、白茶や軽発酵烏龍茶などに広く使われます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-029"
+    genre: "tea"
+    difficulty: 2
+    question: "一般流通される日本茶の栽培の「北限」とされる2地域は、新潟県村上市とどこ？"
+    choices:
+      - "茨城県大子町"
+      - "福島県いわき市"
+      - "秋田県湯沢市"
+      - "栃木県那須町"
+    answer: 0
+    explanation: "大子町の奥久慈茶と新潟の村上茶が、経済栽培の北限の茶産地として知られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-030"
+    genre: "tea"
+    difficulty: 2
+    question: "アッサム紅茶が濃厚なミルクティーに特に適している理由はどれか？"
+    choices:
+      - "強いコクと深い赤茶色の水色を持つため"
+      - "渋みが一切ないため"
+      - "メントール香が強いため"
+      - "発酵が浅いため"
+    answer: 0
+    explanation: "チャノキのアッサム種を用い、ミルクに負けないモルティな香味とコクが出ます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-031"
+    genre: "tea"
+    difficulty: 2
+    question: "日本茶の審査や販売において、茶の「味・香り・水色・外観」を評価する専門職は？"
+    choices:
+      - "茶師"
+      - "バリスタ"
+      - "ソムリエ"
+      - "杜氏"
+    answer: 0
+    explanation: "全国茶審査技術競技大会では品種・産地・茶期などを当てる競技が行われます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-032"
+    genre: "tea"
+    difficulty: 2
+    question: "九州の嬉野や宮崎県高千穂などで伝統的に作られる、蒸さずに釜で炒る日本茶は？"
+    choices:
+      - "釜炒り茶"
+      - "かぶせ茶"
+      - "雁ヶ音"
+      - "黒茶"
+    answer: 0
+    explanation: "鉄釜で直接炒って酸化を止めるため、「釜香」と呼ばれる香ばしい風味が特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-033"
+    genre: "tea"
+    difficulty: 2
+    question: "1773年、イギリスの茶法に抗議してアメリカ植民地人が紅茶箱を海に投げ込んだ事件は？"
+    choices:
+      - "ボストン茶会事件"
+      - "アヘン戦争"
+      - "茶税一揆"
+      - "ティーパーティー騒動"
+    answer: 0
+    explanation: "アメリカ独立戦争の引き金の一つとなり、以後アメリカでコーヒー文化が広がる契機にもなりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-034"
+    genre: "tea"
+    difficulty: 2
+    question: "台湾茶の「金萱茶（きんせんちゃ）」の最大の特徴である独特の香りは？"
+    choices:
+      - "ミルキーで甘い香り"
+      - "松脂のような燻製香"
+      - "メントール系の清涼香"
+      - "海苔のような覆い香"
+    answer: 0
+    explanation: "品種番号「台茶12号」で、練乳やココナッツミルクに例えられる甘い香りが人気です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-035"
+    genre: "tea"
+    difficulty: 3
+    question: "中国・湖南省の洞庭湖に浮かぶ島で作られる、希少な黄茶の代表銘柄は？"
+    choices:
+      - "君山銀針"
+      - "白毫銀針"
+      - "安吉白茶"
+      - "西湖龍井"
+    answer: 0
+    explanation: "「悶黄（もんこう）」という独自の弱後発酵工程を経て、黄金色の水色に仕上がります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-036"
+    genre: "tea"
+    difficulty: 3
+    question: "中国・福建省武夷山が産地で、松の木で燻して独特の燻製香をつける紅茶は？"
+    choices:
+      - "ラプサンスーチョン"
+      - "キーマン"
+      - "大紅袍"
+      - "鉄羅漢"
+    answer: 0
+    explanation: "紅茶の元祖ともいわれる茶で、正露丸やベーコンにも例えられる強烈な燻香が特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-037"
+    genre: "tea"
+    difficulty: 3
+    question: "日本の伝統的な「後発酵茶」のうち、高知県大豊町だけで作られる二段階発酵の茶は？"
+    choices:
+      - "碁石茶"
+      - "阿波晩茶"
+      - "バタバタ茶"
+      - "石鎚黒茶"
+    answer: 0
+    explanation: "カビ付け（好気発酵）と桶漬け（嫌気発酵）を行い、爽やかな酸味を持つ希少茶です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-038"
+    genre: "tea"
+    difficulty: 3
+    question: "19世紀のイギリスで「ダージリン」や「アッサム」などの紅茶が普及した背景に関係する植物学者・探検家は？"
+    choices:
+      - "ロバート・フォーチュン"
+      - "カール・フォン・リンネ"
+      - "チャールズ・ダーウィン"
+      - "フランツ・シーボルト"
+    answer: 0
+    explanation: "フォーチュンは中国から茶の苗木と製茶技術を持ち出し、インド紅茶産業の礎を築きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-039"
+    genre: "tea"
+    difficulty: 3
+    question: "紅茶を冷ますと、タンニンとカフェインが結合して白く濁る現象を何というか？"
+    choices:
+      - "クリームダウン"
+      - "スモークバック"
+      - "ブラインディング"
+      - "タンニンショック"
+    answer: 0
+    explanation: "アイスティーを急冷した際などに起こりやすく、熱湯や少量の糖を加えると解消します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-040"
+    genre: "tea"
+    difficulty: 3
+    question: "中国・江蘇省宜興（ぎこう）の陶土で作られ、茶の香りを吸って育つとされる茶壺は？"
+    choices:
+      - "紫砂壺"
+      - "青磁壺"
+      - "景徳鎮蓋碗"
+      - "常滑急須"
+    answer: 0
+    explanation: "無釉で微細な気孔を持つため保温性に優れ、使うほどに光沢が増す「養壺」が楽しまれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-041"
+    genre: "tea"
+    difficulty: 3
+    question: "中国茶の製茶工程で、摘んだ茶葉を広げて水分を飛ばし香気を引き出す初期工程は？"
+    choices:
+      - "萎凋（いちょう）"
+      - "殺青（さっせい）"
+      - "揉捻（じゅうねん）"
+      - "渥堆（あくたい）"
+    answer: 0
+    explanation: "日光や室内でしおれさせることで、花のような香り（萎凋香）が生まれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-042"
+    genre: "tea"
+    difficulty: 3
+    question: "プーアル茶の「熟茶」を作る際、短期間で微生物発酵を進める独自の工程名は？"
+    choices:
+      - "渥堆（あくたい）"
+      - "悶黄（もんこう）"
+      - "揺青（ようせい）"
+      - "乾燥（かんそう）"
+    answer: 0
+    explanation: "茶葉を積み上げて加水・布覆いし、麹菌などの微生物で発熱・発酵させる工程です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-043"
+    genre: "tea"
+    difficulty: 3
+    question: "静岡県で煎茶の原型となる「青製煎茶製法」を1738年に完成させた茶匠は？"
+    choices:
+      - "永谷宗円"
+      - "杉山彦三郎"
+      - "上林春松"
+      - "田中平八"
+    answer: 0
+    explanation: "京都府宇治田原町の永谷宗円が蒸し・揉み・乾燥の製法を確立し、日本緑茶の基礎を作りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-044"
+    genre: "tea"
+    difficulty: 3
+    question: "スリランカの紅茶産地「ヌワラエリヤ」の標高帯に当たる分類はどれか？"
+    choices:
+      - "ハイグロウン"
+      - "ミディアムグロウン"
+      - "ローグロウン"
+      - "シーレベル"
+    answer: 0
+    explanation: "標高約1,200m以上の高地で栽培され、繊細な渋みと淡いオレンジの水色を持ちます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-045"
+    genre: "tea"
+    difficulty: 3
+    question: "中国・福建省北部の名勝地の岩盤の割れ目に育つ、最高級の烏龍茶の総称は？"
+    choices:
+      - "武夷岩茶"
+      - "鳳凰単叢"
+      - "安渓鉄観音"
+      - "阿里山高山茶"
+    answer: 0
+    explanation: "ミネラル豊かな土壌で育ち、「岩韻（がんいん）」と呼ばれる独特の余韻が特徴です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-046"
+    genre: "tea"
+    difficulty: 3
+    question: "急須に注いだお茶を、均一な濃さで複数の茶杯に分けるために使う中国茶器は？"
+    choices:
+      - "茶海"
+      - "聞香杯"
+      - "茶則"
+      - "茶荷"
+    answer: 0
+    explanation: "公平に同じ濃さの茶を分けられることから「公道杯」とも呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-047"
+    genre: "tea"
+    difficulty: 3
+    question: "日本茶で「雁ヶ音（かりがね）」や「白折（しらおれ）」と呼ばれるお茶の別名は？"
+    choices:
+      - "茎茶"
+      - "芽茶"
+      - "粉茶"
+      - "番茶"
+    answer: 0
+    explanation: "玉露や高級煎茶の製造過程で選別された茎の部分を集めたもので、爽やかな甘みがあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-048"
+    genre: "tea"
+    difficulty: 3
+    question: "日本茶品種「べにふうき」が特に注目される健康機能成分は何か？"
+    choices:
+      - "メチル化カテキン"
+      - "エピカテキンガレート"
+      - "テアフラビン"
+      - "アントシアニン"
+    answer: 0
+    explanation: "緑茶として仕上げることで、アレルギー対策成分として知られるメチル化カテキンを多く含みます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-049"
+    genre: "tea"
+    difficulty: 3
+    question: "紅茶の等級表記「OP」は何の略か？"
+    choices:
+      - "Orange Pekoe"
+      - "Old Plantation"
+      - "Original Process"
+      - "Organic Premium"
+    answer: 0
+    explanation: "オランダ王家のオレンジ公に由来するとされる、細長く整ったリーフ形状を示す等級です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-050"
+    genre: "tea"
+    difficulty: 3
+    question: "和紅茶の産地としても注目される茨城県の「猿島茶」などの地域で、紅茶づくりに使われやすい品種は？"
+    choices:
+      - "べにふうき・いずみ"
+      - "やぶきたのみ"
+      - "たまみどり"
+      - "おおいわせ"
+    answer: 0
+    explanation: "国内育成の紅茶・半発酵茶向け品種である「べにふうき」や「いずみ」が評価されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-001"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の昔話「桃太郎」で、桃太郎のお供になった3匹の動物は？"
+    choices:
+      - "犬・猿・キジ"
+      - "犬・猫・キジ"
+      - "犬・猿・鶴"
+      - "猫・猿・タカ"
+    answer: 0
+    explanation: "きびだんごを分けてもらい、鬼ヶ島へ鬼退治に向かいました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-002"
+    genre: "folklore"
+    difficulty: 1
+    question: "「浦島太郎」で、乙姫からもらった絶対に開けてはいけない箱の名前は？"
+    choices:
+      - "玉手箱"
+      - "葛籠（つづら）"
+      - "千両箱"
+      - "宝箱"
+    answer: 0
+    explanation: "地上へ戻った浦島太郎が蓋を開けると白い煙が立ち、一瞬で老人になってしまいます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-003"
+    genre: "folklore"
+    difficulty: 1
+    question: "「竹取物語」で、光る竹の中から生まれた美しい姫の名前は？"
+    choices:
+      - "かぐや姫"
+      - "織姫"
+      - "乙姫"
+      - "鉢かづき姫"
+    answer: 0
+    explanation: "平安時代初期に成立した日本最古の物語文学の一つで、月の都へ帰っていきます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-004"
+    genre: "folklore"
+    difficulty: 1
+    question: "「鶴の恩返し」で、助けてもらった鶴が自分の羽を織りながら禁じた行為は？"
+    choices:
+      - "機を織る様子を覗くこと"
+      - "村の外に出ること"
+      - "歌を歌うこと"
+      - "戸を開けて寝ること"
+    answer: 0
+    explanation: "「見るなの座敷」の典型的な民話で、約束を破って覗いたため鶴は去ってしまいます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-005"
+    genre: "folklore"
+    difficulty: 1
+    question: "「一寸法師」が船の代わりに使って都へ向かった日用品は？"
+    choices:
+      - "お椀"
+      - "下駄"
+      - "ざる"
+      - "竹の筒"
+    answer: 0
+    explanation: "お椀を船に、箸を櫂（かい）に、針を刀にして都へ上りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-006"
+    genre: "folklore"
+    difficulty: 1
+    question: "「さるかに合戦」で、猿を懲らしめるため蟹の子に協力した「生き物ではない」味方は？"
+    choices:
+      - "栗・臼"
+      - "石・薪"
+      - "桶・釜"
+      - "鍬・鎌"
+    answer: 0
+    explanation: "一般に栗・蜂・臼・牛のふんなどが協力し、役割を分担して猿を懲らしめます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-007"
+    genre: "folklore"
+    difficulty: 1
+    question: "「花咲かじいさん」で、枯れ木に撒くと満開の花を咲かせたものは？"
+    choices:
+      - "灰"
+      - "米ぬか"
+      - "砂"
+      - "お湯"
+    answer: 0
+    explanation: "臼を燃やした灰を撒くと「枯れ木に花を咲かせましょう」と桜が咲きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-008"
+    genre: "folklore"
+    difficulty: 1
+    question: "「舌切り雀」で、お婆さんが欲張って選んだのはどちらのつづらか？"
+    choices:
+      - "大きいつづら"
+      - "小さいつづら"
+      - "赤いつづら"
+      - "銀のつづら"
+    answer: 0
+    explanation: "大きい方を選んだ強欲なお婆さんには、化け物や虫が飛び出す罰が下りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-009"
+    genre: "folklore"
+    difficulty: 1
+    question: "「かちかち山」で、おばあさんを騙した悪役のたぬきを懲らしめた動物は？"
+    choices:
+      - "ウサギ"
+      - "キツネ"
+      - "イヌ"
+      - "サル"
+    answer: 0
+    explanation: "火打ち石を「かちかち山」、膏薬を「ぼうぼう山」とごまかして仇を討ちました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-010"
+    genre: "folklore"
+    difficulty: 1
+    question: "岩手県北上山地の山里に伝わる民話を柳田国男がまとめた民俗学の名著は？"
+    choices:
+      - "遠野物語"
+      - "古今著聞集"
+      - "今昔物語集"
+      - "日本霊異記"
+    answer: 0
+    explanation: "1910年（明治43年）に自費出版され、河童や座敷童子などの伝承を伝えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-011"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の妖怪「河童（かっぱ）」が好物とされる食べ物は？"
+    choices:
+      - "きゅうり"
+      - "なす"
+      - "だいこん"
+      - "とまと"
+    answer: 0
+    explanation: "きゅうりを巻いた細巻きを「かっぱ巻き」と呼ぶのもこの伝承に由来します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-012"
+    genre: "folklore"
+    difficulty: 1
+    question: "グリム童話「ヘンゼルとグレーテル」で、森の中の魔女の家は何でできていたか？"
+    choices:
+      - "お菓子"
+      - "レンガ"
+      - "氷"
+      - "金貨"
+    answer: 0
+    explanation: "パンやケーキ、砂糖菓子でできた家は、空腹の兄妹を誘い込む罠でした。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-013"
+    genre: "folklore"
+    difficulty: 1
+    question: "「笠地蔵」で、笠が一つ足りなかったときにおじいさんがかぶせたものは？"
+    choices:
+      - "自分の手ぬぐい"
+      - "わら帽子"
+      - "ふろしき"
+      - "みかんの皮"
+    answer: 0
+    explanation: "5体の地蔵に笠を、最後の1体に自分の手ぬぐいをかけて大晦日に帰りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-014"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の民話「金太郎」の幼名を持つと伝わる、平安時代の武将は誰か？"
+    choices:
+      - "坂田金時"
+      - "源義経"
+      - "藤原秀郷"
+      - "平将門"
+    answer: 0
+    explanation: "足柄山で熊と相撲を取った金太郎は、源頼光の四天王の一人・坂田金時とされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-015"
+    genre: "folklore"
+    difficulty: 1
+    question: "「三匹の子ぶた」で、オオカミに吹き飛ばされなかった家は何製か？"
+    choices:
+      - "レンガ"
+      - "わら"
+      - "木"
+      - "土"
+    answer: 0
+    explanation: "末っ子のブタが手間をかけて建てたレンガの家だけが最後まで残りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-016"
+    genre: "folklore"
+    difficulty: 1
+    question: "「アリとキリギリス」などで知られる古代ギリシャの寓話作者は？"
+    choices:
+      - "イソップ"
+      - "ホメロス"
+      - "アンデルセン"
+      - "ペロー"
+    answer: 0
+    explanation: "動物を登場させて人間の知恵や愚かさを風刺した寓話集として世界中で親しまれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-017"
+    genre: "folklore"
+    difficulty: 1
+    question: "童話『人魚姫』や『みにくいアヒルの子』を書いたデンマークの作家は？"
+    choices:
+      - "アンデルセン"
+      - "グリム兄弟"
+      - "シャルル・ペロー"
+      - "ワイルド"
+    answer: 0
+    explanation: "創作童話の父とも呼ばれ、切なく詩的な物語を数多く残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-018"
+    genre: "folklore"
+    difficulty: 2
+    question: "柳田国男に『遠野物語』の伝承を語った、遠野出身の語り手は誰か？"
+    choices:
+      - "佐々木喜善"
+      - "折口信夫"
+      - "南方熊楠"
+      - "小泉八雲"
+    answer: 0
+    explanation: "当時早稲田大学の学生だった佐々木喜善から聞き取った話が基礎になりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-019"
+    genre: "folklore"
+    difficulty: 2
+    question: "『遠野物語』の初版に収録されている話は全部で何話か？"
+    choices:
+      - "119話"
+      - "99話"
+      - "108話"
+      - "150話"
+    answer: 0
+    explanation: "1910年刊行の初版には全119話が収められ、日本の民俗学の出発点となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-020"
+    genre: "folklore"
+    difficulty: 2
+    question: "『常陸国風土記』の神話で、新嘗祭の夜に神の宿を断ったため万年雪に閉ざされた山は？"
+    choices:
+      - "富士山"
+      - "筑波山"
+      - "浅間山"
+      - "男体山"
+    answer: 0
+    explanation: "逆に手厚く迎えた筑波山は人が集い賑わう山になったと対比的に語られています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-021"
+    genre: "folklore"
+    difficulty: 2
+    question: "茨城県の「牛久沼」に伝わる妖怪伝承と、河童の絵で知られる画家は？"
+    choices:
+      - "小川芋銭"
+      - "横山大観"
+      - "竹久夢二"
+      - "葛飾北斎"
+    answer: 0
+    explanation: "牛久沼畔のアトリエ「雲魚亭」で暮らし、多くの河童の絵を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-022"
+    genre: "folklore"
+    difficulty: 2
+    question: "水戸周辺などに伝わる、巨人ダイダラボッチが食べた貝殻が積もってできたと語る地形は？"
+    choices:
+      - "貝塚"
+      - "筑波山"
+      - "袋田の滝"
+      - "霞ヶ浦"
+    answer: 0
+    explanation: "大串貝塚には『常陸国風土記』にも記された巨人伝説にちなむ巨大な像があります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-023"
+    genre: "folklore"
+    difficulty: 2
+    question: "『遠野物語』などに登場し、家に富をもたらし、いなくなると家が衰えるとされる子供の妖怪は？"
+    choices:
+      - "座敷童子"
+      - "雪女"
+      - "ぬらりひょん"
+      - "アマビエ"
+    answer: 0
+    explanation: "旧家の奥座敷に住み着く精霊・妖怪として岩手県などで語り継がれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-024"
+    genre: "folklore"
+    difficulty: 2
+    question: "江戸時代後期、肥後国の海に現れ「疫病が流行ったら私の姿を描いて見せろ」と告げた妖怪は？"
+    choices:
+      - "アマビエ"
+      - "件（くだん）"
+      - "白沢（はくたく）"
+      - "河童"
+    answer: 0
+    explanation: "長い髪にくちばしと鱗、3本の足を持つ予言獣で、コロナ禍でも再び注目されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-025"
+    genre: "folklore"
+    difficulty: 2
+    question: "『千夜一夜物語（アラビアンナイト）』で、王に毎晩物語を語り続けた女性の語り手は？"
+    choices:
+      - "シェヘラザード"
+      - "クレオパトラ"
+      - "モルジアナ"
+      - "ディナザード"
+    answer: 0
+    explanation: "話の途中で夜明けを迎えて続きを気にならせることで、自らの命をつなぎました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-026"
+    genre: "folklore"
+    difficulty: 2
+    question: "小泉八雲（ラフカディオ・ハーン）の『怪談』に収録されている「耳なし芳一」の舞台は？"
+    choices:
+      - "赤間神宮"
+      - "厳島神社"
+      - "出雲大社"
+      - "法隆寺"
+    answer: 0
+    explanation: "壇ノ浦の戦いで滅んだ平家の怨霊に琵琶を弾かされる、盲目の法師の物語です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-027"
+    genre: "folklore"
+    difficulty: 2
+    question: "日本三大悪妖怪（日本三大妖怪）に数えられる、平安時代に京の都で暴れた大江山の鬼は？"
+    choices:
+      - "酒呑童子"
+      - "茨木童子"
+      - "大嶽丸"
+      - "土蜘蛛"
+    answer: 0
+    explanation: "一般に玉藻前・崇徳天皇（大天狗）・酒呑童子の3者が日本三大悪妖怪と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-028"
+    genre: "folklore"
+    difficulty: 2
+    question: "フィンランドの民族叙事詩で、エリアス・リョンロートが各地の口承詩を集めて編纂した作品は？"
+    choices:
+      - "カレワラ"
+      - "エッダ"
+      - "ニーベルンゲンの歌"
+      - "ベーオウルフ"
+    answer: 0
+    explanation: "トールキンが『指輪物語』の着想を得た作品の一つとしても有名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-029"
+    genre: "folklore"
+    difficulty: 2
+    question: "『遠野物語』に登場する、桑の木で男女や馬の顔を彫って祀る東北地方の民間信仰の神は？"
+    choices:
+      - "オシラサマ"
+      - "道祖神"
+      - "庚申様"
+      - "お稲荷様"
+    answer: 0
+    explanation: "娘と馬の悲恋説話と結びつき、養蚕や目の神様として旧家で祀られてきました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-030"
+    genre: "folklore"
+    difficulty: 2
+    question: "夜道で歩いていると、急に目の前に巨大な見えない壁が現れて進めなくなる妖怪は？"
+    choices:
+      - "ぬりかべ"
+      - "べとべとさん"
+      - "砂かけ婆"
+      - "子泣き爺"
+    answer: 0
+    explanation: "福岡県などの伝承が知られ、足元を棒で払うと消えると伝えられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-031"
+    genre: "folklore"
+    difficulty: 2
+    question: "ギリシャ神話で、クレタ島の迷宮ラビリントスに閉じ込められた牛頭人身の怪物は？"
+    choices:
+      - "ミノタウロス"
+      - "ケンタウロス"
+      - "キマイラ"
+      - "ケルベロス"
+    answer: 0
+    explanation: "英雄テセウスがアリアドネの糸を頼りに迷宮へ入り、ミノタウロスを討ちました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-032"
+    genre: "folklore"
+    difficulty: 2
+    question: "「山姥（やまんば）」を題材にした民話で、逃げたお小僧を助けた3枚の紙の道具は？"
+    choices:
+      - "三枚のお札"
+      - "天狗の羽団扇"
+      - "打ち出の小槌"
+      - "隠れ蓑"
+    answer: 0
+    explanation: "寺の和尚から授かったお札を投げて、川・山・火などを出現させて逃げる逃走譚です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-033"
+    genre: "folklore"
+    difficulty: 2
+    question: "ドイツのライン川沿いに伝わる、美しい歌声で船乗りを岩礁へ誘い難破させる妖精は？"
+    choices:
+      - "ローレライ"
+      - "ウンディーネ"
+      - "メリュジーヌ"
+      - "メデューサ"
+    answer: 0
+    explanation: "ハインリヒ・ハイネの詩とジルヒャーの作曲により世界的に有名になりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-034"
+    genre: "folklore"
+    difficulty: 2
+    question: "栃木県那須野の「殺生石」にまつわる伝説の、九尾の狐が化けていた美女の名前は？"
+    choices:
+      - "玉藻前"
+      - "静御前"
+      - "巴御前"
+      - "照手姫"
+    answer: 0
+    explanation: "陰陽師・安倍泰成に見破られて逃亡し、討たれた後に毒石の殺生石へ化したとされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-035"
+    genre: "folklore"
+    difficulty: 3
+    question: "「桃太郎」などの民話研究で、日本各地の昔話を体系的に分類した『日本昔話集成』の編者は？"
+    choices:
+      - "関敬吾"
+      - "柳田国男"
+      - "折口信夫"
+      - "南博"
+    answer: 0
+    explanation: "関敬吾は世界の話型分類（AT分類）を踏まえ、日本の昔話を整理した大著を編みました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-036"
+    genre: "folklore"
+    difficulty: 3
+    question: "ロシアの民話に登場し、鶏の足の上に建つ小屋に住んで臼に乗って空を飛ぶ老婆の魔女は？"
+    choices:
+      - "バーバ・ヤーガ"
+      - "雪娘（スネグーラチカ）"
+      - "コシチェイ"
+      - "ルサールカ"
+    answer: 0
+    explanation: "森の奥に住み、主人公を試す怖い存在でありつつ導き手にもなる両義的な魔女です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-037"
+    genre: "folklore"
+    difficulty: 3
+    question: "『遠野物語』で、遠野の河童の顔は一般に何色であると記されているか？"
+    choices:
+      - "赤色"
+      - "緑色"
+      - "青色"
+      - "黒色"
+    answer: 0
+    explanation: "現代のイメージは緑色が多いですが、『遠野物語』では「河童の顔は赤し」と記されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-038"
+    genre: "folklore"
+    difficulty: 3
+    question: "茨城県にある「ダイダラボッチ伝説」で、筑波山と富士山の重さ比べをしたときに使った道具は？"
+    choices:
+      - "てんびん棒"
+      - "釣り竿"
+      - "大きな臼"
+      - "縄ばしご"
+    answer: 0
+    explanation: "てんびん棒に2つの山を載せて担ごうとしたが、折れてしまったなどの伝承が残ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-039"
+    genre: "folklore"
+    difficulty: 3
+    question: "アイルランドの民間伝承で、家人に死が迫ると窓辺で泣き叫んで知らせる女性の精霊は？"
+    choices:
+      - "バンシー"
+      - "デュラハン"
+      - "レプラコーン"
+      - "ケルピー"
+    answer: 0
+    explanation: "ゲール語で「妖精の女」を意味し、古い家系の家族が亡くなる前に現れるとされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-040"
+    genre: "folklore"
+    difficulty: 3
+    question: "民俗学で、浦島太郎や「見るなの座敷」のように別の世界に滞在して戻ると時間が経っている話型を何というか？"
+    choices:
+      - "異郷訪問譚"
+      - "動物報恩譚"
+      - "末子成功譚"
+      - "難題求婚譚"
+    answer: 0
+    explanation: "異界と現実界で時間の流れが異なるというモチーフは世界各地の民話に見られます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-041"
+    genre: "folklore"
+    difficulty: 3
+    question: "『常陸国風土記』で、茨城の地名由来と関連づけて記される「国の東の茨城の里」に住んでいた先住民の呼称は？"
+    choices:
+      - "国栖（くず）"
+      - "熊襲（くまそ）"
+      - "隼人（はやと）"
+      - "蝦夷（えみし）"
+    answer: 0
+    explanation: "穴に潜んで悪さをした国栖を、茨の棘で穴を塞いで退治した伝承が地名由来とされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-042"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本の昔話の結末で使われる「めでたしめでたし」にあたる、岩手県（遠野地方など）の代表的な結び言葉は？"
+    choices:
+      - "どんどはれ"
+      - "とっぴんぱらりのぷう"
+      - "いちご栄えた"
+      - "しゃんしゃん"
+    answer: 0
+    explanation: "岩手では「どんどはれ」、秋田では「とっぴんぱらりのぷう」など、地域ごとに独特の結び句があります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-043"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本の妖怪画を『画図百鬼夜行』などの連作で体系化し、後世に多大な影響を与えた江戸時代の絵師は？"
+    choices:
+      - "鳥山石燕"
+      - "月岡芳年"
+      - "歌川国芳"
+      - "河鍋暁斎"
+    answer: 0
+    explanation: "石燕の妖怪画は創作や言葉遊びを交え、水木しげる作品にも多くの姿が受け継がれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-044"
+    genre: "folklore"
+    difficulty: 3
+    question: "ノルウェーや北欧の伝承で、海から巨大な触手を出して船を沈めるとされる伝説の海獣は？"
+    choices:
+      - "クラーケン"
+      - "ヨルムンガンド"
+      - "フェンリル"
+      - "リヴァイアサン"
+    answer: 0
+    explanation: "ダイオウイカなどの実在の巨大頭足類の目撃談が伝説の元になったと考えられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-045"
+    genre: "folklore"
+    difficulty: 3
+    question: "小泉八雲の『怪談』に登場する「雪女」が、約束を破った巳之吉を助けた条件に挙げた存在は？"
+    choices:
+      - "二人の間の子どもたち"
+      - "村の庄屋"
+      - "老いた母親"
+      - "山の神"
+    answer: 0
+    explanation: "「もしあの子たちが大きくなって、お前を責めるようなら許さない」と告げて去りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-046"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本の昔話で「灰かぶり」や「糠福米福」のように、継母にいじめられた娘が幸福になる国際的な話型は？"
+    choices:
+      - "シンデレラ型"
+      - "白雪姫型"
+      - "赤ずきん型"
+      - "青い鳥型"
+    answer: 0
+    explanation: "継子いじめ譚として世界中に類似話が分布し、日本にも「紅皿欠皿」などがあります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-047"
+    genre: "folklore"
+    difficulty: 3
+    question: "アイヌの伝承文学で、神々や英雄の物語を節をつけて語り継ぐ叙事詩を何というか？"
+    choices:
+      - "ユカラ"
+      - "古事記"
+      - "浄瑠璃"
+      - "琵琶法師"
+    answer: 0
+    explanation: "自然や動物をカムイ（神）として敬うアイヌの世界観が口承で受け継がれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-048"
+    genre: "folklore"
+    difficulty: 3
+    question: "グリム童話『ハーメルンの笛吹き男』のモデルとなった事件が起きたとされる国は？"
+    choices:
+      - "ドイツ"
+      - "オーストリア"
+      - "オランダ"
+      - "デンマーク"
+    answer: 0
+    explanation: "1284年にドイツ・ハーメルン市で130人の子どもが姿を消したという記録に由来します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-049"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本の妖怪「件（くだん）」が持つとされる、最も有名な能力は何か？"
+    choices:
+      - "必ず当たる予言をしてすぐ死ぬ"
+      - "どんな病気も一瞬で治す"
+      - "人の心を完全に操る"
+      - "雨や雷を自由に呼ぶ"
+    answer: 0
+    explanation: "人面牛身の妖怪として幕末〜戦時中に流布し、予言の真偽を裏付ける存在とされました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-050"
+    genre: "folklore"
+    difficulty: 3
+    question: "柳田国男と並ぶ日本民俗学の大家で、『まれびと』の概念を提唱した学者は？"
+    choices:
+      - "折口信夫"
+      - "南方熊楠"
+      - "金田一京助"
+      - "渋沢敬三"
+    answer: 0
+    explanation: "時を定めて異界から訪れ祝福をもたらす来訪神「まれびと」の論で芸能史にも影響を与えました。"
+    asked_count: 0
+    correct_count: 0
