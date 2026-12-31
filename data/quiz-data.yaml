@@ -1,6 +1,6 @@
 # multiple-choice-quiz YAML SSOT (development-standards v2.0.0)
 schema_version: "1.4.0"
-updated_at: "2026-12-31T07:15:00+09:00"
+updated_at: "2026-12-31T12:32:01+09:00"
 genres:
   - id: "trivia"
     name: "雑学"
@@ -6567,5 +6567,655 @@ questions:
       - "渋沢敬三"
     answer: 0
     explanation: "時を定めて異界から訪れ祝福をもたらす来訪神「まれびと」の論で芸能史にも影響を与えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-051"
+    genre: "trivia"
+    difficulty: 1
+    question: "お札などに使われる「ホログラム」という技術で、主に表現されている視覚効果は何？"
+    choices:
+      - "立体的に見える効果"
+      - "熱で色が変化する効果"
+      - "暗闇で光り輝く効果"
+      - "触ると手触りが変わる効果"
+    answer: 0
+    explanation: "ホログラムは光の干渉を利用して立体的な映像を浮かび上がらせる技術です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-052"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の道路にある青い案内標識で、高速道路を示しているものの地の色は何色？"
+    choices:
+      - "緑色"
+      - "白色"
+      - "黄色"
+      - "茶色"
+    answer: 0
+    explanation: "一般道は青色ですが、高速道路や自動車専用道路の案内標識は緑色です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-053"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本語の「五十音図」において、「ま行」の文字が始まるのはあ行から数えて何番目の行？"
+    choices:
+      - "7番目の行"
+      - "6番目の行"
+      - "8番目の行"
+      - "9番目の行"
+    answer: 0
+    explanation: "あ・か・さ・た・な・は・ま、と数えて7番目の行になります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-054"
+    genre: "trivia"
+    difficulty: 2
+    question: "世界的に広く普及している「QWERTY配列」のキーボードで、最上段のアルファベットの左端にあるのは何？"
+    choices:
+      - "Qのキー"
+      - "Aのキー"
+      - "Zのキー"
+      - "Tのキー"
+    answer: 0
+    explanation: "キーボードの名称通り、最上段の左から順にQ、W、E、R、T、Yと並んでいます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-055"
+    genre: "trivia"
+    difficulty: 1
+    question: "地球の陸地と海を比べたとき、地球の表面積の大部分を占めているのはどっち？"
+    choices:
+      - "海である"
+      - "陸地である"
+      - "ほぼ同じ広さである"
+      - "季節によって逆転する"
+    answer: 0
+    explanation: "地球の表面の約7割は海に覆われており、陸地は約3割にとどまります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-051"
+    genre: "science"
+    difficulty: 1
+    question: "地球上で最も多くの種類の生物が生息している生物群系はどれ？"
+    choices:
+      - "熱帯雨林"
+      - "サバンナ"
+      - "タイガ"
+      - "ツンドラ"
+    answer: 0
+    explanation: "熱帯雨林は高温多湿な気候により多様な生態系が育まれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-052"
+    genre: "science"
+    difficulty: 2
+    question: "地球の地殻を構成する元素の中で、質量百分率（重量パーセント）が最も高いものはどれ？"
+    choices:
+      - "酸素"
+      - "ケイ素"
+      - "アルミニウム"
+      - "鉄"
+    answer: 0
+    explanation: "地殻は酸素とケイ素の化合物が大部分を占めており酸素が最も豊富です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-053"
+    genre: "science"
+    difficulty: 3
+    question: "標準重力加速度の国際的な規定値は、およそ何m/s²とされている？"
+    choices:
+      - "9.80665"
+      - "9.78033"
+      - "9.83218"
+      - "9.86923"
+    answer: 0
+    explanation: "国際標準重力加速度は厳密に9.80665m/s²と定められています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-054"
+    genre: "science"
+    difficulty: 1
+    question: "人間の耳が聞き取ることのできる音の周波数（可聴域）の下限はおよそ何Hz？"
+    choices:
+      - "20Hz"
+      - "200Hz"
+      - "2000Hz"
+      - "20000Hz"
+    answer: 0
+    explanation: "健康な人間の耳は約20Hzから20000Hzまでの音波を感じ取れます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-055"
+    genre: "science"
+    difficulty: 2
+    question: "太陽系外縁天体の一つで、かつては第9惑星とされていた冥王星が発見された年は西暦何年？"
+    choices:
+      - "1930年"
+      - "1846年"
+      - "1905年"
+      - "1957年"
+    answer: 0
+    explanation: "冥王星は1930年にアメリカの天文学者クライド・トンボーによって発見されました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-051"
+    genre: "cooking"
+    difficulty: 1
+    question: "カレーやシチューのルーを仕上げるときに加えると、コクとまろやかさが増す人気の隠し味として知られる乳製品はどれ？"
+    choices:
+      - "バター"
+      - "チーズ"
+      - "ヨーグルト"
+      - "練乳"
+    answer: 0
+    explanation: "バターを加えることでコクとまろやかな風味がプラスされます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-052"
+    genre: "cooking"
+    difficulty: 2
+    question: "「冷やし中華」や「冷製パスタ」で麺のコシを出し、ぬめりやデンプンを取り除くために最も重要な調理工程はどれ？"
+    choices:
+      - "冷水でしっかりもみ洗いする"
+      - "オリーブオイルを素早く和える"
+      - "熱湯をもう一度かけ直す"
+      - "風を当てて乾燥させる"
+    answer: 0
+    explanation: "ゆでた麺を冷水でもみ洗うことでぬめりが取れ、麺が引き締まります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-053"
+    genre: "cooking"
+    difficulty: 3
+    question: "「天ぷら」の衣に氷を入れたり冷水を使ったりする科学的な最大の理由は、小麦粉の何が過剰に出るのを防ぐため？"
+    choices:
+      - "グルテン"
+      - "ペクチン"
+      - "カゼイン"
+      - "アルブミン"
+    answer: 0
+    explanation: "低温に保つことでグルテンの生成を抑えサクサクに仕上がります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-054"
+    genre: "cooking"
+    difficulty: 1
+    question: "「オムレツ」を美しくふんわりと仕上げるために、フライパンを動かす際に行う基本的な手の動きはどれ？"
+    choices:
+      - "トントンと手前へ叩くように揺する"
+      - "激しく円を描くように大きく回す"
+      - "一定の速さで上下に激しく振る"
+      - "全く動かさず弱火でじっと待つ"
+    answer: 0
+    explanation: "手前へトントンと叩くように動かすことで形をきれいに整えられます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-055"
+    genre: "cooking"
+    difficulty: 2
+    question: "洋食の煮込み料理で、肉をあらかじめ少量の油で焼き固めてから煮込む最大の目的はどれ？"
+    choices:
+      - "旨味成分や肉汁を閉じ込めるため"
+      - "表面を柔らかくふやかすため"
+      - "油っぽさを完全に取り除くため"
+      - "煮込み時間を短縮するため"
+    answer: 0
+    explanation: "表面を香ばしく焼き固めることで肉汁や旨味の流出を防ぎます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-051"
+    genre: "culture"
+    difficulty: 1
+    question: "日本において、畳が敷かれた部屋に出入りする際や座る時に、絶対に踏んではいけないとされている部分はどこですか？"
+    choices:
+      - "畳の縁"
+      - "畳の中央"
+      - "畳の角"
+      - "畳の継ぎ目"
+    answer: 0
+    explanation: "畳の縁は家紋や高級な布が使われるため、踏まないのがマナーです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-052"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統的な家屋において、座敷の床面よりも一段高くしつらえ、掛け軸や生け花などを飾るスペースを何といいますか？"
+    choices:
+      - "床の間"
+      - "違い棚"
+      - "付書院"
+      - "長押"
+    answer: 0
+    explanation: "床の間は室内の格式を高めるための日本の伝統的な装飾スペースです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-053"
+    genre: "culture"
+    difficulty: 3
+    question: "平安時代から宮廷で楽しまれ、歌の優劣を競い合う文学的な遊びにおいて、出されたお題に対して即興で和歌を詠み交わす催しを何といいますか？"
+    choices:
+      - "歌合"
+      - "歌会"
+      - "詩宴"
+      - "句会"
+    answer: 0
+    explanation: "歌合は左右の組に分かれて和歌の出来栄えを競い合う平安時代の宮廷行事です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-054"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統的な染め物の技法の一つで、防染糊を使って布に模様を描き、その部分を染まらないようにして文様を浮かび上がらせる技法は何ですか？"
+    choices:
+      - "型染め"
+      - "絞り染め"
+      - "蠟纈染"
+      - "草木染め"
+    answer: 0
+    explanation: "型染めは型紙や糊を使って布に精緻な文様を染め上げる日本の伝統技法です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-055"
+    genre: "culture"
+    difficulty: 3
+    question: "日本の伝統芸能である狂言において、主に独立した寸劇として演じられ、登場人物のユーモラスなやり取りを描く演目の一般的な総称は何ですか？"
+    choices:
+      - "本狂言"
+      - "間狂言"
+      - "小舞"
+      - "キテ"
+    answer: 0
+    explanation: "本狂言は能の合間ではなく独立して上演される、笑いを主眼とした喜劇です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-051"
+    genre: "literature"
+    difficulty: 1
+    question: "日本に初めての近代的な翻訳詩集『新体詩抄』を出版し、西洋の詩歌を日本に紹介した明治時代の文学者は誰ですか？"
+    choices:
+      - "外山正一"
+      - "坪内逍遥"
+      - "森鴎外"
+      - "夏目漱石"
+    answer: 0
+    explanation: "外山正一らが中心となり、明治15年に刊行された日本初の近代詩集です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-052"
+    genre: "literature"
+    difficulty: 2
+    question: "近代文学の評論『近代文学の成立』などを著し、戦後の文学界に大きな影響を与えた昭和時代の文芸評論家は誰ですか？"
+    choices:
+      - "小林秀雄"
+      - "正宗白鳥"
+      - "亀井勝一郎"
+      - "平野謙"
+    answer: 0
+    explanation: "小林秀雄は昭和期を代表する近代批評の確立者として知られています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-053"
+    genre: "literature"
+    difficulty: 3
+    question: "平安時代末期に成立したとされる、現存する日本最古の笑話集で、仏教説話や世俗説話を多く収める書物はどれですか？"
+    choices:
+      - "宇治拾遺物語"
+      - "今昔物語集"
+      - "古事談"
+      - "十訓抄"
+    answer: 0
+    explanation: "宇治拾遺物語は鎌倉時代初期に成立したとされる説話集です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-054"
+    genre: "literature"
+    difficulty: 2
+    question: "「春はあけぼの」などの名文で知られる随筆『枕草子』において、随筆のジャンルを表す言葉として作者が主に用いた表現は何ですか？"
+    choices:
+      - "もののはし"
+      - "つれづれ"
+      - "おのづから"
+      - "あはれ"
+    answer: 0
+    explanation: "枕草子のなかでは身の回りの感慨を端緒として記すスタイルがとられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-055"
+    genre: "literature"
+    difficulty: 3
+    question: "昭和初期に発表された、プロレタリア文学の代表作である小林多喜二の中編小説は何ですか？"
+    choices:
+      - "蟹工船"
+      - "太陽のない街"
+      - "母"
+      - "工場労働者"
+    answer: 0
+    explanation: "過酷な環境で働く労働者の姿を描いたプロレタリア文学の傑作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-051"
+    genre: "history"
+    difficulty: 1
+    question: "1941年12月に日本軍が奇襲攻撃を行い、太平洋戦争のきっかけとなったハワイの軍港はどこですか？"
+    choices:
+      - "真珠湾"
+      - "ミッドウェー"
+      - "ガダルカナル"
+      - "ウェーク島"
+    answer: 0
+    explanation: "1941年12月に日本軍がハワイの真珠湾を攻撃し、太平洋戦争が始まりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-052"
+    genre: "history"
+    difficulty: 2
+    question: "鎌倉幕府において、将軍の補佐や裁判の判決などを担当した最高職の役職名は何ですか？"
+    choices:
+      - "執権"
+      - "探題"
+      - "守護"
+      - "地頭"
+    answer: 0
+    explanation: "執権は北条氏が独占し、鎌倉幕府の実質的な最高権力者となりました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-053"
+    genre: "history"
+    difficulty: 3
+    question: "1910年に日本が併合し、統治のために総督府を置いた地域はどこですか？"
+    choices:
+      - "韓国"
+      - "台湾"
+      - "満州"
+      - "樺太"
+    answer: 0
+    explanation: "1910年の日韓併合により朝鮮半島が日本の統治下に入りました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-054"
+    genre: "history"
+    difficulty: 2
+    question: "室町幕府の3代将軍で、金閣（鹿苑寺）を建立して日明貿易を開始した人物は誰ですか？"
+    choices:
+      - "足利義満"
+      - "足利義政"
+      - "足利義持"
+      - "足利義教"
+    answer: 0
+    explanation: "足利義満は室町幕府の最盛期を築き、北山文化を開花させました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-055"
+    genre: "history"
+    difficulty: 3
+    question: "1931年に起きた柳条湖事件をきっかけに、関東軍が軍事行動を進めて占領した地域はどこですか？"
+    choices:
+      - "満州"
+      - "朝鮮"
+      - "台湾"
+      - "樺太"
+    answer: 0
+    explanation: "1931年の満州事変により、日本は中国東北部に傀儡国家を樹立しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-051"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も西にある島はどこか？"
+    choices:
+      - "与那国島"
+      - "沖の鳥島"
+      - "対馬"
+      - "佐渡島"
+    answer: 0
+    explanation: "日本最西端に位置する島は沖縄県の与那国島である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-052"
+    genre: "geography"
+    difficulty: 2
+    question: "アフリカ大陸の最北端に位置する岬はどれか？"
+    choices:
+      - "ボン岬"
+      - "アグラス岬"
+      - "スパルテル岬"
+      - "グレート岬"
+    answer: 0
+    explanation: "チュニジアに位置するボン岬がアフリカ大陸の最北端である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-053"
+    genre: "geography"
+    difficulty: 3
+    question: "世界で最も多くの国と陸上の国境を接している国はどこか？"
+    choices:
+      - "中国"
+      - "ロシア"
+      - "ブラジル"
+      - "ドイツ"
+    answer: 0
+    explanation: "中国はロシアと並び、世界で最も多い14カ国と国境を接している。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-054"
+    genre: "geography"
+    difficulty: 1
+    question: "イタリア半島が長靴のような形をしていることで有名な、イタリアの首都はどこか？"
+    choices:
+      - "ローマ"
+      - "ミラノ"
+      - "ヴェネツィア"
+      - "ナポリ"
+    answer: 0
+    explanation: "イタリアの首都であり政治と経済の中心地はローマである。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-055"
+    genre: "geography"
+    difficulty: 2
+    question: "北アメリカ大陸の五大湖のうち、すべてがアメリカ国内に収まる唯一の湖はどれか？"
+    choices:
+      - "ミシガン湖"
+      - "ヒューロン湖"
+      - "スペリオル湖"
+      - "オンタリオ湖"
+    answer: 0
+    explanation: "ミシガン湖以外の四つの湖はアメリカとカナダの国境にまたがっている。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-053"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県樹に指定されている植物は何の木か？"
+    choices:
+      - "ウメ"
+      - "マツ"
+      - "サクラ"
+      - "イチョウ"
+    answer: 0
+    explanation: "偕楽園などで親しまれるウメが茨城県の県樹に指定されている。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-054"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県鳥に指定されている鳥類はどれか？"
+    choices:
+      - "ヒバリ"
+      - "ウグイス"
+      - "ツバメ"
+      - "キジ"
+    answer: 0
+    explanation: "広大な畑や草原で美しい歌声を響かせるヒバリが県鳥である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-055"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "常陸大宮市などを流れ、茨城県を代表する一級河川はどれか？"
+    choices:
+      - "那珂川"
+      - "利根川"
+      - "鬼怒川"
+      - "渡良瀬川"
+    answer: 0
+    explanation: "那珂川は県北部を流れて太平洋に注ぐ茨城を代表する大河である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-056"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が生産量で全国トップクラスを誇る、特産品の果物はどれか？"
+    choices:
+      - "メロン"
+      - "スイカ"
+      - "ナシ"
+      - "リンゴ"
+    answer: 0
+    explanation: "茨城県は長年にわたりメロンの生産量が全国第1位を誇っている。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-057"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県の最北端に位置する市はどこか？"
+    choices:
+      - "北茨城市"
+      - "日立市"
+      - "高萩市"
+      - "常陸太田市"
+    answer: 0
+    explanation: "福島県と県境を接する北茨城市が茨城県の最北端に位置している。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-051"
+    genre: "tea"
+    difficulty: 1
+    question: "日本に禅宗とともに茶の種子を持ち帰り、喫茶文化を広めるきっかけを作った鎌倉時代の僧侶は誰か？"
+    choices:
+      - "栄西"
+      - "空海"
+      - "最澄"
+      - "道元"
+    answer: 0
+    explanation: "栄西は中国から茶を持ち帰り、『喫茶養生記』を著して普及に貢献しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-052"
+    genre: "tea"
+    difficulty: 2
+    question: "紅茶の製茶工程において、摘んだ茶葉をしおらせて水分を抜き、次の工程の準備をする作業を何というか？"
+    choices:
+      - "萎凋"
+      - "発酵"
+      - "揉捻"
+      - "精揉"
+    answer: 0
+    explanation: "萎凋は茶葉の水分を飛ばし、特有の香気を引き出すために欠かせない大切な工程です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-053"
+    genre: "tea"
+    difficulty: 2
+    question: "緑茶の成分であるテアニンが、日光を浴びることで変化する物質はどれか？"
+    choices:
+      - "カテキン"
+      - "カフェイン"
+      - "ペクチン"
+      - "サポニン"
+    answer: 0
+    explanation: "テアニンは日光を浴びると分解されて渋み成分のカテキンへと変化します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-054"
+    genre: "tea"
+    difficulty: 3
+    question: "プーアル茶の「熟茶」の製造において、湿った茶葉を山のように積み上げて人工的に発酵を促す工程を何というか？"
+    choices:
+      - "渥堆"
+      - "殺青"
+      - "做青"
+      - "悶黄"
+    answer: 0
+    explanation: "渥堆を行うことで、微生物の働きにより短期間で黒茶特有の熟成風味が生み出されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-055"
+    genre: "tea"
+    difficulty: 3
+    question: "スリランカの紅茶産地のうち、標高1,200m以上の高地で生産され、爽やかな香りと繊細な味わいを持つ茶の区分はどれか？"
+    choices:
+      - "ハイグロウン"
+      - "ミディアムグロウン"
+      - "ローグロウン"
+      - "ウイングロウン"
+    answer: 0
+    explanation: "ハイグロウンは高地産を指し、ウバやヌワラエリヤなどの銘茶が含まれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-051"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の民話「わらしべ長者」で、主人公が最初につかんだアイテムは何か？"
+    choices:
+      - "一本の藁"
+      - "一冊の本"
+      - "一枚の絵"
+      - "一つの鈴"
+    answer: 0
+    explanation: "主人公は最初に手に入れた一本の藁を物々交換の種にして大きな富を得ました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-052"
+    genre: "folklore"
+    difficulty: 2
+    question: "小泉八雲の『怪談』に収録されている「耳なし芳一」で、芳一の体に経文を書いた僧侶は何か？"
+    choices:
+      - "和尚"
+      - "山伏"
+      - "神主"
+      - "修験者"
+    answer: 0
+    explanation: "平家の幽霊から身を隠すため、寺の和尚が芳一の全身にお経を書き込みました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-053"
+    genre: "folklore"
+    difficulty: 2
+    question: "「かさ地蔵」の民話で、おじいさんがお地蔵さまに笠のお礼としていただいたものは何か？"
+    choices:
+      - "たくさんの宝物"
+      - "大きな野菜"
+      - "色鮮やかな布"
+      - "温かいお茶"
+    answer: 0
+    explanation: "善行への返礼としてお地蔵さまが家まで宝物を運んでくれる心温まる結末です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-054"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本民俗学において、常世の国から訪れる神や来訪者の総称として折口信夫が提唱した概念は何か？"
+    choices:
+      - "まれびと"
+      - "おもてなし"
+      - "かみさま"
+      - "ときつかぜ"
+    answer: 0
+    explanation: "日本の神観念の核心として折口信夫が提唱した来訪神を意味する言葉です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-055"
+    genre: "folklore"
+    difficulty: 1
+    question: "大きな栗の木の下で動物たちが遊ぶ様子などを描いた、イギリスなどの民間伝承に由来する歌は何か？"
+    choices:
+      - "大きな栗の木の下で"
+      - "森のくまさん"
+      - "どんぐりころころ"
+      - "うさぎのかめ"
+    answer: 0
+    explanation: "世界各地の伝承や遊び歌が日本に伝わり親しまれている有名な楽曲です。"
     asked_count: 0
     correct_count: 0
