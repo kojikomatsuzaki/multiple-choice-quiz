@@ -1,6 +1,6 @@
 # multiple-choice-quiz YAML SSOT (development-standards v2.0.0)
 schema_version: "1.4.0"
-updated_at: "2026-12-31T12:32:01+09:00"
+updated_at: "2026-12-31T12:46:31+09:00"
 genres:
   - id: "trivia"
     name: "雑学"
@@ -7217,5 +7217,616 @@ questions:
       - "うさぎのかめ"
     answer: 0
     explanation: "世界各地の伝承や遊び歌が日本に伝わり親しまれている有名な楽曲です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-056"
+    genre: "trivia"
+    difficulty: 1
+    question: "人間の成人の体内で最も多く含まれるミネラル成分は何？"
+    choices:
+      - "カルシウム"
+      - "鉄分"
+      - "亜鉛"
+      - "マグネシウム"
+    answer: 0
+    explanation: "成人の体内には骨や歯の成分として約1キログラムのカルシウムが存在しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-057"
+    genre: "trivia"
+    difficulty: 2
+    question: "世界で最も長い国境線を持つ2つの国は、カナダともう1つはどこ？"
+    choices:
+      - "アメリカ"
+      - "ロシア"
+      - "中国"
+      - "ブラジル"
+    answer: 0
+    explanation: "カナダとアメリカの国境は世界で最も長く、約8,890キロメートルに及びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-058"
+    genre: "trivia"
+    difficulty: 3
+    question: "化学元素の周期表において、元素記号が1文字のアルファベットで表されるものは全部でいくつある？"
+    choices:
+      - "14個"
+      - "10個"
+      - "18個"
+      - "22個"
+    answer: 0
+    explanation: "周期表上で元素記号がアルファベット1文字で表される元素は全部で14個存在します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-059"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の50円硬貨に穴が開いている理由は、100円硬貨との区別のためともう1つは何？"
+    choices:
+      - "材料の金属を節約するため"
+      - "紐を通して持ち運ぶため"
+      - "視覚障害者に配慮するため"
+      - "軽くて浮きやすくするため"
+    answer: 0
+    explanation: "硬貨の製造コストを抑え、原材料の金属を節約する目的で中央に穴が開けられました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-060"
+    genre: "trivia"
+    difficulty: 2
+    question: "地球上で最も気圧が高い場所として記録された数値がある、中心付近の気圧の性質を表す現象はどれ？"
+    choices:
+      - "高気圧"
+      - "低気圧"
+      - "台風"
+      - "竜巻"
+    answer: 0
+    explanation: "地表付近では寒冷なシベリア高気圧などにおいて非常に高い気圧が観測されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-056"
+    genre: "science"
+    difficulty: 1
+    question: "人間の体内で生成されず、食事から摂取しなければならない9種類の栄養素を総称して何という？"
+    choices:
+      - "必須アミノ酸"
+      - "必須脂肪酸"
+      - "主要ミネラル"
+      - "脂溶性ビタミン"
+    answer: 0
+    explanation: "体内で合成できないアミノ酸は必須アミノ酸と呼ばれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-057"
+    genre: "science"
+    difficulty: 2
+    question: "月が地球に最も接近したときに満月となる現象を俗に何と呼ぶ？"
+    choices:
+      - "スーパームーン"
+      - "ブルームーン"
+      - "ブラッドムーン"
+      - "マイクロムーン"
+    answer: 0
+    explanation: "月の公転軌道が楕円であるため、接近時の満月は大きく見えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-058"
+    genre: "science"
+    difficulty: 2
+    question: "電磁誘導によってコイルに発生する誘導起電力の向きを定める法則はどれ？"
+    choices:
+      - "レンツの法則"
+      - "オームの法則"
+      - "クーロンの法則"
+      - "ファラデーの法則"
+    answer: 0
+    explanation: "磁束の変化を妨げる向きに電流が生じる現象を定めた法則です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-059"
+    genre: "science"
+    difficulty: 3
+    question: "宇宙マイクロ波背景放射（CMB）の発見などから支持されている、宇宙の大規模な構造を決める暗黒物質のモデルはどれ？"
+    choices:
+      - "冷たい暗黒物質"
+      - "熱い暗黒物質"
+      - "温かい暗黒物質"
+      - "バリオン暗黒物質"
+    answer: 0
+    explanation: "素粒子の速度が光速に比べて十分に遅いモデルが標準宇宙論で採用されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-060"
+    genre: "science"
+    difficulty: 3
+    question: "地球上で観測される地磁気のうち、最も大きな割合を占める起源はどこにある？"
+    choices:
+      - "外核の対流"
+      - "マントルの対流"
+      - "地殻の岩石"
+      - "電離層の電流"
+    answer: 0
+    explanation: "外核にある液体の鉄の対流がダイナモ効果を生み出して地磁気を維持しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-056"
+    genre: "cooking"
+    difficulty: 1
+    question: "ハンバーグの種を焼くときに、中央をへこませる科学的な最大の理由はどれ？"
+    choices:
+      - "加熱による中央の膨らみを防ぐため"
+      - "肉汁が外側に逃げるのを防ぐため"
+      - "中心まで均一に火を通しやすくするため"
+      - "裏返しやすく形を整えるため"
+    answer: 0
+    explanation: "加熱すると肉が縮んで中央が盛り上がるため、へこませて平らに焼き上げます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-057"
+    genre: "cooking"
+    difficulty: 2
+    question: "パエリアを作る際、サフランを加えることで米に付く特徴的な要素はどれ？"
+    choices:
+      - "鮮やかな黄色と独特の芳香"
+      - "強い粘りとモチモチした食感"
+      - "ピリッとした辛みと酸味"
+      - "香ばしい焼き色と苦み"
+    answer: 0
+    explanation: "サフランは料理に美しい黄金色の発色と上品な香りを与えます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-058"
+    genre: "cooking"
+    difficulty: 3
+    question: "フランス料理で、フォン（だし汁）やソースの表面に浮いたアクや余分な脂をすくい取る調理用のお玉を何という？"
+    choices:
+      - "シノワ"
+      - "レードル"
+      - "スキマー"
+      - "コランダー"
+    answer: 0
+    explanation: "フランス料理でアクや泡を取り除くために用いられる網状の道具です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-059"
+    genre: "cooking"
+    difficulty: 1
+    question: "「ゆで卵」を作るとき、殻をむきやすくするために茹でた後すぐに行う一般的な作業はどれ？"
+    choices:
+      - "冷水にしっかりと浸して急冷する"
+      - "温かいお湯の中でゆっくり冷ます"
+      - "乾燥した布巾に包んで余熱を取る"
+      - "塩をまぶしてしばらく放置する"
+    answer: 0
+    explanation: "急激に冷やすことで白身が収縮し、殻と膜の間に隙間ができてむきやすくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-060"
+    genre: "cooking"
+    difficulty: 2
+    question: "魚の「三枚おろし」で、最初に行う包丁を入れる手順はどれ？"
+    choices:
+      - "腹側から背側へ向かって中骨に沿うように切る"
+      - "尾の付け根から頭に向かって一気に切り離す"
+      - "背骨の真上から包丁を突き刺して真っ二つにする"
+      - "頭を切り落として内臓をきれいに掻き出す"
+    answer: 0
+    explanation: "まずは腹側から背骨に向かって包丁を入れ、身を切り離していくのが基本です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-056"
+    genre: "culture"
+    difficulty: 2
+    question: "能面の種類の一つで、主に若年の女性の優美な表情を表し、多くの曲目で使われる代表的な面は何ですか？"
+    choices:
+      - "小面"
+      - "翁面"
+      - "般若"
+      - "天狗"
+    answer: 0
+    explanation: "小面は若い女性の美しさを表現した能面で、非常に高い写実性と気品を持っています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-057"
+    genre: "culture"
+    difficulty: 3
+    question: "日本の着物の仕立て方で、縫い目が表に出ないように折り返して縫う伝統的な技法を何といいますか？"
+    choices:
+      - "袋縫い"
+      - "本縫い"
+      - "伏せ縫い"
+      - "割伏せ"
+    answer: 0
+    explanation: "袋縫いは着物の端を美しく仕上げるために用いられる伝統的な縫製技法の一つです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-058"
+    genre: "culture"
+    difficulty: 1
+    question: "落語の演目で、最後に物語の結末を述べて話を締めくくる、オチに相当する部分を何といいますか？"
+    choices:
+      - "下座"
+      - "枕"
+      - "本題"
+      - "中入り"
+    answer: 0
+    explanation: "下座は落語の演目の最後に語られるオチや結末の言葉を指す伝統的な用語です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-059"
+    genre: "culture"
+    difficulty: 2
+    question: "茶道で用いられる道具のうち、釜の湯をくみ出すために使用する柄のついた金属製の小さな柄杓を何といいますか？"
+    choices:
+      - "鐶"
+      - "柄杓"
+      - "火箸"
+      - "建水"
+    answer: 0
+    explanation: "鐶は釜の左右にある耳に通して持ち運ぶための金属製の輪状の道具です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-056"
+    genre: "literature"
+    difficulty: 1
+    question: "近代日本の夏目漱石の小説『吾輩は猫である』で、主人公である「猫」の名前として正しいものはどれですか？"
+    choices:
+      - "名前はない"
+      - "タマ"
+      - "ミケ"
+      - "ゴン"
+    answer: 0
+    explanation: "この小説の猫は最後まで名前がつかないまま物語が進行します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-057"
+    genre: "literature"
+    difficulty: 1
+    question: "日本の近代詩において、北原白秋や室生犀星らとともに『月下の一群』などの訳詩で象徴主義を広めた詩人は誰ですか？"
+    choices:
+      - "上田敏"
+      - "島崎藤村"
+      - "萩原朔太郎"
+      - "中原中也"
+    answer: 0
+    explanation: "上田敏は優れた翻訳詩集『海潮音』を刊行し、日本の近代詩に決定的な影響を与えました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-058"
+    genre: "literature"
+    difficulty: 2
+    question: "平安時代中期に成立した日本の歴史物語で、藤原道長の栄華を中心に描いたとされる代表作は何ですか？"
+    choices:
+      - "栄花物語"
+      - "大鏡"
+      - "今鏡"
+      - "水鏡"
+    answer: 0
+    explanation: "日本で最初の本格的な歴史物語であり、華やかな貴族社会のありさまを描き出しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-059"
+    genre: "literature"
+    difficulty: 2
+    question: "昭和初期に新感覚派の作家として活躍し、『機械』や『蠅』などの実験的な作品で知られる小説家は誰ですか？"
+    choices:
+      - "横光利一"
+      - "川端康成"
+      - "梶井基次郎"
+      - "堀辰雄"
+    answer: 0
+    explanation: "横光利一は感覚的で新しい表現を追求し、日本近代文学に独自の足跡を残しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-060"
+    genre: "literature"
+    difficulty: 3
+    question: "鎌倉時代初期の歌人・藤原定家が選定した、和歌の技法や美意識の極致を示したとされる私撰の歌集は何ですか？"
+    choices:
+      - "近代秀歌"
+      - "万葉集"
+      - "古今和歌集"
+      - "新古今和歌集"
+    answer: 0
+    explanation: "『近代秀歌』は藤原定家が優れた和歌の鑑賞基準を示した重要な歌論書兼歌集です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-056"
+    genre: "history"
+    difficulty: 1
+    question: "1945年9月に東京湾上のアメリカ戦艦ミズーリ号艦上で降伏文書に調印し、太平洋戦争を終結させた国は何ですか？"
+    choices:
+      - "日本"
+      - "中国"
+      - "ドイツ"
+      - "イタリア"
+    answer: 0
+    explanation: "1945年9月に降伏文書に調印し、第二次世界大戦が終結しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-057"
+    genre: "history"
+    difficulty: 2
+    question: "1871年に欧米へ派遣され、岩倉具視を特命全権大使として不平等条約の改正交渉や先進視察を行った使節団は何ですか？"
+    choices:
+      - "岩倉使節団"
+      - "遣隋使"
+      - "遣唐使"
+      - "朝鮮通信使"
+    answer: 0
+    explanation: "明治初期に欧米諸国へ派遣され、制度や産業の近代化を学びました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-058"
+    genre: "history"
+    difficulty: 3
+    question: "1333年の鎌倉幕府滅亡後、後醍醐天皇が中心となって開始した、公家中心の新しい政治体制を何といいますか？"
+    choices:
+      - "建武の新政"
+      - "寛政の改革"
+      - "享保の改革"
+      - "振作の改革"
+    answer: 0
+    explanation: "武家政権が倒れた後に後醍醐天皇が目指した理想主義的な政治です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-059"
+    genre: "history"
+    difficulty: 2
+    question: "鎌倉時代に京都の治安維持や御家人統制などを目的に、幕府が京都に設置した役所は何ですか？"
+    choices:
+      - "六波羅探題"
+      - "勘定奉行"
+      - "京都所司代"
+      - "江戸町奉行"
+    answer: 0
+    explanation: "承久の乱の後に置かれ、朝廷の監視や西日本の行政を担当しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-060"
+    genre: "history"
+    difficulty: 3
+    question: "1862年に起きた、薩摩藩の島津久光の行列に切りかかったイギリス人をイギリス軍が殺傷した事件は何ですか？"
+    choices:
+      - "生麦事件"
+      - "桜田門外の変"
+      - "寺田屋事件"
+      - "禁門の変"
+    answer: 0
+    explanation: "薩摩藩士によるイギリス人殺傷が原因となり、のちの薩英戦争を招きました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-056"
+    genre: "geography"
+    difficulty: 1
+    question: "日本で最も海岸線の総延長距離が長い都道府県はどこか？"
+    choices:
+      - "長崎県"
+      - "北海道"
+      - "鹿児島県"
+      - "沖縄県"
+    answer: 0
+    explanation: "多くの離島や複雑なリアス海岸を持つ長崎県が日本一長い海岸線を有しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-057"
+    genre: "geography"
+    difficulty: 2
+    question: "世界で最も面積が大きい内陸国はどこか？"
+    choices:
+      - "カザフスタン"
+      - "モンゴル"
+      - "チャド"
+      - "ニジェール"
+    answer: 0
+    explanation: "中央アジアに位置するカザフスタンが世界最大の内陸国として知られています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-058"
+    genre: "geography"
+    difficulty: 3
+    question: "アフリカ大陸の最高峰キリマンジャロ山があるタンザニアと国境を接していない国はどれか？"
+    choices:
+      - "南アフリカ共和国"
+      - "ケニア"
+      - "モザンビーク"
+      - "ザンビア"
+    answer: 0
+    explanation: "南アフリカ共和国はアフリカ大陸の最南部にあるためタンザニアとは接していません。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-059"
+    genre: "geography"
+    difficulty: 2
+    question: "インド洋に浮かぶ島国で、世界最大のバニラ生産国としても知られる国はどこか？"
+    choices:
+      - "マダガスカル"
+      - "スリランカ"
+      - "モーリシャス"
+      - "モルディブ"
+    answer: 0
+    explanation: "アフリカ東方沖に位置するマダガスカルは世界有数のバニラビーンズの産地です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-060"
+    genre: "geography"
+    difficulty: 1
+    question: "ヨーロッパ大陸とアフリカ大陸を隔てている海峡はどれか？"
+    choices:
+      - "ジブラルタル海峡"
+      - "ドーバー海峡"
+      - "ボスポラス海峡"
+      - "バスク海峡"
+    answer: 0
+    explanation: "イベリカ半島と北アフリカの間にあるジブラルタル海峡が両大陸を隔てています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-058"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県魚に指定されており、冬の味覚として全国的に有名な高級魚はどれか？"
+    choices:
+      - "アンコウ"
+      - "ヒラメ"
+      - "タイ"
+      - "ブリ"
+    answer: 0
+    explanation: "茨城県の豊かな海で獲れるアンコウは県の魚に選ばれています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-059"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が開発したオリジナル品種で、大粒で甘みが強いことで知られる高級な栗のブランド名はどれか？"
+    choices:
+      - "見ま専科"
+      - "利平栗"
+      - "丹波栗"
+      - "筑波栗"
+    answer: 0
+    explanation: "見ま専科は茨城県が育成した大粒かつ高品質なオリジナル品種の栗です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-060"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県にある日本百名山の一つで、かつて日本武尊の東征伝説が残る男体山と女体山の2つの峰を持つ山はどれか？"
+    choices:
+      - "筑波山"
+      - "八溝山"
+      - "加波山"
+      - "足尾山"
+    answer: 0
+    explanation: "筑波山は西側の男体山と東側の女体山からなり古くから信仰の対象でした。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-061"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "水戸藩の第9代藩主であり、弘道館を創設したことで知られる人物は誰か？"
+    choices:
+      - "徳川斉昭"
+      - "徳川光圀"
+      - "徳川慶喜"
+      - "徳川頼房"
+    answer: 0
+    explanation: "徳川斉昭は藩校の弘道館を設立するなど教育や軍事の改革を行いました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-062"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県南西部に位置し、かつて「小江戸」とも称され蔵造りの町並みが残ることで知られる市はどこか？"
+    choices:
+      - "結城市"
+      - "常総市"
+      - "坂東市"
+      - "取手市"
+    answer: 0
+    explanation: "結城市は歴史的な寺社や蔵が多く残る情緒豊かな古い町並みで有名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-056"
+    genre: "tea"
+    difficulty: 1
+    question: "日本国内の茶の生産量において、長年全国ライバルとして上位を争っている2つの県は鹿児島県とどこか？"
+    choices:
+      - "静岡県"
+      - "埼玉県"
+      - "京都府"
+      - "福岡県"
+    answer: 0
+    explanation: "静岡県と鹿児島県は全国の茶生産量の大部分を占める二大産地である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-057"
+    genre: "tea"
+    difficulty: 2
+    question: "中国茶の分類において、烏龍茶のように発酵途中で発酵を止める製法で作られるお茶の総称はどれか？"
+    choices:
+      - "青茶"
+      - "白茶"
+      - "黄茶"
+      - "黒茶"
+    answer: 0
+    explanation: "青茶は茶葉を発酵途中で止める半発酵茶のことで、烏龍茶はその代表例である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-058"
+    genre: "tea"
+    difficulty: 3
+    question: "紅茶を淹れた際、温度が下がることでタンニンとカフェインが結合し白く濁る現象を何というか？"
+    choices:
+      - "クリームダウン"
+      - "シャドウエフェクト"
+      - "フロストバイト"
+      - "ミルクブレイク"
+    answer: 0
+    explanation: "クリームダウンは紅茶が冷えることで成分が結合し白濁する現象である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-059"
+    genre: "tea"
+    difficulty: 2
+    question: "日本の一般的な煎茶の製造工程で、摘み取った生葉の酸化酵素の働きを止めるために最初に行う作業はどれか？"
+    choices:
+      - "蒸す"
+      - "炒る"
+      - "干す"
+      - "燻す"
+    answer: 0
+    explanation: "摘みたての生葉をすぐに蒸すことで酵素の働きを失わせ、鮮やかな緑色を保つ。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-060"
+    genre: "tea"
+    difficulty: 3
+    question: "中国・福建省の武夷山の岩肌で育つ茶樹から作られ、岩茶の最高峰とされる有名な銘柄の一つはどれか？"
+    choices:
+      - "大紅袍"
+      - "鉄観音"
+      - "東方美人"
+      - "君山銀針"
+    answer: 0
+    explanation: "大紅袍は武夷岩茶の代表格であり、古くから非常に珍重されてきた名茶である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-056"
+    genre: "folklore"
+    difficulty: 1
+    question: "小泉八雲の『怪談』に収録されている「耳なし芳一」で、芳一の体に経文を書いた人物は何か？"
+    choices:
+      - "和尚"
+      - "住職"
+      - "山伏"
+      - "神主"
+    answer: 0
+    explanation: "平家の幽霊から身を隠すため、寺の和尚が芳一の全身にお経を書き込みました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-057"
+    genre: "folklore"
+    difficulty: 2
+    question: "「かさ地蔵」の民話で、おじいさんがお地蔵さまから笠のお礼としていただいたものは何か？"
+    choices:
+      - "たくさんの宝物"
+      - "美味しいお米"
+      - "黄金の小槌"
+      - "永遠の若さ"
+    answer: 0
+    explanation: "笠をかぶせてもらったお地蔵さまたちが、そのお礼として大荷物の宝物を家に届けました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-058"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本各地の民話に登場する妖怪「件（くだん）」が持つとされる、最も有名な能力は何か？"
+    choices:
+      - "必ず当たる予言をしてすぐ死ぬ"
+      - "人の心を読んでそのまま伝える"
+      - "触れた金属をすべて黄金に変える"
+      - "過去の記憶を完全に消し去る"
+    answer: 0
+    explanation: "牛の体に人の顔を持つ妖怪の件は、重大な予言をしたのちすぐに死ぬと信じられています。"
     asked_count: 0
     correct_count: 0
