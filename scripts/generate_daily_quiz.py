@@ -126,7 +126,7 @@ def main() -> int:
 
     yaml_path = os.environ.get("QUIZ_YAML_PATH", "data/quiz-data.yaml")
     per_genre = int(os.environ.get("QUESTIONS_PER_GENRE", "5"))
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     with open(yaml_path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
