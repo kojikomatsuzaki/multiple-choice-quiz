@@ -832,7 +832,13 @@ function renderHome() {
   $("homeSummaryBadge").textContent = appState.props.timerEnabled
     ? `標準 ${appState.props.timeLimitSec}秒`
     : "タイマーなし";
-  $("totalQuestionBadge").textContent = `全 ${appState.quizData.questions.length} 問`;
+  const genreCount = appState.quizData.genres.length;
+  const questionCount = appState.quizData.questions.length;
+  const heroSub = $("heroSub");
+  if (heroSub) {
+    heroSub.textContent = `${genreCount}ジャンル・全${questionCount}問 × アダプティブ難易度`;
+  }
+  $("totalQuestionBadge").textContent = `全 ${questionCount} 問`;
 
   document.querySelectorAll(".mode-tile").forEach((btn) => {
     btn.classList.toggle("selected", btn.dataset.mode === appState.selectedMode);
