@@ -24,7 +24,7 @@ iPhone 16 Pro の縦持ち・片手操作に合わせて設計した、ポップ
 1. Google AI Studio 等で **Gemini API キー** を取得します。
 2. リポジトリの **Settings → Secrets and variables → Actions → New repository secret** で `GEMINI_API_KEY` を登録します。
 3. **Settings → Actions → General → Workflow permissions** で **Read and write permissions** と **Allow GitHub Actions to create and approve pull requests** を有効にします。
-4. 毎朝 06:00 JST に `.github/workflows/daily-quiz-pr.yml` が実行され、検品済み50問の PR が自動作成されます（Actions タブから手動実行も可能です）。
+4. 毎朝 04:44 JST（19:44 UTC）に `.github/workflows/daily-quiz-pr.yml` が実行され、検品済み50問の PR が自動作成されます（Actions タブから手動実行も可能です）。
 
 ## ローカル検証
 ```bash

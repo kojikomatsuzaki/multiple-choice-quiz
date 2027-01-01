@@ -2,8 +2,8 @@ name: Daily Quiz Question PR Generator
 
 on:
   schedule:
-    # 毎日 06:00 JST (21:00 UTC) に実行
-    - cron: "0 21 * * *"
+    # 毎日 04:44 JST (19:44 UTC) に実行
+    - cron: "44 19 * * *"
   workflow_dispatch:
     inputs:
       questions_per_genre:
