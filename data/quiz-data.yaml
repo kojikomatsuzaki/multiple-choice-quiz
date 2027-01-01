@@ -1,6 +1,6 @@
 # multiple-choice-quiz YAML SSOT (development-standards v2.0.0)
 schema_version: "1.4.0"
-updated_at: "2026-12-31T12:46:31+09:00"
+updated_at: "2027-01-01T10:47:43+09:00"
 genres:
   - id: "trivia"
     name: "雑学"
@@ -7828,5 +7828,655 @@ questions:
       - "過去の記憶を完全に消し去る"
     answer: 0
     explanation: "牛の体に人の顔を持つ妖怪の件は、重大な予言をしたのちすぐに死ぬと信じられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-061"
+    genre: "trivia"
+    difficulty: 1
+    question: "お寿司の定番ネタである「サーモン」の漢字表記として、一般的に使われるものはどれ？"
+    choices:
+      - "鮭"
+      - "鮪"
+      - "鯛"
+      - "鮃"
+    answer: 0
+    explanation: "鮭は古くから日本の食卓に親しまれている魚の名前です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-062"
+    genre: "trivia"
+    difficulty: 2
+    question: "地球上で最も多くの国と陸上の国境を接している国はどれ？"
+    choices:
+      - "中国"
+      - "ロシア"
+      - "ブラジル"
+      - "ドイツ"
+    answer: 0
+    explanation: "中国は周辺の14カ国と陸上で国境を接する世界一の国です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-063"
+    genre: "trivia"
+    difficulty: 3
+    question: "人間の体内にある筋肉のうち、重さの割合が最も大きい部位はどこ？"
+    choices:
+      - "下半身"
+      - "上半身"
+      - "腹部"
+      - "背中"
+    answer: 0
+    explanation: "下半身の筋肉は全体量の大部分を占める重要な部位です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-064"
+    genre: "trivia"
+    difficulty: 2
+    question: "日本の都道府県名のうち、漢字一文字で表されるものは全部でいくつある？"
+    choices:
+      - "2つ"
+      - "1つ"
+      - "3つ"
+      - "4つ"
+    answer: 0
+    explanation: "一文字の都道府県名は東京都と京都府の2つのみです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-065"
+    genre: "trivia"
+    difficulty: 3
+    question: "化学の周期表で、常温常圧において液体である金属元素は水銀ともう1つはどれ？"
+    choices:
+      - "ガリウム"
+      - "セシウム"
+      - "フランシウム"
+      - "ルビジウム"
+    answer: 0
+    explanation: "ガリウムは手のひらの温度でも溶ける珍しい液体金属です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-061"
+    genre: "science"
+    difficulty: 1
+    question: "地球の表面積のおよそ何パーセントが海洋で覆われている？"
+    choices:
+      - "約70%"
+      - "約50%"
+      - "約30%"
+      - "約90%"
+    answer: 0
+    explanation: "地球の表面のおよそ7割は海によって覆われています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-062"
+    genre: "science"
+    difficulty: 1
+    question: "気圧を測定するために用いられる気象観測の道具はどれ？"
+    choices:
+      - "気圧計"
+      - "湿度計"
+      - "温度計"
+      - "風速計"
+    answer: 0
+    explanation: "気圧計は大気圧の変動を測定するために使用されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-063"
+    genre: "science"
+    difficulty: 2
+    question: "ヒトの体内において、骨と骨をつないで関節を構成している結合組織はどれ？"
+    choices:
+      - "靭帯"
+      - "腱"
+      - "軟骨"
+      - "筋肉"
+    answer: 0
+    explanation: "靭帯は骨同士を結びつけて関節を安定させる役割を持ちます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-064"
+    genre: "science"
+    difficulty: 2
+    question: "アルカリ性の水溶液に加えると、何色に変色する性質があるフェノールタフタイン溶液はどれ？"
+    choices:
+      - "赤紫色"
+      - "青色"
+      - "黄色"
+      - "緑色"
+    answer: 0
+    explanation: "フェノールタフタイン溶液はアルカリ性で鮮やかな赤紫色を示します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-065"
+    genre: "science"
+    difficulty: 3
+    question: "アインシュタインの一般相対性理論において、重力の本質であるとされている空間の性質はどれ？"
+    choices:
+      - "歪み"
+      - "圧力"
+      - "磁気"
+      - "温度"
+    answer: 0
+    explanation: "一般相対性理論では重力を時空の歪みとして説明します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-061"
+    genre: "cooking"
+    difficulty: 1
+    question: "鶏の唐揚げを作る際、肉に下味をつけたり柔らかくしたりするために使われる基本的な調味料の組み合わせのうち、主に醤油や酒と合わせる定番のものはどれ？"
+    choices:
+      - "ショウガとニンニク"
+      - "マスタードとハチミツ"
+      - "タバスコとケチャップ"
+      - "シナモンとナツメグ"
+    answer: 0
+    explanation: "鶏の唐揚げでは香りや臭み消しとしてショウガとニンニクが定番です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-062"
+    genre: "cooking"
+    difficulty: 1
+    question: "洋食のスープや煮込み料理で、ブイヨンを作る際などに野菜の甘みや香りを引き出すために使われる、細かく刻んだ香味野菜の組み合わせを何という？"
+    choices:
+      - "ミルポワ"
+      - "ブーケガルニ"
+      - "ジュリエンヌ"
+      - "ルーセット"
+    answer: 0
+    explanation: "フランス料理では玉ねぎや人参などの香味野菜をミルポワと呼びます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-063"
+    genre: "cooking"
+    difficulty: 2
+    question: "和食の煮物において、食材に味をしっかりと染み込ませるために用いられる、一度加熱したあとに温度を下げていく工程を何というか？"
+    choices:
+      - "冷却含浸"
+      - "加熱定着"
+      - "余熱浸透"
+      - "冷温熟成"
+    answer: 0
+    explanation: "温度が下がる際に食材内部の圧力が変わり味が染み込みやすくなります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-064"
+    genre: "cooking"
+    difficulty: 2
+    question: "小麦粉を水と混ぜてこねるときに形成される、パンやうどんの弾力やコシを生み出すタンパク質の複合体は何？"
+    choices:
+      - "グルテン"
+      - "ペクチン"
+      - "カゼイン"
+      - "アルブミン"
+    answer: 0
+    explanation: "小麦粉のタンパク質が水と結びつき弾力のあるネットワークを作ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-065"
+    genre: "cooking"
+    difficulty: 3
+    question: "中華料理において、食材に下味をつけてから卵白や片栗粉をまぶし、油通しをして旨味と水分を閉じ込める高度な下処理技法を何という？"
+    choices:
+      - "上漿"
+      - "爆炒"
+      - "勾芡"
+      - "湯通"
+    answer: 0
+    explanation: "肉のパサつきを防ぎジューシーに仕上げるための伝統的な下処理です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-060"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の伝統的な住居において、靴を脱いで室内に上がる場所のことを何といいますか？"
+    choices:
+      - "玄関"
+      - "縁側"
+      - "廊下"
+      - "中庭"
+    answer: 0
+    explanation: "日本の家屋では外の履物を脱いで上がる空間として玄関が設けられています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-061"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統的な漆器の加飾技法で、描いた模様が乾かないうちに金や銀の粉を蒔いて定着させる手法を何といいますか？"
+    choices:
+      - "蒔絵"
+      - "沈金"
+      - "螺鈿"
+      - "象嵌"
+    answer: 0
+    explanation: "漆で描いた文様に金銀の粉を蒔いて表面に定着させる伝統的な装飾技法です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-062"
+    genre: "culture"
+    difficulty: 3
+    question: "平安時代に貴族の間で流行した、文字通り貝殻の内側に描かれた絵柄を合わせて遊ぶ、日本の伝統的な宮廷遊技は何ですか？"
+    choices:
+      - "貝合わせ"
+      - "貝覆い"
+      - "香合わせ"
+      - "歌合わせ"
+    answer: 0
+    explanation: "同じ貝の組み合わせを見つけたり優劣を競ったりする平安時代発祥の遊びです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-063"
+    genre: "culture"
+    difficulty: 1
+    question: "日本の伝統的な楽器で、3本の弦を細長い木製の胴に張り、バチで弾いて音を鳴らすものは何ですか？"
+    choices:
+      - "三味線"
+      - "琴"
+      - "琵琶"
+      - "尺八"
+    answer: 0
+    explanation: "猫や犬の皮を張った胴を持ち、日本の音楽に広く使われる伝統的な弦楽器です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-064"
+    genre: "culture"
+    difficulty: 2
+    question: "歌舞伎の舞台装置の一つで、観客席の横を通り舞台と客席を結ぶ、演者の登場や退場に使われる通路を何といいますか？"
+    choices:
+      - "花道"
+      - "奈落"
+      - "鳥屋"
+      - "すっぽん"
+    answer: 0
+    explanation: "客席を貫くように設置され、役者の出入りや見得を切る重要な通路となっています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-061"
+    genre: "literature"
+    difficulty: 1
+    question: "昭和初期に発表された、過酷な労働環境を描いた小林多喜二のプロレタリア文学の代表作は何ですか？"
+    choices:
+      - "蟹工船"
+      - "太陽のない街"
+      - "母"
+      - "セロ弾きのゴーシュ"
+    answer: 0
+    explanation: "北洋の漁船を舞台にした過酷な労働を描いたプロレタリア文学の名作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-062"
+    genre: "literature"
+    difficulty: 1
+    question: "夏目漱石のデビュー作であり、主人公の「猫」の視点から人間社会を風刺した長編小説は何ですか？"
+    choices:
+      - "吾輩は猫である"
+      - "坊っちゃん"
+      - "こころ"
+      - "三四郎"
+    answer: 0
+    explanation: "人間を冷徹かつユーモラスに観察する猫の視点が話題となった名作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-063"
+    genre: "literature"
+    difficulty: 2
+    question: "明治時代に雑誌『文学界』を中心に活動し、ロマン主義文学を代表した詩人・小説家は誰ですか？"
+    choices:
+      - "北村透谷"
+      - "正岡子規"
+      - "幸田露伴"
+      - "尾崎紅葉"
+    answer: 0
+    explanation: "内面的な自由や恋愛を重視したロマン主義運動を牽引した優れた批評家です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-064"
+    genre: "literature"
+    difficulty: 2
+    question: "平安時代中期に菅原孝標の娘によって書かれ、自身の半生を回想したとされる女性の手記は何ですか？"
+    choices:
+      - "更級日記"
+      - "土佐日記"
+      - "和泉式部日記"
+      - "紫式部日記"
+    answer: 0
+    explanation: "物語への強い憧れを抱いた少女時代から晩年までを綴った優れた回想録です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-065"
+    genre: "literature"
+    difficulty: 3
+    question: "明治末期から大正時代にかけて白樺派の同人として活躍し、『和解』や『ある女』などの私小説を残した作家は誰ですか？"
+    choices:
+      - "有島武郎"
+      - "武者小路実篤"
+      - "志賀直哉"
+      - "里見弴"
+    answer: 0
+    explanation: "自己の真実を赤裸々に描いた道徳的で重厚な作風で知られる小説家です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-061"
+    genre: "history"
+    difficulty: 1
+    question: "1945年8月に広島と長崎へ投下された兵器によって甚大な被害をもたらしたものは何ですか？"
+    choices:
+      - "原子爆弾"
+      - "水素爆弾"
+      - "化学兵器"
+      - "生物兵器"
+    answer: 0
+    explanation: "第二次世界大戦末期に広島と長崎へ投下された新型爆弾です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-062"
+    genre: "history"
+    difficulty: 2
+    question: "1902年にロシアに対抗するため、日本とイギリスの間で結ばれた同盟は何ですか？"
+    choices:
+      - "日英同盟"
+      - "日露同盟"
+      - "三国同盟"
+      - "日英通商条約"
+    answer: 0
+    explanation: "ロシアの南下政策に対抗するため、日本とイギリスが結んだ軍事同盟です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-063"
+    genre: "history"
+    difficulty: 3
+    question: "1866年に坂本龍馬らの仲介によって、薩摩藩と長州藩の間で結ばれた秘密同盟は何ですか？"
+    choices:
+      - "薩長同盟"
+      - "薩土盟約"
+      - "四藩会議"
+      - "公武合体"
+    answer: 0
+    explanation: "土佐藩の坂本龍馬や中岡慎太郎の仲介により実現した反幕府の軍事同盟です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-064"
+    genre: "history"
+    difficulty: 1
+    question: "1573年に室町幕府を滅ぼし、天下統一を目指して全国で勢力を広げた武将は誰ですか？"
+    choices:
+      - "織田信長"
+      - "豊臣秀吉"
+      - "徳川家康"
+      - "武田信玄"
+    answer: 0
+    explanation: "足利義昭を京都から追放して、室町幕府を滅ぼした戦国大名です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-065"
+    genre: "history"
+    difficulty: 2
+    question: "1180年に源頼朝が挙兵した際、その最初の戦いで敗れた平氏側の武将は誰ですか？"
+    choices:
+      - "大庭景親"
+      - "平清盛"
+      - "平知盛"
+      - "平宗盛"
+    answer: 0
+    explanation: "石橋山の戦いにおいて源頼朝軍を破った、相模国の平氏方豪族です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-061"
+    genre: "geography"
+    difficulty: 1
+    question: "南アメリカ大陸に位置し、世界で最も長い山脈はどれか？"
+    choices:
+      - "アンデス山脈"
+      - "ヒマラヤ山脈"
+      - "アルプス山脈"
+      - "ロッキー山脈"
+    answer: 0
+    explanation: "アンデス山脈は南米大陸の西岸を南北に走る世界最長の山脈です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-062"
+    genre: "geography"
+    difficulty: 2
+    question: "アフリカ大陸の東部に位置し、ナイル川の源流の一つとなっている大湖はどれか？"
+    choices:
+      - "ヴィクトリア湖"
+      - "タンガニーカ湖"
+      - "マラウイ湖"
+      - "チャド湖"
+    answer: 0
+    explanation: "ヴィクトリア湖はアフリカ最大で、ナイル川の主要な水源となっています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-063"
+    genre: "geography"
+    difficulty: 3
+    question: "ヨーロッパ大陸の最高峰であり、コーカサス山脈に位置する山はどれか？"
+    choices:
+      - "エルブルス山"
+      - "モンブラン"
+      - "マッターホルン"
+      - "エベレスト"
+    answer: 0
+    explanation: "エルブルス山はロシア南部に位置し、ヨーロッパ最高峰とされています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-064"
+    genre: "geography"
+    difficulty: 1
+    question: "東南アジアに位置する島国で、1万以上の島からなる世界最大のアーキペラーゴ（群島）国家はどこか？"
+    choices:
+      - "インドネシア"
+      - "フィリピン"
+      - "マレーシア"
+      - "日本"
+    answer: 0
+    explanation: "インドネシアは多数の島々からなる東南アジアの島嶼国家です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-065"
+    genre: "geography"
+    difficulty: 2
+    question: "北アメリカ大陸の中央部を流れ、メキシコ湾へ注ぐ世界有数の大河はどれか？"
+    choices:
+      - "ミシシッピ川"
+      - "ユーコン川"
+      - "コロンビア川"
+      - "セントローレンス川"
+    answer: 0
+    explanation: "ミシシッピ川は北米大陸を南北に縦断してメキシコ湾に注ぐ大河です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-063"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県庁所在地である水戸市で、日本三名園の一つに数えられる有名な庭園はどれか？"
+    choices:
+      - "偕楽園"
+      - "兼六園"
+      - "後楽園"
+      - "栗林公園"
+    answer: 0
+    explanation: "水戸市にある偕楽園は、徳川斉昭によって造営された日本三名園の一つです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-064"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県のほぼ中央に位置し、日本で3番目に広い湖として知られる湖沼はどれか？"
+    choices:
+      - "霞ヶ浦"
+      - "北浦"
+      - "猪苗代湖"
+      - "浜名湖"
+    answer: 0
+    explanation: "茨城県南東部に広がる霞ヶ浦は、日本で2番目に大きな面積を持つ湖です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-065"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が開発したオリジナルのお米の品種で、甘みと粘りのバランスが優れていることで知られる銘柄はどれか？"
+    choices:
+      - "ふくまる"
+      - "コシヒカリ"
+      - "あきたこまち"
+      - "ひとめぼれ"
+    answer: 0
+    explanation: "ふくまるは茨城県が独自に育成し、大粒で食味が良いことが特徴の県オリジナル品種です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-066"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県のひたちなか市に位置し、江戸時代の面影を残す歴史的な町並みとして知られる地区はどこか？"
+    choices:
+      - "那珂湊"
+      - "真壁"
+      - "矢田部"
+      - "関宿"
+    answer: 0
+    explanation: "ひたちなか市の那珂湊地区は、古い漁港町の風情やレトロな建造物が残るエリアです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-067"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県の北西部、大子町にある月待の滝で、一般的な滝と比べて珍しいとされる特徴はどれか？"
+    choices:
+      - "滝の裏側に回ることができる"
+      - "冬期に完全に凍結することがない"
+      - "海水が流れ込んでいる珍しい滝"
+      - "三段ではなく四段に分かれている"
+    answer: 0
+    explanation: "月待の滝は、落差約12メートルの裏側に入って鑑賞できる数少ない裏見の滝です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-061"
+    genre: "tea"
+    difficulty: 1
+    question: "日本国内の茶葉生産量で、長年にわたり全国上位を争っている2つの県は鹿児島県とどこか？"
+    choices:
+      - "静岡県"
+      - "京都府"
+      - "埼玉県"
+      - "福岡県"
+    answer: 0
+    explanation: "日本のお茶の生産量は鹿児島県と静岡県が圧倒的なツートップです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-062"
+    genre: "tea"
+    difficulty: 2
+    question: "紅茶にミルクを入れた際、紅茶の成分と乳脂肪が結びついてカップの内側に薄い膜ができる現象を何というか？"
+    choices:
+      - "ティーリング"
+      - "クリームダウン"
+      - "シャンパンブーケ"
+      - "ゴールデンドロップ"
+    answer: 0
+    explanation: "ティーリングとはミルクティーの表面にできる脂肪の膜のことです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-063"
+    genre: "tea"
+    difficulty: 2
+    question: "緑茶の製造工程で、茶葉を乾燥させる前に揉みながら形を整える工程を一般に何というか？"
+    choices:
+      - "揉捻"
+      - "発酵"
+      - "萎凋"
+      - "焙煎"
+    answer: 0
+    explanation: "揉捻は茶葉の水分を均一にし、組織を破壊して成分が出やすくする工程です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-064"
+    genre: "tea"
+    difficulty: 3
+    question: "中国茶の分類において、緑茶にジャスミンなどの花を入れて香りを吸着させたお茶は何と呼ばれるか？"
+    choices:
+      - "花茶"
+      - "白茶"
+      - "黄茶"
+      - "黒茶"
+    answer: 0
+    explanation: "花茶は茶葉に花の香りを移したもので、ジャスミン茶がその代表例です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-065"
+    genre: "tea"
+    difficulty: 3
+    question: "スリランカの紅茶産地で、標高600mから1,200m程度の中間高地に位置する区分はどれか？"
+    choices:
+      - "ミディアムグロウン"
+      - "ハイグロウン"
+      - "ローグロウン"
+      - "トップグロウン"
+    answer: 0
+    explanation: "スリランカの茶園は標高によってハイ、ミディアム、ローに分類されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-059"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の民話「わらしべ長者」で、主人公の若者が道端で最初に手に入れたアイテムは何ですか？"
+    choices:
+      - "一本の藁"
+      - "一冊の本"
+      - "一枚の布"
+      - "一個の鈴"
+    answer: 0
+    explanation: "主人公は最初に手に入れた一本の藁を物々交換の種にして次々と富を築いていきました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-060"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の昔話「花咲かじいさん」で、犬のお墓の木で作った臼（うす）に入れてつくと、宝物に変わったものは何ですか？"
+    choices:
+      - "餅"
+      - "米"
+      - "栗"
+      - "豆"
+    answer: 0
+    explanation: "いじわるじいさんが真似をして臼でもちをつくと、中からゴミや汚物が出てきました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-061"
+    genre: "folklore"
+    difficulty: 2
+    question: "日本の民話「ぶんぶく茶釜」で、茶釜に化けて綱渡りなどの芸を披露した動物は何ですか？"
+    choices:
+      - "タヌキ"
+      - "キツネ"
+      - "サル"
+      - "ウサギ"
+    answer: 0
+    explanation: "恩を受けたタヌキが茶釜に化けて寺の和尚を助け、見世物小屋で大繁盛するお話です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-062"
+    genre: "folklore"
+    difficulty: 2
+    question: "小泉八雲（ラフカディオ・ハーン）の『怪談』に収録されている「雪女」で、雪女が夫の巳之吉に課した絶対の秘密は何ですか？"
+    choices:
+      - "自分が雪女であること"
+      - "人間の血を引いていること"
+      - "過去に山で迷ったこと"
+      - "冷たい雪を嫌うこと"
+    answer: 0
+    explanation: "巳之吉がその秘密を子どもたちに話してしまったため、雪女は姿を消してしまいました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-063"
+    genre: "folklore"
+    difficulty: 3
+    question: "日本民俗学において、普段は海の彼方や異界にいるものが、時を経て訪れ幸いをもたらすとされる存在を何と呼びますか？"
+    choices:
+      - "まれびと"
+      - "おろち"
+      - "もののけ"
+      - "たたりがみ"
+    answer: 0
+    explanation: "折口信夫が提唱した概念で、来訪神や異界からの訪問者を指す民俗学の重要なキーワードです。"
     asked_count: 0
     correct_count: 0
