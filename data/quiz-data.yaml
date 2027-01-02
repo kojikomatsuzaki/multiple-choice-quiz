@@ -1,6 +1,6 @@
 # multiple-choice-quiz YAML SSOT (development-standards v2.0.0)
 schema_version: "1.4.0"
-updated_at: "2027-01-01T10:47:43+09:00"
+updated_at: "2027-01-02T09:57:06+09:00"
 genres:
   - id: "trivia"
     name: "雑学"
@@ -8478,5 +8478,642 @@ questions:
       - "たたりがみ"
     answer: 0
     explanation: "折口信夫が提唱した概念で、来訪神や異界からの訪問者を指す民俗学の重要なキーワードです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-066"
+    genre: "trivia"
+    difficulty: 1
+    question: "日本の硬貨のうち、製造されていない「500円紙幣」などの歴史的背景を除き、現在発行されている通常貨幣の中で唯一「漢字」が全く使われていない硬貨はどれ？"
+    choices:
+      - "1円玉"
+      - "5円玉"
+      - "10円玉"
+      - "50円玉"
+    answer: 0
+    explanation: "1円玉の表面にはアラビア数字の1がデザインされています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-067"
+    genre: "trivia"
+    difficulty: 2
+    question: "トランプの4人のキングの中で、唯一「口ひげ」を描かれていないキングはどれ？"
+    choices:
+      - "ハートのキング"
+      - "ダイヤのキング"
+      - "スペードのキング"
+      - "クラブのキング"
+    answer: 0
+    explanation: "ハートのキングだけが口ひげがなく、剣を自らに突き刺す姿をしています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-068"
+    genre: "trivia"
+    difficulty: 3
+    question: "日本の国旗（日の丸）における「日の丸」の赤い円の直径は、旗全体の縦の長さに対して何分のいくつと定められている？"
+    choices:
+      - "5分の3"
+      - "2分の1"
+      - "3分の2"
+      - "7分の4"
+    answer: 0
+    explanation: "日本の国旗に関する法律で、縦横比は2対3で円の直径は縦の5分の3と規定されています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-069"
+    genre: "trivia"
+    difficulty: 2
+    question: "地球上で最も深い場所として知られるマリアナ海溝の最深部「チャレンジャー海淵」の深さは、おおよそ何メートル？"
+    choices:
+      - "約11000メートル"
+      - "約8800メートル"
+      - "約6500メートル"
+      - "約14000メートル"
+    answer: 0
+    explanation: "世界最高峰のエベレストを逆さにしても余裕で沈む深さ約11000メートルです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "trivia-070"
+    genre: "trivia"
+    difficulty: 1
+    question: "人間の体内で、血液中に含まれる酸素を全身へ運ぶ役割を持つ血球成分は何？"
+    choices:
+      - "赤血球"
+      - "白血球"
+      - "血小板"
+      - "リンパ球"
+    answer: 0
+    explanation: "赤血球に含まれるヘモグロビンが酸素と結びついて全身へ運搬しています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-066"
+    genre: "science"
+    difficulty: 1
+    question: "地球の衛星である「月」が、地球のまわりを1周するのにかかるおよその日数はどれ？"
+    choices:
+      - "約27.3日"
+      - "約30.5日"
+      - "約365.2日"
+      - "約24.0日"
+    answer: 0
+    explanation: "月が地球を公転する周期はおよそ27.3日である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-067"
+    genre: "science"
+    difficulty: 1
+    question: "昆虫の体が大きく分けて「頭部」「胸部」と、もう一つは何という部分で構成されている？"
+    choices:
+      - "腹部"
+      - "尾部"
+      - "躯幹部"
+      - "胴体部"
+    answer: 0
+    explanation: "昆虫の体は頭部・胸部・腹部の3つに分かれている。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-068"
+    genre: "science"
+    difficulty: 2
+    question: "太陽系の中で、もっとも強い風速が観測されている最外縁のガス惑星はどれ？"
+    choices:
+      - "海王星"
+      - "木星"
+      - "土星"
+      - "天王星"
+    answer: 0
+    explanation: "海王星は太陽系で最も強い風が吹き荒れる惑星である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-069"
+    genre: "science"
+    difficulty: 2
+    question: "ヒトの目において、網膜上に存在し「暗い場所での光」を鋭敏に感じる視細胞はどれ？"
+    choices:
+      - "杆体細胞"
+      - "錐体細胞"
+      - "角膜細胞"
+      - "虹彩細胞"
+    answer: 0
+    explanation: "杆体細胞は明暗を感知し暗所での視覚を担う細胞である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "science-070"
+    genre: "science"
+    difficulty: 3
+    question: "結晶格子の一種である「体心立方格子（bcc）」の空間充填率は、およそ何パーセント？"
+    choices:
+      - "約68%"
+      - "約74%"
+      - "約52%"
+      - "約60%"
+    answer: 0
+    explanation: "体心立方格子の原子が占める空間の割合は約68%である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-066"
+    genre: "cooking"
+    difficulty: 1
+    question: "食材を細かく切る調理用語で、細長い棒状に切り揃える技法を何という？"
+    choices:
+      - "千切り"
+      - "乱切り"
+      - "輪切り"
+      - "半月切り"
+    answer: 0
+    explanation: "食材を細長く均一な厚さに切る基本の切り方である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-067"
+    genre: "cooking"
+    difficulty: 2
+    question: "西洋料理で、肉や魚を炒めたり焼いたりした後に温かい状態で少し休ませる技法を何という？"
+    choices:
+      - "レスト"
+      - "マリネ"
+      - "フランベ"
+      - "ブレゼ"
+    answer: 0
+    explanation: "加熱後の食材を休ませて肉汁を落ち着かせる重要な工程である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-068"
+    genre: "cooking"
+    difficulty: 3
+    question: "フランス料理のソースのベースとなる、炒めた小麦粉とバターを合わせたものの名称はどれ？"
+    choices:
+      - "ルー"
+      - "フォン"
+      - "ジュレ"
+      - "ペースト"
+    answer: 0
+    explanation: "小麦粉をバターで炒めて作る西洋料理の基礎となる材料である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-069"
+    genre: "cooking"
+    difficulty: 1
+    question: "お米を炊く際、美味しく仕上げるために炊飯の直前に行う水に浸しておく作業を何という？"
+    choices:
+      - "浸水"
+      - "水抜き"
+      - "湯通し"
+      - "塩出し"
+    answer: 0
+    explanation: "お米の芯までしっかりと水分を行き渡らせるために不可欠な工程である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "cooking-070"
+    genre: "cooking"
+    difficulty: 2
+    question: "魚や肉の臭みを取り除くために、熱湯をサッとかけてすぐに冷水に取る下処理を何という？"
+    choices:
+      - "霜降り"
+      - "湯引き"
+      - "塩締め"
+      - "酢洗い"
+    answer: 0
+    explanation: "表面の汚れや余分な脂肪を落として臭みを抑える伝統的な技法である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-065"
+    genre: "culture"
+    difficulty: 1
+    question: "日本において、夏祭りなどの行事で着用されることの多い、綿素材の軽やかな和服を何といいますか？"
+    choices:
+      - "浴衣"
+      - "白衣"
+      - "作務衣"
+      - "羽織"
+    answer: 0
+    explanation: "夏場に涼しく着られる綿布の簡略な和服で、主に湯上がりや祭礼などで着用されます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-066"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統的な庭園様式の一つで、水を使わずに石や砂を用いて山水の景色を表現する庭を何といいますか？"
+    choices:
+      - "枯山水"
+      - "回遊式"
+      - "坪庭"
+      - "池泉式"
+    answer: 0
+    explanation: "白砂や岩石を組み合わせて自然の風景を抽象的に表現する、禅宗寺院などで発達した庭園形式です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-067"
+    genre: "culture"
+    difficulty: 3
+    question: "能楽の演目において、神や鬼、あるいは亡霊などが主役として登場し、激しい舞を伴う劇種を一般に何と呼びますか？"
+    choices:
+      - "曲能"
+      - "直面能"
+      - "素謡能"
+      - "式三番"
+    answer: 0
+    explanation: "主に後半で精霊や鬼神などの異類が激しく舞い踊る、能のなかでも最も劇的な演目を指します。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-068"
+    genre: "culture"
+    difficulty: 2
+    question: "日本の伝統芸能である落語で、演者が座る際に膝の下に敷く、四角い布製の敷物を何といいますか？"
+    choices:
+      - "高座布団"
+      - "見台"
+      - "膝隠し"
+      - "釈台"
+    answer: 0
+    explanation: "落語家が舞台の高座に上がった際、正座をして演技をするために用いられる厚手の座布団です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "culture-069"
+    genre: "culture"
+    difficulty: 3
+    question: "神社建築の本殿などで、屋根の交差する破風の先端が上に突き出た部分を何といいますか？"
+    choices:
+      - "千木"
+      - "鰹木"
+      - "垂木"
+      - "木負"
+    answer: 0
+    explanation: "神社建築の屋根の妻側に見られる、交差した木材がV字型に天へ突き出ている特徴的な装飾です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-066"
+    genre: "literature"
+    difficulty: 1
+    question: "「国境の長いトンネルを抜けると雪国であった」という有名な書き出しで始まる、川端康成の代表的な小説は何ですか？"
+    choices:
+      - "雪国"
+      - "千羽鶴"
+      - "伊豆の踊子"
+      - "眠れる美女"
+    answer: 0
+    explanation: "川端康成が執筆した日本を代表する名作小説です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-067"
+    genre: "literature"
+    difficulty: 2
+    question: "大正時代に創刊され、白樺派や新思潮派などの多くの若手作家に発表の場を提供した代表的な文芸雑誌は何ですか？"
+    choices:
+      - "白樺"
+      - "中央公論"
+      - "新潮"
+      - "文藝春秋"
+    answer: 0
+    explanation: "大正期の人道主義や文学運動の中心となった雑誌です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-068"
+    genre: "literature"
+    difficulty: 3
+    question: "平安時代中期の歌人・紀貫之が仮名で日記をつづり、女性になりきって書いたとされる日本最古の擬古日記は何ですか？"
+    choices:
+      - "土佐日記"
+      - "蜻蛉日記"
+      - "紫式部日記"
+      - "和泉式部日記"
+    answer: 0
+    explanation: "男性である作者が女性の視点で旅の帰途を描いた作品です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-069"
+    genre: "literature"
+    difficulty: 2
+    question: "夏目漱石の晩年の長編小説で、主人公の「先生」が遺書を通じて過去の秘密を明かす構成になっている作品は何ですか？"
+    choices:
+      - "こころ"
+      - "坊っちゃん"
+      - "三四郎"
+      - "それから"
+    answer: 0
+    explanation: "人間のエゴイズムと孤独を深く描いた漱石後期の名作です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "literature-070"
+    genre: "literature"
+    difficulty: 1
+    question: "「国生み」や「神生み」といった神話から日本の歴史を記した、現存する日本最古の歴史書は何ですか？"
+    choices:
+      - "古事記"
+      - "日本書紀"
+      - "風土記"
+      - "古語拾遺"
+    answer: 0
+    explanation: "和銅5年に和銅朝で編纂され元明天皇に献上された書物です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-066"
+    genre: "history"
+    difficulty: 1
+    question: "1867年に江戸幕府の最後の将軍である徳川慶喜が、政権を朝廷に返上した出来事を何といいますか？"
+    choices:
+      - "大政奉還"
+      - "王政復古"
+      - "廃藩置県"
+      - "版籍奉還"
+    answer: 0
+    explanation: "1867年に徳川慶喜が行った政権返上は大政奉還と呼ばれます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-067"
+    genre: "history"
+    difficulty: 1
+    question: "1945年のポツダム宣言受諾により、日本が連合国軍の占領下に入った後に最高司令官総司令部として置かれた機関の略称は何ですか？"
+    choices:
+      - "GHQ"
+      - "NATO"
+      - "SEATO"
+      - "APEC"
+    answer: 0
+    explanation: "連合国軍総司令部は一般にGHQという略称で広く知られています。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-068"
+    genre: "history"
+    difficulty: 2
+    question: "鎌倉時代に西日本の警備や朝廷の監視を目的として、京都に置かれた幕府の出先機関は何ですか？"
+    choices:
+      - "六波羅探題"
+      - "京都守護職"
+      - "鎮西奉行"
+      - "関東御分国"
+    answer: 0
+    explanation: "朝廷監視や西国統制のため京都に置かれた機関は六波羅探題です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-069"
+    genre: "history"
+    difficulty: 2
+    question: "江戸時代中期に田沼意次が推し進めた、商工業者の同業組合である仲間を公認して税を徴収した政策を何といいますか？"
+    choices:
+      - "株仲間"
+      - "組合町村"
+      - "寄合仲間"
+      - "公許組合"
+    answer: 0
+    explanation: "田沼意次は商業の活性化と税収増のため株仲間を公認しました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "history-070"
+    genre: "history"
+    difficulty: 3
+    question: "1936年に起きた二・二六事件の後、陸軍内の統制派と対立していた派閥で、皇道派の影響力が排除されるきっかけとなった軍事クーデター未遂事件の首謀者らが目指した政治方針は何ですか？"
+    choices:
+      - "昭和維新"
+      - "明治維新"
+      - "大正民主"
+      - "皇国改造"
+    answer: 0
+    explanation: "青年将校らは天皇親政による国家改造である昭和維新を掲げました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-066"
+    genre: "geography"
+    difficulty: 2
+    question: "世界で最も長い川として一般的に知られている大河はどれか？"
+    choices:
+      - "ナイル川"
+      - "アマゾン川"
+      - "長江"
+      - "ミシシッピ川"
+    answer: 0
+    explanation: "ナイル川は約6,650kmの長さを持つ世界最長の河川とされている。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-067"
+    genre: "geography"
+    difficulty: 3
+    question: "アリューシャン海溝と日本海溝が交差する周辺に位置する、日本の最東端の島はどこか？"
+    choices:
+      - "南鳥島"
+      - "択捉島"
+      - "与那国島"
+      - "沖ノ鳥島"
+    answer: 0
+    explanation: "南鳥島は東京都小笠原村に属する日本最東端の孤島である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-068"
+    genre: "geography"
+    difficulty: 1
+    question: "フランスの首都はどこか？"
+    choices:
+      - "パリ"
+      - "リヨン"
+      - "マルセイユ"
+      - "ニース"
+    answer: 0
+    explanation: "フランスの首都であり最大の都市はセーヌ川沿いに位置するパリである。"
+    asked_count: 0
+    correct_count: 0
+  - id: "geography-069"
+    genre: "geography"
+    difficulty: 2
+    question: "アラビア半島とアフリカ大陸の間にある海はどれか？"
+    choices:
+      - "紅海"
+      - "日本海"
+      - "北海"
+      - "黒海"
+    answer: 0
+    explanation: "紅海はアラビア半島とアフリカ東北部にはさまれた細長い海域である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-068"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県の県庁所在地である水戸市にあり、日本三名園の一つに数えられる有名な庭園はどれか？"
+    choices:
+      - "偕楽園"
+      - "兼六園"
+      - "後楽園"
+      - "栗林公園"
+    answer: 0
+    explanation: "水戸藩の第9代藩主・徳川斉昭によって造営された日本を代表する名園である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-069"
+    genre: "ibaraki"
+    difficulty: 1
+    question: "茨城県のほぼ中央に位置し、日本で2番目に広い面積を持つ湖沼はどれか？"
+    choices:
+      - "霞ヶ浦"
+      - "琵琶湖"
+      - "サロマ湖"
+      - "中海"
+    answer: 0
+    explanation: "日本で2番目に大きな湖であり、水郷筑波国定公園の一部を構成している。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-070"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が生産量で全国1位を誇る、日本を代表する冬の味覚として知られる高級魚はどれか？"
+    choices:
+      - "アンコウ"
+      - "ヒラメ"
+      - "フグ"
+      - "キンメダイ"
+    answer: 0
+    explanation: "茨城の冬の代表的な味覚であり、深海魚特有の旨味を持つ高級魚として有名である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-071"
+    genre: "ibaraki"
+    difficulty: 2
+    question: "茨城県が開発したオリジナルのお米の品種で、ふっくらとした食感と優れた味わいが特徴の銘柄はどれか？"
+    choices:
+      - "ふくまる"
+      - "コシヒカリ"
+      - "あきたこまち"
+      - "ひとめぼれ"
+    answer: 0
+    explanation: "大粒で炊き上がりが美しく、県内でも広く生産されているオリジナルのお米である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "ibaraki-072"
+    genre: "ibaraki"
+    difficulty: 3
+    question: "茨城県のほぼ中央に位置し、日本国内で唯一「村」のままで単独市制を移行せず存続している太平洋側の村はどこか？"
+    choices:
+      - "東海村"
+      - "美浦村"
+      - "大洗町"
+      - "茨城町"
+    answer: 0
+    explanation: "原子力研究の中心地として発展しており、日本で数少ない村制を維持している自治体である。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-066"
+    genre: "tea"
+    difficulty: 1
+    question: "日本国内における緑茶の年間生産量で、長年にわたり全国第1位を維持している都道府県はどこか？"
+    choices:
+      - "静岡県"
+      - "京都府"
+      - "埼玉県"
+      - "福岡県"
+    answer: 0
+    explanation: "静岡県は日本一の茶産地として広く知られており、長年生産量で首位を誇ります。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-067"
+    genre: "tea"
+    difficulty: 2
+    question: "紅茶の本場であるイギリスで、午後のティータイムの習慣を定着させたとされる貴族の婦人は誰か？"
+    choices:
+      - "ベッドフォード公爵夫人アンナ・マリア"
+      - "ヴィクトリア女王"
+      - "キャサリン王妃"
+      - "エリザベス1世"
+    answer: 0
+    explanation: "ベッドフォード公爵夫人が夕食までの空腹を紛らわすために紅茶と軽食を楽しんだのが始まりです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-068"
+    genre: "tea"
+    difficulty: 3
+    question: "世界で最も多く生産・消費されている、茶葉を発酵させて作るお茶の分類はどれか？"
+    choices:
+      - "紅茶"
+      - "緑茶"
+      - "白茶"
+      - "黄茶"
+    answer: 0
+    explanation: "完全に発酵させる紅茶は世界中で最も広く飲まれているお茶のグループです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-069"
+    genre: "tea"
+    difficulty: 1
+    question: "日本茶の一種である煎茶などを淹れる際、急須にお湯を注いでから茶碗へ移すまでに待つ時間を何というか？"
+    choices:
+      - "浸出時間"
+      - "熟成時間"
+      - "焙煎時間"
+      - "発酵時間"
+    answer: 0
+    explanation: "茶葉の成分をお湯にしっかりと抽出させるための大切な待ち時間のことです。"
+    asked_count: 0
+    correct_count: 0
+  - id: "tea-070"
+    genre: "tea"
+    difficulty: 2
+    question: "中国茶の淹れ方で、茶器をあらかじめ温めたり茶葉の香りを開かせたりするために最初にかけるお湯を何というか？"
+    choices:
+      - "洗茶"
+      - "泡茶"
+      - "点茶"
+      - "煎茶"
+    answer: 0
+    explanation: "洗茶は主に最初の茶葉のホコリを落とし、開きやすくするために最初にお湯をくぐらせる工程です。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-064"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の民話「わらしべ長者」で、主人公の若者が最初につかんだアイテムはどれか？"
+    choices:
+      - "一本の藁"
+      - "一冊の本"
+      - "一つの鈴"
+      - "一粒の豆"
+    answer: 0
+    explanation: "主人公は道で拾った一本の藁を物々交換の出発点にして次々と富を築いていきます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-065"
+    genre: "folklore"
+    difficulty: 2
+    question: "日本の昔話「おむすびころりん」で、おじいさんが穴に落としてしまった食べ物はどれか？"
+    choices:
+      - "おむすび"
+      - "お団子"
+      - "お餅"
+      - "お饅頭"
+    answer: 0
+    explanation: "転がっていったおむすびを追ったおじいさんは、ネズミの国へとたどり着きます。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-066"
+    genre: "folklore"
+    difficulty: 3
+    question: "柳田国男の『遠野物語』に登場する、神の使いとされ山に住むと信じられてきた動物はどれか？"
+    choices:
+      - "狼"
+      - "狐"
+      - "鹿"
+      - "猪"
+    answer: 0
+    explanation: "遠野の伝承において、狼は山の神の使いや守護神として畏敬を集めていました。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-067"
+    genre: "folklore"
+    difficulty: 1
+    question: "日本の民話「桃太郎」で、桃太郎が鬼ヶ島へ行く途中に家来にした動物に含まれないものはどれか？"
+    choices:
+      - "猫"
+      - "犬"
+      - "猿"
+      - "キジ"
+    answer: 0
+    explanation: "桃太郎が道中で仲間にしたお供は犬、猿、キジの三匹で猫は含まれません。"
+    asked_count: 0
+    correct_count: 0
+  - id: "folklore-068"
+    genre: "folklore"
+    difficulty: 2
+    question: "アイヌの口承文芸において、神々が自分の視点で人間世界について語る叙事詩の形式はどれか？"
+    choices:
+      - "カムイユカラ"
+      - "オキクルミ"
+      - "ペレレ"
+      - "イペタ"
+    answer: 0
+    explanation: "神謡と呼ばれるカムイユカラは神自身が語り手となって物語を伝えます。"
     asked_count: 0
     correct_count: 0
