@@ -6988,14 +6988,14 @@ questions:
   - id: "geography-053"
     genre: "geography"
     difficulty: 3
-    question: "世界で最も多くの国と陸上の国境を接している国はどこか？"
+    question: "世界で最も多くの国と陸上の国境を接している国の組み合わせはどれか？"
     choices:
-      - "中国"
-      - "ロシア"
-      - "ブラジル"
-      - "ドイツ"
-    answer: 0
-    explanation: "中国はロシアと並び、世界で最も多い14カ国と国境を接している。"
+      - "中国とインド"
+      - "中国とロシア"
+      - "ロシアとブラジル"
+      - "中国とブラジル"
+    answer: 1
+    explanation: "中国とロシアはいずれも14カ国と陸上で国境を接しており、世界最多である。"
     asked_count: 0
     correct_count: 0
   - id: "geography-054"
